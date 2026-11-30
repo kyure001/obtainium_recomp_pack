@@ -1,4 +1,4 @@
-# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-11-29T06:18:10Z)
+# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-11-30T12:18:11Z)
 1nsec/naruto-the-broken-bond-android-port
 999sian/melee-pc
 999sian/minish-cap
@@ -109,6 +109,7 @@ charchergit/pokebonk-app
 chasem-dev/sms
 chasem-dev/sms-android
 cheffcorleone/wolf2009-sp
+cherepavel/nfsu1-android
 chestahh/gulchce
 chokage/fear-and-hunger-2-termina-mobile
 chokage/fear-and-hunger-android-application
@@ -318,6 +319,7 @@ ginestr0/deadspacereanimated
 gititdoneboi/enhanced-cosmo
 glkarin/com.n0n3m4.diii4a
 gminustwo/bros35
+gminustwo/mgs-snakes
 gminustwo/msr2ds
 gminustwo/otherm-recomp
 gminustwo/primerecomp
@@ -436,6 +438,7 @@ juanmote/a-short-hike-android
 juanmote/akane-android
 juanmote/demons-with-shotguns-android-port
 juanmote/fightnrage-android
+juanmote/gish-android
 juanmote/master-of-darkness-recomp
 juanmote/notahero-android
 juanmote/outfoxies-android
@@ -544,6 +547,7 @@ mininxd/nfsu2-revived-android
 mircowuffwuff/super-mario-bros.-remastered-android
 missingno7/pre2_port
 missingthepixel/mtr-gwre2
+mithrandirthebrave/re6-recomp
 mjkoo/isle-portable
 moddedrounds/rb2-android
 moddedrounds/thp8-android
@@ -590,6 +594,7 @@ nitanmarcel/darkest-fear-libgdx
 nitorikoskye/n-larged-xs
 noahvl/birdman64
 nsmbu-recomp/nsmbu-recomp
+nuggertime/hylics_android_port
 nurwed/openbgi-subahibi-android
 nxdevxz/p4g-android
 nycolazs/acnhrecomp
@@ -653,6 +658,7 @@ player124413/segasonic-port
 player124413/shrek2-android_edition
 player124413/sth-recompiled-android
 please-be-nice/shipwright-android
+plus-cloud/skyrimse-dualscreen
 pokerogue-offline/pokerogue-offline
 potatorecomp/b2hwii-android
 potatorecomp/cgt-xberecomp
@@ -696,10 +702,10 @@ redmemories/thedarkknightrisesrevived
 redvortex-tv/uncharted-arm
 redzerogotcha/bluedroid
 redzerogotcha/opennevada-android
-reeceketley/blackopsarm
 reflectionhle/reflectionhle
 reinishari/pinball-ns
 retro-recomp/n.o.v.a.-hd-reborn
+retro-recomp/smup_reborn
 retrogamesramos-spec/turok-android-recomp
 retrogameworld/forgotten-sands-android-recomp
 revers-br/0ad-android-releases
@@ -722,6 +728,7 @@ rsigristc/dw3-ds-android
 rsigristc/openfusion-pocket
 rubble-za/caligo-chaser-dx
 sala01/ygo-fm-android
+salchipotato78-hue/twinsanity-evolved-android-port
 salchipotato78-hue/wario-land-shake-it-android
 saltlordd/lo-saltlordedition
 sampreeth004/nfs-carbon-recomp
