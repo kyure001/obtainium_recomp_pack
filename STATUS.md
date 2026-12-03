@@ -1,13 +1,13 @@
 # État des candidats
 
-Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car disponible dans [Recompa](https://recompa.app) (liste : recompa.app (970 dépôts)). ♻️ = déjà dans le pack RJNY. ↪️ = autre port du même jeu retenu. ⛔ = pas d'APK publié. ⚠️ = dépôt inaccessible.
+Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car disponible dans [Recompa](https://recompa.app) (liste : recompa.app (985 dépôts)). ♻️ = déjà dans le pack RJNY. ↪️ = autre port du même jeu retenu. ⛔ = pas d'APK publié. ⚠️ = dépôt inaccessible.
 
 | | Port | Console | Type | Dépôt | Détail |
 |---|---|---|---|---|---|
 | ✅ | Ship of Harkinian (Dual Screen) | Nintendo 64 | Decomp | [chilhaps/Shipwright-Android-Dual-Screen](https://github.com/chilhaps/Shipwright-Android-Dual-Screen) | v9.0.2-ds-1.0 (2026-08-05) — soh_release_v9.0.2.apk |
 | 🅡 | Ship of Harkinian | Nintendo 64 | Decomp | [linkzenic/Shipwright-Android](https://github.com/linkzenic/Shipwright-Android) | dans Recompa (dépôt renommé en linkzenic/Shipwright-Ports) |
 | 🅡 | Dusklight (Dual Screen) | GameCube | Decomp | [igawa6/dusklight](https://github.com/igawa6/dusklight) | dans Recompa |
-| 🅡 | 2 Ship 2 Harkinian | Nintendo 64 | Decomp | [linkzenic/2ship2harkinian-Android](https://github.com/linkzenic/2ship2harkinian-Android) | dans Recompa |
+| 🅡 | 2 Ship 2 Harkinian | Nintendo 64 | Decomp | [linkzenic/2ship2harkinian-Android](https://github.com/linkzenic/2ship2harkinian-Android) | dans Recompa (dépôt renommé en linkzenic/2ship2harkinian-Ports) |
 | 🅡 | 2 Ship 2 Harkinian | Nintendo 64 | Decomp | [Waterdish/2ship2harkinian-Android](https://github.com/Waterdish/2ship2harkinian-Android) | dans Recompa |
 | 🅡 | Starship | Nintendo 64 | Decomp | [izzy2lost/Starship](https://github.com/izzy2lost/Starship) | dans Recompa |
 | 🅡 | Starship (Wingdom) | Nintendo 64 | Decomp | [Wingdom/Starship-Android](https://github.com/Wingdom/Starship-Android) | même jeu que Starship, dans Recompa |
@@ -26,7 +26,7 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | 🅡 | Unleashed Recompiled | Xbox 360 | Recomp | [SansNope/UnleashedRecomp-Android](https://github.com/SansNope/UnleashedRecomp-Android) | dans Recompa |
 | 🅡 | Unleashed Recompiled (M4c) | Xbox 360 | Recomp | [M4cAndCheese/UnleashedRecomp_Android](https://github.com/M4cAndCheese/UnleashedRecomp_Android) | même jeu que Unleashed Recompiled, dans Recompa |
 | 🅡 | Sonic Free Riders Recompiled | Xbox 360 | Recomp | [YuutaTsubasa/Free-Riders-Recompiled](https://github.com/YuutaTsubasa/Free-Riders-Recompiled) | dans Recompa |
-| ✅ | Wind Waker HD Recomp | Wii U | Recomp | [ZeldaWWHDRecomp/ZeldaWWHDRecomp](https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp) | devel-build (2026-12-01) — WindWakerHD-v0.5.3-devel.abfb7a93-android-arm64.apk |
+| ✅ | Wind Waker HD Recomp | Wii U | Recomp | [ZeldaWWHDRecomp/ZeldaWWHDRecomp](https://github.com/ZeldaWWHDRecomp/ZeldaWWHDRecomp) | devel-build (2026-12-03) — WindWakerHD-v0.5.3-devel.438eb5b8-android-arm64.apk |
 | 🅡 | NFS Carbon 360 Recomp | Xbox 360 | Recomp | [codepdbh/NFS-CARBON-360-ANDROID-RECOMP](https://github.com/codepdbh/NFS-CARBON-360-ANDROID-RECOMP) | dans Recompa |
 | 🅡 | Sonic 1 & 2 (RSDKv4) | Mega Drive | Decomp | [Rubberduckycooly/Sonic-1-2-2013-Decompilation](https://github.com/Rubberduckycooly/Sonic-1-2-2013-Decompilation) | dans Recompa (dépôt renommé en RSDKModding/RSDKv4-Decompilation) |
 | 🅡 | Sonic CD (RSDKv3) | Mega-CD | Decomp | [Rubberduckycooly/Sonic-CD-11-Decompilation](https://github.com/Rubberduckycooly/Sonic-CD-11-Decompilation) | dans Recompa (dépôt renommé en RSDKModding/RSDKv3-Decompilation) |
@@ -77,4 +77,4 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | 🅡 | Gen2Recomped (Pokémon Or/Argent) | Game Boy Color | Recomp | [UNDERdecoded/Gen2Recomped](https://github.com/UNDERdecoded/Gen2Recomped) | dans Recompa |
 | 🅡 | Yoshi's Island (SMA3 Recomp) | Game Boy Advance | Recomp | [Edwin2929/sma3-recomp-android.](https://github.com/Edwin2929/sma3-recomp-android.) | dans Recompa |
 | 🅡 | NFS Underground 2 Revived | PC | Recomp | [mininxd/NFSU2-Revived-Android](https://github.com/mininxd/NFSU2-Revived-Android) | dans Recompa |
-| ✅ | GBA Duo | Game Boy Advance | Émulateur | [khumam/gba-duo](https://github.com/khumam/gba-duo) | v1.0.4 (2026-11-30) — gbaduo-v1.0.4.apk |
+| ✅ | GBA Duo | Game Boy Advance | Émulateur | [khumam/gba-duo](https://github.com/khumam/gba-duo) | v1.0.5 (2026-12-02) — gbaduo-v1.0.5.apk |
