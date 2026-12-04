@@ -1,4 +1,4 @@
-# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-03T00:18:08Z)
+# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-04T00:19:02Z)
 1nsec/naruto-the-broken-bond-android-port
 999sian/melee-pc
 999sian/minish-cap
@@ -101,6 +101,7 @@ buku313/skate3-mobile
 burnermanx/emotionalsense-p3
 bvschaik/julius
 callumjenkins/pc-saturnbomberman
+camillerobin/bo1-recomp-android
 canavarit/crispydoom-android-port
 canavarit/wolfhound3d
 carlox33/the-simpsons-hit-and-run-android
@@ -243,6 +244,7 @@ doutorraposo/moonpearl
 dr3amyberry/callofrecomp
 dracinn/severed-chains-android
 dracula-reborn/princeofpersia2008-android-port
+dracula-reborn/xmen-origins-wolverine-android
 drakfix/mml_modernization-project
 drizztdourden08/relic-of-the-past
 ds17f/andropolis
@@ -271,7 +273,6 @@ ekyso/sts2-launcher
 elasota/aerofoil
 eliasm4r/wondersbeyondrecomp
 elkiro1311/smrpg-recompiled-android
-elspeththepict/s1forever
 elvlin/exvius-offline
 erickgxbriel/littlerecomp
 erickmendes22/gow3_android_daedalus_fork
@@ -297,6 +298,7 @@ fiksr/yuno-android
 firestarter1996/droidosaur
 fireworksky/tml-pocket-launcher
 fizl0/opentennis
+flappyrecreator/flappyb64bitandroid
 fleetingheart/ksre
 flyngmt/nookery
 fractalstudio-sd/rally2-recomp-android
@@ -617,6 +619,7 @@ nazatric/protodroid
 nepotira/smo-recomp-android
 nevertheaxolot/bloodyroar2mobilerecomp
 nezara/opencrown-pc
+nicekaleido/thor-raider-1-3
 nikoltu/w3androidengine
 nikoltu/wargushd-android
 nitanmarcel/darkest-fear-libgdx
@@ -661,6 +664,7 @@ patt92/recvx-native
 pauloubirajara/asuras-wrath-recomp
 pavelgajdo/tlou-remastered-android-universal
 peiikai/lasrecomp
+peiikai/retri
 pelya/openttd-android
 pettersdark/symphonyrecomp-dual
 pettersdark/symphonyrecomp-ultimate
@@ -683,6 +687,7 @@ phys-winner/pc_decomp_void
 piecarlos/circle-of-moon-recomp
 pixdel/ssarecomp-android
 plasticcog/720_degrees-pc_port
+plastiquewind/batmanarkhamcityrecomp
 player124413/looking-glass-android-edition
 player124413/madagascar-android-port
 player124413/segasonic-port
@@ -957,7 +962,9 @@ yairm210/unciv
 yancharkin/spelunkyclassichd
 yapel/torchlight-recomp
 yassinsolim/aw-recomp
+yassinsolim/bo3-recomp
 yassinsolim/cod4-recomp
+yassinsolim/ghosts-recomp
 yassinsolim/mw2-recomp
 yassinsolim/mw3-recomp
 yeager/firestaff
