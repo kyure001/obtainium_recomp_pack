@@ -1,4 +1,4 @@
-# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-05T06:18:07Z)
+# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-06T06:18:07Z)
 1nsec/naruto-the-broken-bond-android-port
 999sian/melee-pc
 999sian/minish-cap
@@ -684,7 +684,6 @@ phys-winner/pc_decomp_ut3
 phys-winner/pc_decomp_void
 piecarlos/circle-of-moon-recomp
 pixdel/ssarecomp-android
-plasticcog/720_degrees-pc_port
 plastiquewind/batmanarkhamcityrecomp
 player124413/looking-glass-android-edition
 player124413/madagascar-android-port
