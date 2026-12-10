@@ -1,4 +1,4 @@
-# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-09T14:23:40Z)
+# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-10T14:22:37Z)
 1nsec/naruto-the-broken-bond-android-port
 8bitninja64/tenchuz-pc
 999sian/melee-pc
@@ -39,6 +39,7 @@ andiweli/openmw-android
 andiweli/unreal-android
 andiweli/ut99-android
 andiweli/zgloom-android
+andrewaltimit/legend-of-legaia-re
 andrewnakas/gtav-recomp
 andrewnakas/skate3-android
 andreyvelsk/com.mobilerpgpack.phone
@@ -60,6 +61,7 @@ aureliob/totk-android
 ausnick2001/openff3-enhanced
 avanger10/minecraft-4j
 awkto/sonic-cd-timeflash
+awkto/sonic123-mobile
 awkto/sonicmania-mobile
 ayaanyx7/old-spa-android
 ayanokoji-io/manhunt
@@ -68,6 +70,7 @@ baliebox4916/daytona-arcade-recomp
 base64e/the-jolly-gang-s-misadventures-in-africa-android-port
 batinium/gta-stories-recompiled
 belmantegu/3dworldrecomp
+belmantegu/castlevaniarecomp
 belmantegu/celesteandroid
 belmantegu/hytalemobile
 belmantegu/rainworldandroid
@@ -188,6 +191,7 @@ cybric7/mousedroid
 cyxx/igor
 dabdavis/eqoa-rust-client-vanilla
 daid/emptyepsilon
+dain98/crossdroid
 dakaufeeboii/galar-native-android
 daniele-rapagnani/alephone-android
 danillogical/gzselaco-android
@@ -240,6 +244,7 @@ desm0nt/pillars-of-eternity-port
 desm0nt/torchlight2-port
 devzer0d4y/megaman64recompiled-mobile
 dezer04/sb3utage-indo
+dfdx047/bonfire
 dfdx047/dbz3-android
 dfdx047/dragon-burst
 dfdx047/hiddenleaf
@@ -286,6 +291,7 @@ eaprules/nova3-native-arm
 eboody/castlevania-revamped-open-source-edition
 eboody/castlevania_mx_android
 eddizege/ankanative
+eddizege/ankanative-bananza
 eddygamedev/bioshock1-native-recomp
 eddygamedev/contralow-android-recomp
 edeegg/legends-recomp
@@ -580,6 +586,7 @@ linkzenic/zelda64recomp
 linkzenic/zelda64recomp-android
 liveteklol/fruity-prime
 llcoolt/paper-cut
+lookingcoding/hulk-ultimate-destruction-recomp-xbox-ver-
 lordingard/sacred-stones-recomp
 lordingard/sacredstonesrecomp
 lov3que/pes4-android
@@ -658,6 +665,7 @@ moonfire2560/rsdkv2-decompilation-android
 moralesrenzo31-dot/warofthemonsters-android
 morerokk/mhgurecomp
 moronigranja/alabaster-android
+mosestyle/zeusdroid
 mostardor/adolfheim-android
 motaviaworks/psivrecomp
 mr4xd3mn/perfect-dark-android
@@ -687,6 +695,7 @@ nevertheaxolot/bloodyroar2mobilerecomp
 nezara/opencrown-pc
 nicekaleido/thor-raider-1-3
 nicolasspaiva/dmc3-android
+nightmoon-kill/rbo-android-ports
 nikoltu/w3androidengine
 nikoltu/wargushd-android
 nitanmarcel/darkest-fear-libgdx
@@ -801,7 +810,6 @@ rashevskyv/atomic-bomberman
 rayishere0/igi-2-covert-strike-android
 rayishere0/project-igi-android-port
 raykafpp/bmx-xxx-recomp-android
-rbabbit/wz-android
 re4leonmeow/residentevil1996android
 realtommygreen/ja2-reborn
 recomp-code/dbz-bt4
@@ -944,7 +952,7 @@ tanookistudios/supermarioallstarsrecomp
 teamgdb/yakumo
 templarservant/belthasarproject
 teton-dev/cerulean
-teton-dev/exaltds
+teton-dev/emblemds
 teton-dev/somniel
 thatguymcd/dkr-r
 thatguymcd/rocket-r
@@ -972,6 +980,7 @@ tokeneffortports/recompiledsteel
 tralalerotralala-png/castlevania-gos-android
 troyedwardsjr/z2rs
 trythesauceboss/pokewilds-godot
+ttom795/fallout_android
 ttom795/lbm_android
 ttom795/lms_android
 ttom795/oblivion_android
@@ -981,6 +990,7 @@ tywill1027-bot/shadowrecompds
 udarmolota/oxydroid
 udarmolota/pridroid
 udarmolota/rimdroid
+udarmolota/state-of-decay
 udarmolota/stormdroid
 udarmolota/syxdroid
 udarmolota/valdroid
@@ -1074,6 +1084,7 @@ zaydme/openaok
 zephelinn/bo1-ascension-arm64
 zeranemesis/marioparty4
 zeranemesis/sms-port
+zexk/portable-ops-native
 zfitness/gow3_android
 zhes-20/r.e.p.o.e.v.r
 zhouwuqi/noitadroid
