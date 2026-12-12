@@ -1,4 +1,4 @@
-# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-11T18:29:33Z)
+# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-12T06:17:26Z)
 1nsec/naruto-the-broken-bond-android-port
 8bitninja64/tenchuz-pc
 999sian/melee-pc
@@ -1086,6 +1086,7 @@ yassinsolim/cod4-recomp
 yassinsolim/ghosts-recomp
 yassinsolim/mw2-recomp
 yassinsolim/mw3-recomp
+yassinsolim/waw-recomp
 yeager/firestaff
 yestermester/thesimpsonsgamerecomp
 yeticarus/smw-android
@@ -1097,6 +1098,7 @@ yuutatsubasa/chaotixrecompiled
 yuutatsubasa/free-riders-recompiled
 zaps166/nfsiise
 zaydme/openaok
+zeldawwhdrecomp/zeldawwhdrecomp
 zephelinn/bo1-ascension-arm64
 zeranemesis/marioparty4
 zeranemesis/sms-port
