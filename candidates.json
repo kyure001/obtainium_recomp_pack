@@ -553,6 +553,212 @@
       "console": "Game Boy Advance",
       "family": "Emulator",
       "about": "Lecteur GBA/GBC/GB pour consoles double écran : jeu en haut, compagnon personnalisable en bas (cartes, inventaire lus en mémoire, packs par jeu)."
+    },
+    {
+      "name": "LittleBigPlanet (Vita, Thor)",
+      "repo": "aynthor-recomps/littlebigplanet-vita",
+      "cat": "Recomp",
+      "console": "PlayStation Vita",
+      "about": "LittleBigPlanet PS Vita en natif sur la Thor, sur les deux écrans. Copie européenne du jeu (mise à jour 1.22) et firmware Vita officiel à fournir ; convertisseur PC/Mac facultatif."
+    },
+    {
+      "name": "Dragon Ball Z Infinite World / Budokai 4 (Thor)",
+      "repo": "aynthor-recomps/dragon-ball-z-infinite-world",
+      "cat": "Recomp",
+      "console": "PlayStation 2",
+      "about": "Dragon Ball Z: Infinite World ou Budokai 4 en natif sur la Thor ; l'appli construit le jeu à partir de votre propre ISO."
+    },
+    {
+      "name": "Pokémon HeartGold (Thor)",
+      "repo": "aynthor-recomps/pokemon-heartgold",
+      "cat": "Recomp",
+      "console": "Nintendo DS",
+      "about": "Pokémon Or HeartGold en natif sur les deux écrans de la Thor ; l'appli prépare le jeu à partir de votre propre .nds."
+    },
+    {
+      "name": "Ocarina of Time 3D (Thor)",
+      "repo": "aynthor-recomps/ocarina-3d",
+      "cat": "Recomp",
+      "console": "Nintendo 3DS",
+      "keep": true,
+      "about": "Zelda Ocarina of Time 3D sur la Thor : deux écrans, 16:9, commandes Thor. Copie européenne du jeu à fournir, convertie sur l'appareil."
+    },
+    {
+      "name": "Resident Evil 2 Recomp (Thor)",
+      "repo": "RetroWave64/re2-recomp",
+      "cat": "Recomp",
+      "console": "PC",
+      "keep": true,
+      "about": "Resident Evil 2 (PC GOG) recompilé pour la Thor, avec carte sur l'écran du bas. Exécutables et dossiers de votre copie GOG à fournir (env. 880 Mo), recompilés sur l'appareil."
+    },
+    {
+      "name": "Pokémon Añil double écran (indigo-recomp)",
+      "repo": "adrigm/indigo-recomp",
+      "cat": "Recomp",
+      "console": "Game Boy Advance",
+      "about": "Pokémon Añil (jeu de fans) en arm64 avec panneau natif sur l'écran du bas de la Thor (équipe, Pokédex, carte). Votre copie du jeu à importer. Bêta."
+    },
+    {
+      "name": "Might and Magic 7 Duo",
+      "repo": "yakalmighty/Might-and-Magic-7-Duo",
+      "cat": "Réimplémentation",
+      "console": "PC",
+      "keep": true,
+      "filter": "arm64\\.apk$",
+      "about": "Might and Magic VII en version double écran pour consoles Android. Fichiers du jeu à fournir."
+    },
+    {
+      "name": "Leisure Suit Larry 2 Duo",
+      "repo": "yakalmighty/leisure-suit-larry-2-duo",
+      "cat": "Mod",
+      "console": "PC",
+      "about": "Leisure Suit Larry 2 en double écran (moteur ScummVM) avec indices selon la pièce et commandes manette. Fichiers RESOURCE.* du jeu à fournir. Préversion testée sur Retroid."
+    },
+    {
+      "name": "DS-XIV (Final Fantasy XIV)",
+      "repo": "NoName4U/DS-XIV",
+      "cat": "Compagnon",
+      "console": "PC",
+      "about": "Appli deux écrans pensée manette pour Final Fantasy XIV sur consoles Android double écran. Compte FFXIV requis."
+    },
+    {
+      "name": "DSnes",
+      "repo": "zhelon/DSnes",
+      "cat": "Émulateur",
+      "console": "Super Nintendo",
+      "family": "Emulator",
+      "about": "Émulateur Super Nintendo (bsnes) avec compagnon sur le second écran (mémoire du jeu en direct, Super Mario Kart, Super Metroid…), pensé pour la Thor. ROM à fournir."
+    },
+    {
+      "name": "INTVDS",
+      "repo": "revmojo/INTVDS",
+      "cat": "Émulateur",
+      "console": "Intellivision",
+      "family": "Emulator",
+      "about": "Émulateur Intellivision double écran pour la Thor (cœur FreeIntv), clavier de la manette sur l'écran du bas. BIOS (exec.bin, grom.bin) et jeux à fournir."
+    },
+    {
+      "name": "DualCheevos",
+      "repo": "zhelon/DualCheevos",
+      "cat": "Compagnon",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "filter": "arm64-v8a\\.apk$",
+      "about": "Compagnon RetroAchievements pour le second écran des consoles Android double écran."
+    },
+    {
+      "name": "Twin Launcher",
+      "repo": "K1M5AN/Twin-Launcher",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Lanceur léger pour les deux écrans de la Thor : jeu sélectionné en haut (13 styles), bibliothèque en bas, détection des émulateurs."
+    },
+    {
+      "name": "Thor Wave",
+      "repo": "turnerlincoln467-blip/Thor-Wave",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Lanceur de jeux façon console pour la Thor et autres consoles Android."
+    },
+    {
+      "name": "Lite Launcher",
+      "repo": "zero-cean/lite-launcher",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Lanceur Android 13+ ultra-léger et hors ligne, entièrement utilisable à la manette."
+    },
+    {
+      "name": "Thor Script Manager",
+      "repo": "BrianJr03/thor-script-manager",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Installe et gère des scripts shell sur la Thor (sauvegardes d'émulateurs et de jeux PC, export entre appareils), à la manette sur les deux écrans. Root nécessaire pour les scripts."
+    },
+    {
+      "name": "Thor Tuner",
+      "repo": "CamdenDk/thor-tuner",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Réglages tout-en-un pour la Thor : gouverneur par jeu, gestion de la veille, haut-parleurs… Version sans Magisk."
+    },
+    {
+      "name": "Thor Guard",
+      "repo": "iReported504/ayn-thor-guard",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Gestion mémoire, CPU et audio de la Thor pour limiter les fermetures inattendues de jeux et d'émulateurs."
+    },
+    {
+      "name": "Thor Rescreen",
+      "repo": "DarkLucario/Thor-Rescreen",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Accès à la courbe gamma de l'écran du bas de la Thor pour l'ajuster."
+    },
+    {
+      "name": "kirin",
+      "repo": "Hiero/kirin",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Gestionnaire de fenêtres en colonnes sur les deux écrans de la Thor, piloté à la manette. Root, Android 13 d'origine, version précoce (L3 + R3 pendant 2 s pour l'arrêter)."
+    },
+    {
+      "name": "Dynasty Warriors 8 Recomp",
+      "repo": "haha2345/dw8-recomp",
+      "cat": "Recomp",
+      "console": "PC",
+      "about": "Dynasty Warriors 8: Xtreme Legends (PC) recompilé en arm64, build pour Retroid Pocket 6. Dossier du jeu PC à fournir. Expérimental."
+    },
+    {
+      "name": "Earthworm Jim 3D Recomp",
+      "repo": "Mistermat2/ewj3d-recomp",
+      "cat": "Recomp",
+      "console": "Nintendo 64",
+      "about": "Earthworm Jim 3D (N64) recompilé pour Android, avec correctifs écran large. ROM USA à fournir."
+    },
+    {
+      "name": "Shrek SuperSlam (Crumpetdash)",
+      "repo": "BannedPenta01/Crumpetdash",
+      "cat": "Recomp",
+      "console": "GameCube",
+      "about": "Shrek SuperSlam (GameCube) pour Android : jeu en ligne à rollback, écran large, 120 i/s. Image disque à fournir. Expérimental."
+    },
+    {
+      "name": "LittleBigRecomp (PSP)",
+      "repo": "notsagxyz/LittleBigRecomp",
+      "cat": "Recomp",
+      "console": "PSP",
+      "about": "LittleBigPlanet PSP en natif sur Android, sans émulateur. ISO USA (UCUS-98744) à fournir, préparé sur l'appareil au premier lancement."
+    },
+    {
+      "name": "Skyward Sword HD Recomp",
+      "repo": "printfFriendo/SkyRecomp-Android",
+      "cat": "Recomp",
+      "console": "Switch",
+      "about": "Zelda Skyward Sword HD recompilé en arm64/Vulkan. romfs et exefs de votre copie à importer ; FSR 1, gyroscope."
+    },
+    {
+      "name": "Digimon Rumble Arena Recomp",
+      "repo": "aoxzh/digimon-rumble-arena-recomp",
+      "cat": "Recomp",
+      "console": "PlayStation",
+      "filter": "android-arm64\\.apk$",
+      "about": "Digimon Rumble Arena (PS1) recompilé statiquement, version Android arm64. Copie du jeu à fournir."
+    },
+    {
+      "name": "Là-haut (Disney Pixar Up) Recomp",
+      "repo": "base64E/Disney-Pixar-Up-Android-Port-Recomp-",
+      "cat": "Recomp",
+      "console": "PlayStation 2",
+      "about": "Là-haut (PS2) recompilé pour Android (Vulkan). ISO à fournir. Expérimental : le jeu se lance, glitches graphiques possibles."
     }
   ]
 }
