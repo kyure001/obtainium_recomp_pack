@@ -1,4 +1,4 @@
-# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-12T06:17:26Z)
+# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-12T12:17:26Z)
 1nsec/naruto-the-broken-bond-android-port
 8bitninja64/tenchuz-pc
 999sian/melee-pc
