@@ -1,4 +1,4 @@
-# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-13T13:05:36Z)
+# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-14T18:28:33Z)
 1nsec/naruto-the-broken-bond-android-port
 8bitninja64/tenchuz-pc
 999sian/melee-pc
@@ -72,7 +72,9 @@ awkto/sonic-cd-timeflash
 awkto/sonic123-mobile
 awkto/sonicmania-mobile
 ayaanyx7/old-spa-android
+ayaanyx7/sonic-pocket-adventure-redux-android
 ayanokoji-io/manhunt
+aziib/runefactory4special-androidport
 b0realis/shandalargodot
 baliebox4916/daytona-arcade-recomp
 base64e/the-jolly-gang-s-misadventures-in-africa-android-port
@@ -238,6 +240,7 @@ decycle/lily
 dedecidao/wrecked-metal
 deez-coder/buckdroid-roulette
 deez-coder/machine-party-android-port
+deez-coder/ori-blind-forest-android-port
 deez-coder/smo-android-port
 deivid22srk/2the-simpsons-hit-and-run-android
 deivid22srk/dk64-recomp-android
@@ -290,6 +293,7 @@ douglashalse/ssx3recompandroid
 doukutsu-rs/doukutsu-rs
 doutorraposo/moonpearl
 dr3amyberry/callofrecomp
+dr3amyberry/case-recomp
 dracinn/severed-chains-android
 dracula-reborn/princeofpersia2008-android-port
 dracula-reborn/xmen-origins-wolverine-android
@@ -732,6 +736,7 @@ naisenshin/shulkds
 nathanialf/ico-pc
 nautilusbits/mdk-sdl
 nayo186/aloneinthedarkclassicreborn
+nayo186/thenewnightmareclassicreborn
 nayo186/timegateclassicreborn
 nazatric/protodroid
 nepotira/smo-recomp-android
@@ -764,6 +769,7 @@ ogdanimal/goemon64recomp-android
 ogdanimal/hybridheaven-recomp
 ogdanimal/skiesofarcadialegends-recomp
 okebuddy/wf-plus
+olivergrosche/day-of-the-viper-3d
 omegauwur/silksongandroid-achievements
 onederson/the-3rd-birthday-recomp-android
 open-gd/opengd
@@ -781,6 +787,7 @@ owaissseeee/godhand-android-port
 oxide-shift/emergencenative
 oxide-shift/fightnight3ogx
 p1r4n351/hwaoc-android
+p1r4n351/oot-android
 pablocpas/opencmr2
 pakompom/spacerangershd_fpc
 papand7/007-nightfire-remastered
@@ -801,6 +808,7 @@ phobos665/gladius-recomp
 phobos665/rainbow-six-three-recomp
 phobos665/split2-recomp
 phobos665/turok-evolution-recomp
+phoenix-nagase/alphaville
 phys-winner/pc_decomp_bs1
 phys-winner/pc_decomp_cdre
 phys-winner/pc_decomp_frstp
@@ -892,6 +900,7 @@ retrowave64/re3-recomp
 revers-br/0ad-android-releases
 revvv991/uncharted-android
 richardyusan/multihero-android
+rinto02/shadow-of-the-tomb-raider-android
 robbert229/lrr-portable
 robiasthetieper/open-blood-money
 rodoly/harvestmoonanimalparaderecomp
@@ -924,6 +933,7 @@ sangraphic/postvoidmobile
 sansnope/marathonrecomp-android
 sansnope/unleashedrecomp-android
 santiquiroz/gears-of-war-2-pc-port
+santolege/thousandarmsandroid
 saschb2b/mega-man-battle-network-cyberworld-endless
 sawtoothcurtis/openxiii
 sdkflux11/postal1-android
@@ -1100,17 +1110,21 @@ witherblitz/nsmb-wii-recompilation
 wlfn1116/opentyrian2000-engaged
 wojnstup/banananative-compilationfix
 wonderland123-pts/almr-liddell
+wootbeer/btechrecomp
 wootbeer/btgarecomp
 wootbeer/descent-android
 wootbeer/descent2-android
 wootbeer/gotandroid
 wootbeer/gsrandroid
 wootbeer/jillandroid
+wootbeer/micromandecomp
+wootbeer/mmdos-duo
 wootbeer/opcarnagedecomp
 wootbeer/ortarecomp
 wootbeer/pbfandroid
 wootbeer/snprecomp
 wootbeer/warecomp
+wootbeer/zoopdecomp
 wszqkzqk/pvz-portable
 wwesun2000/mikazuki-x3
 xenophobentx/takedawn
@@ -1172,20 +1186,25 @@ zwaetschge/assassins-creed-android
 zwaetschge/assassins-creed-brotherhood-android
 zwaetschge/assassins-creed-revelations-android
 zwaetschge/baldurs-gate-3-android
+zwaetschge/bioshock-infinite-android-recomp
 zwaetschge/burnout-paradise-android
 zwaetschge/dead-estate-android
 zwaetschge/dead-island-android
+zwaetschge/dishonored-android
 zwaetschge/far-cry-2-android
 zwaetschge/far-cry-3-android
+zwaetschge/kingdom-come-deliverance-2-android
 zwaetschge/mewgenics-android
 zwaetschge/no-im-not-a-human-android
 zwaetschge/outlast-android
 zwaetschge/pizza-tower-android
 zwaetschge/resident-evil-2-android
+zwaetschge/rustler-android
 zwaetschge/schedule-1-android
 zwaetschge/sims-legacy-android
 zwaetschge/superhot-android
 zwaetschge/the-cabin-factory-android
+zwaetschge/the-oregon-trail-android
 zwaetschge/theforest-android
 zwaetschge/trackmania-turbo-android
 zwaetschge/watch-dogs-android
