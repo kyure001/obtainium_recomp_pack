@@ -1,6 +1,6 @@
 # État des candidats
 
-Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car disponible dans [Recompa](https://recompa.app) (liste : recompa.app (1209 dépôts)). ♻️ = déjà dans le pack RJNY. ↪️ = autre port du même jeu retenu. ⛔ = pas d'APK publié. ⚠️ = dépôt inaccessible.
+Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car disponible dans [Recompa](https://recompa.app) (liste : recompa.app (1226 dépôts)). ♻️ = déjà dans le pack RJNY. ↪️ = autre port du même jeu retenu. ⛔ = pas d'APK publié. ⚠️ = dépôt inaccessible.
 
 | | Port | Console | Type | Dépôt | Détail |
 |---|---|---|---|---|---|
@@ -82,12 +82,12 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | Dragon Ball Z Infinite World / Budokai 4 (Thor) | PlayStation 2 | Recomp | [aynthor-recomps/dragon-ball-z-infinite-world](https://github.com/aynthor-recomps/dragon-ball-z-infinite-world) | v1.1 (2026-12-09) — DBZ-Converter-Android.apk |
 | ✅ | Pokémon HeartGold (Thor) | Nintendo DS | Recomp | [aynthor-recomps/pokemon-heartgold](https://github.com/aynthor-recomps/pokemon-heartgold) | v1.0 (2026-12-10) — HeartGold-Thor.apk |
 | ✅ | Ocarina of Time 3D (Thor) | Nintendo 3DS | Recomp | [aynthor-recomps/ocarina-3d](https://github.com/aynthor-recomps/ocarina-3d) | v1.0 (2026-12-10) — Ocarina3D-Converter-Android.apk |
-| ✅ | Resident Evil 2 Recomp (Thor) | PC | Recomp | [RetroWave64/re2-recomp](https://github.com/RetroWave64/re2-recomp) | v0.1.0 (2026-12-10) — re2-recomp-v0.1.0-android-arm64.apk |
+| ✅ | Resident Evil 2 Recomp (Thor) | PC | Recomp | [RetroWave64/re2-recomp](https://github.com/RetroWave64/re2-recomp) | v0.2.0 (2026-12-15) — re2-recomp-v0.2.0-android-arm64.apk |
 | ✅ | Pokémon Añil double écran (indigo-recomp) | Game Boy Advance | Recomp | [adrigm/indigo-recomp](https://github.com/adrigm/indigo-recomp) | v0.4.0-beta.1 (2026-12-12) — indigo-0.4.0-beta.1-arm64-v8a.apk |
 | ✅ | Might and Magic 7 Duo | PC | Réimplémentation | [yakalmighty/Might-and-Magic-7-Duo](https://github.com/yakalmighty/Might-and-Magic-7-Duo) | v0.2.6 (2026-12-06) — Might-and-Magic-7D-0.2.6-arm64.apk |
 | ✅ | Leisure Suit Larry 2 Duo | PC | Mod | [yakalmighty/leisure-suit-larry-2-duo](https://github.com/yakalmighty/leisure-suit-larry-2-duo) | retroid-preview-1 (2026-12-09) — Leisure.suit.Larry.2.Duo.beta.0.1.0.apk |
 | ✅ | DS-XIV (Final Fantasy XIV) | PC | Compagnon | [NoName4U/DS-XIV](https://github.com/NoName4U/DS-XIV) | v0.9.2 (2026-12-10) — DS-XIV-0.9.2.apk |
-| ✅ | DSnes | Super Nintendo | Émulateur | [zhelon/DSnes](https://github.com/zhelon/DSnes) | v0.8.0 (2026-12-14) — DSnes-v0.8.0.apk |
+| ✅ | DSnes | Super Nintendo | Émulateur | [zhelon/DSnes](https://github.com/zhelon/DSnes) | v0.11.0 (2026-12-15) — DSnes-v0.11.0.apk |
 | ✅ | INTVDS | Intellivision | Émulateur | [revmojo/INTVDS](https://github.com/revmojo/INTVDS) | v0.3 (2026-12-08) — INTVDS-v0.3.apk |
 | ✅ | DualCheevos | Outil Thor | Compagnon | [zhelon/DualCheevos](https://github.com/zhelon/DualCheevos) | v0.4.0 (2026-12-10) — DualCheevos-v0.4.0-arm64-v8a.apk |
 | ✅ | Twin Launcher | Outil Thor | Outil | [K1M5AN/Twin-Launcher](https://github.com/K1M5AN/Twin-Launcher) | v1.2.1 (2026-12-14) — TwinLauncher-1.2.1.apk |
