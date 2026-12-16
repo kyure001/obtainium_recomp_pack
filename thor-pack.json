@@ -406,21 +406,6 @@
       "allowIdChange": true
     },
     {
-      "id": "thorpack.mistermat2.ewj3d.recomp",
-      "url": "https://github.com/Mistermat2/ewj3d-recomp",
-      "author": "Mistermat2",
-      "name": "Earthworm Jim 3D Recomp",
-      "otherAssetUrls": null,
-      "apkUrls": null,
-      "preferredApkIndex": 0,
-      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"sortMethodChoice\": \"date\", \"useLatestAssetDateAsReleaseDate\": false, \"releaseTitleAsVersion\": false, \"github-creds\": \"\", \"GHReqPrefix\": \"\", \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"Earthworm Jim 3D Recomp\", \"appAuthor\": \"\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"[Recomp] Earthworm Jim 3D (N64) recompilé pour Android, avec correctifs écran large. ROM USA à fournir. Données de jeu à fournir.\", \"refreshBeforeDownload\": false, \"includeZips\": false, \"zippedApkFilterRegEx\": \"\"}",
-      "categories": [
-        "Nintendo 64"
-      ],
-      "overrideSource": "GitHub",
-      "allowIdChange": true
-    },
-    {
       "id": "thorpack.bannedpenta01.crumpetdash",
       "url": "https://github.com/BannedPenta01/Crumpetdash",
       "author": "BannedPenta01",
@@ -431,21 +416,6 @@
       "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"sortMethodChoice\": \"date\", \"useLatestAssetDateAsReleaseDate\": false, \"releaseTitleAsVersion\": false, \"github-creds\": \"\", \"GHReqPrefix\": \"\", \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"Shrek SuperSlam (Crumpetdash)\", \"appAuthor\": \"\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"[Recomp] Shrek SuperSlam (GameCube) pour Android : jeu en ligne à rollback, écran large, 120 i/s. Image disque à fournir. Expérimental. Données de jeu à fournir.\", \"refreshBeforeDownload\": false, \"includeZips\": false, \"zippedApkFilterRegEx\": \"\"}",
       "categories": [
         "GameCube"
-      ],
-      "overrideSource": "GitHub",
-      "allowIdChange": true
-    },
-    {
-      "id": "thorpack.notsagxyz.littlebigrecomp",
-      "url": "https://github.com/notsagxyz/LittleBigRecomp",
-      "author": "notsagxyz",
-      "name": "LittleBigRecomp (PSP)",
-      "otherAssetUrls": null,
-      "apkUrls": null,
-      "preferredApkIndex": 0,
-      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"sortMethodChoice\": \"date\", \"useLatestAssetDateAsReleaseDate\": false, \"releaseTitleAsVersion\": false, \"github-creds\": \"\", \"GHReqPrefix\": \"\", \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"LittleBigRecomp (PSP)\", \"appAuthor\": \"\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"[Recomp] LittleBigPlanet PSP en natif sur Android, sans émulateur. ISO USA (UCUS-98744) à fournir, préparé sur l'appareil au premier lancement. Données de jeu à fournir.\", \"refreshBeforeDownload\": false, \"includeZips\": false, \"zippedApkFilterRegEx\": \"\"}",
-      "categories": [
-        "PSP"
       ],
       "overrideSource": "GitHub",
       "allowIdChange": true
@@ -512,7 +482,7 @@
     }
   ],
   "settings": {
-    "categories": "{\"Nintendo 64\": 4293467747, \"Emulator\": 4282153945, \"Utilities\": 4284513675, \"PlayStation Vita\": 4288585374, \"PlayStation 2\": 4281219502, \"Nintendo DS\": 4288585374, \"Nintendo 3DS\": 4288585374, \"PC\": 4288585374, \"Game Boy Advance\": 4291460961, \"GameCube\": 4286336511, \"PSP\": 4288585374, \"Switch\": 4288585374, \"PlayStation\": 4283001054, \"Pack\": 4284513675}",
+    "categories": "{\"Nintendo 64\": 4293467747, \"Emulator\": 4282153945, \"Utilities\": 4284513675, \"PlayStation Vita\": 4288585374, \"PlayStation 2\": 4281219502, \"Nintendo DS\": 4288585374, \"Nintendo 3DS\": 4288585374, \"PC\": 4288585374, \"Game Boy Advance\": 4291460961, \"GameCube\": 4286336511, \"Switch\": 4288585374, \"PlayStation\": 4283001054, \"Pack\": 4284513675}",
     "groupByCategory": true
   }
 }

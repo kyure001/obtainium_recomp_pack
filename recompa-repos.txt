@@ -1,4 +1,4 @@
-# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-15T22:25:51Z)
+# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-16T12:17:32Z)
 0xm3trix/elden-native
 1nsec/naruto-the-broken-bond-android-port
 8bitninja64/tenchuz-pc
@@ -66,6 +66,7 @@ arnaldolima1/gow-ghost-of-sparta-pc
 artemsupa/sims-bustin-out-recomp
 aschaeffer9/greenscreen-89
 astola-studio/zumadeluxeandroid
+atsb/hiigara
 aureliob/banjorecomp-android
 aureliob/totk-android
 ausnick2001/openff3-enhanced
@@ -78,6 +79,7 @@ ayaanyx7/sonic-pocket-adventure-redux-android
 ayanokoji-io/manhunt
 aziib/runefactory3special-androidport
 aziib/runefactory4special-androidport
+aziib/sosawl-androidport
 b0realis/shandalargodot
 baliebox4916/daytona-arcade-recomp
 base64e/the-jolly-gang-s-misadventures-in-africa-android-port
@@ -154,6 +156,7 @@ chokage/fear-and-hunger-2-termina-mobile
 chokage/fear-and-hunger-android-application
 chris43123/paperboat
 chrissotraidis/kartpad
+christopher0309/mua-android
 chuddiethepooh/mega-man-legends-recomp
 chupathingyce/chupathingyce
 citrongames/dora64
@@ -356,6 +359,7 @@ etonedemid/zomdroid-
 eugene373/cod-boz-partially-decompiled
 eukaryot/sonic3air
 evilhazzard/rehomm4
+ewing002/fury-of-the-furries-native
 exl/gish
 exl/kenlab3d
 exult/exult
@@ -492,6 +496,7 @@ inferno3118/ember-red-portable
 inkmaker-droid/darkengine
 innersargento/renut-android
 iruma-chi/knife-android-
+itsendymion/skies-eternal
 itskenny0/titanic-godot
 ivancvetanovic/penumbra-and-the-castle-of-shadows-enhanced
 ivanitos-x/eduke32-android
@@ -706,6 +711,7 @@ mininxd/nfsu2-revived-android
 mircowuffwuff/super-mario-bros.-remastered-android
 missingno7/pre2_port
 missingthepixel/mtr-gwre2
+mistermat2/ewj3d-recomp
 mithrandirthebrave/re6-recomp
 mjkoo/isle-portable
 mobileuo/mobileuo
@@ -741,6 +747,7 @@ mszula/wacki
 mydemonguy/south-park-n64-
 mymes1/marathon-recomp-android
 mysorez/generalszh-android-port
+mysterion3201/sr388-recharted
 n0madic/starcraft64-recomp
 n1v0k/d2android-releases
 n1v0k/d2r-rakanishu
@@ -765,6 +772,7 @@ nitanmarcel/darkest-fear-libgdx
 nitorikoskye/n-larged-xs
 noahvl/birdman64
 notquite28/gravity-rush-recomp
+notsagxyz/littlebigrecomp
 nozomisuperexpress/classicmacapeiron
 nsmbu-recomp/nsmbu-recomp
 nuggertime/hylics_android_port
@@ -848,6 +856,7 @@ plus-cloud/skyrimse-dualscreen
 poglyadyi/dirt2-android-arm64
 pokerogue-offline/pokerogue-offline
 popzol/heavenfall-ports-recomp
+portemon-nitro/portemon
 potatorecomp/b2hwii-android
 potatorecomp/b4s-android
 potatorecomp/cgt-xberecomp
@@ -856,6 +865,7 @@ potatorecomp/defjam-ffny-android
 potatorecomp/fatal-frame-collection-android
 potatorecomp/jstarsvictoryvsplus-psvita-android
 potatorecomp/re4wii-android
+potatorecomp/rumble-racing-android
 potatorecomp/underground-2-android
 poultrytumor/evertopia
 power-pudu/egg-of-time
@@ -867,6 +877,7 @@ pyrdacor/freeserf.net
 qret/zeldawwhd-android
 r0mn-creator/halo-ce-universal-fork
 rad1914/mario63-android
+radiatortwo/future_rust_cop
 raekwon1603/super_metroid-android
 rages4calm/earthbound-companion
 rages4calm/secret-of-the-stars-companion
@@ -912,6 +923,7 @@ retrowave64/re3-recomp
 revers-br/0ad-android-releases
 revvv991/uncharted-android
 richardyusan/multihero-android
+rinto02/rise-of-the-tomb-raider-android-aot
 rinto02/shadow-of-the-tomb-raider-android
 robbert229/lrr-portable
 robiasthetieper/open-blood-money
@@ -950,6 +962,7 @@ saschb2b/mega-man-battle-network-cyberworld-endless
 sawtoothcurtis/openxiii
 sdkflux11/postal1-android
 sdlpal/sdlpal
+sebsebseb1982/crusader-no-remorse-decomp
 sebsies/galaxymobile
 secondcoat/second-coat-london
 sempai3050-create/kirbymirrorrecomp
@@ -1103,6 +1116,7 @@ victorgbd/nfsmw-recompiled-mobile
 vinterus/mafia2-re
 vinterus/proto-re
 vinterus/spore-re
+vita-recomps/re-nova
 vita-recomps/ss-delta
 vita-recomps/utakata
 vitomiguelf/crashott-pc
@@ -1118,6 +1132,7 @@ wannamingo/doaxbv
 waterdish/2ship2harkinian-android
 waterdish/shipwright-android
 waterdish/zelda3-android
+wheatleyinspace/drae-udg-recompiled
 whylurking/isaacrecomp
 windroid-emu/recomp-zelda-3ds-android
 winterfarmer/bounce-android
