@@ -1,6 +1,6 @@
 # État des candidats
 
-Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car disponible dans [Recompa](https://recompa.app) (liste : recompa.app (1241 dépôts)). ♻️ = déjà dans le pack RJNY. ↪️ = autre port du même jeu retenu. ⛔ = pas d'APK publié. ⚠️ = dépôt inaccessible.
+Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car disponible dans [Recompa](https://recompa.app) (liste : recompa.app (1257 dépôts)). ♻️ = déjà dans le pack RJNY. ↪️ = autre port du même jeu retenu. ⛔ = pas d'APK publié. ⚠️ = dépôt inaccessible.
 
 | | Port | Console | Type | Dépôt | Détail |
 |---|---|---|---|---|---|
@@ -78,7 +78,7 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | 🅡 | Yoshi's Island (SMA3 Recomp) | Game Boy Advance | Recomp | [Edwin2929/sma3-recomp-android.](https://github.com/Edwin2929/sma3-recomp-android.) | dans Recompa |
 | 🅡 | NFS Underground 2 Revived | PC | Recomp | [mininxd/NFSU2-Revived-Android](https://github.com/mininxd/NFSU2-Revived-Android) | dans Recompa |
 | ✅ | GBA Duo | Game Boy Advance | Émulateur | [khumam/gba-duo](https://github.com/khumam/gba-duo) | v1.0.7 (2026-12-14) — gbaduo-v1.0.7.apk |
-| ✅ | LittleBigPlanet (Vita, Thor) | PlayStation Vita | Recomp | [aynthor-recomps/littlebigplanet-vita](https://github.com/aynthor-recomps/littlebigplanet-vita) | v1.9 (2026-12-16) — LittleBigPlanet.apk |
+| ✅ | LittleBigPlanet (Vita, Thor) | PlayStation Vita | Recomp | [aynthor-recomps/littlebigplanet-vita](https://github.com/aynthor-recomps/littlebigplanet-vita) | v2.0.1 (2026-12-16) — LittleBigPlanet.apk |
 | ✅ | Dragon Ball Z Infinite World / Budokai 4 (Thor) | PlayStation 2 | Recomp | [aynthor-recomps/dragon-ball-z-infinite-world](https://github.com/aynthor-recomps/dragon-ball-z-infinite-world) | v1.2 (2026-12-16) — DBZ-Converter-Android.apk |
 | ✅ | Pokémon HeartGold (Thor) | Nintendo DS | Recomp | [aynthor-recomps/pokemon-heartgold](https://github.com/aynthor-recomps/pokemon-heartgold) | v1.0 (2026-12-10) — HeartGold-Thor.apk |
 | ✅ | Ocarina of Time 3D (Thor) | Nintendo 3DS | Recomp | [aynthor-recomps/ocarina-3d](https://github.com/aynthor-recomps/ocarina-3d) | v1.0 (2026-12-10) — Ocarina3D-Converter-Android.apk |
@@ -96,7 +96,7 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | Thor Script Manager | Outil Thor | Outil | [BrianJr03/thor-script-manager](https://github.com/BrianJr03/thor-script-manager) | v1.12.0 (2026-12-16) — thor-script-manager-1.12.0.apk |
 | ✅ | Thor Tuner | Outil Thor | Outil | [CamdenDk/thor-tuner](https://github.com/CamdenDk/thor-tuner) | v5.5.0 (2026-12-13) — ThorTuner-5.5.0-No-Magisk.apk |
 | ✅ | Thor Guard | Outil Thor | Outil | [iReported504/ayn-thor-guard](https://github.com/iReported504/ayn-thor-guard) | v1.0 (2026-12-09) — ThorGuard-1.0.apk |
-| ✅ | Thor Rescreen | Outil Thor | Outil | [DarkLucario/Thor-Rescreen](https://github.com/DarkLucario/Thor-Rescreen) | v0.5 (2026-12-15) — ThorRescreen.apk |
+| ✅ | Thor Rescreen | Outil Thor | Outil | [DarkLucario/Thor-Rescreen](https://github.com/DarkLucario/Thor-Rescreen) | v0.6 (2026-12-16) — ThorRescreen.apk |
 | ✅ | kirin | Outil Thor | Outil | [Hiero/kirin](https://github.com/Hiero/kirin) | v0.1.0 (2026-12-07) — kirin-v0.1.0.apk |
 | ✅ | Dynasty Warriors 8 Recomp | PC | Recomp | [haha2345/dw8-recomp](https://github.com/haha2345/dw8-recomp) | v1.0.0 (2026-12-12) — dw8-recomp-rp6.apk |
 | 🅡 | Earthworm Jim 3D Recomp | Nintendo 64 | Recomp | [Mistermat2/ewj3d-recomp](https://github.com/Mistermat2/ewj3d-recomp) | dans Recompa |

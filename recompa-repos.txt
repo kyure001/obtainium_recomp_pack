@@ -1,4 +1,4 @@
-# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-16T12:17:32Z)
+# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-17T06:17:59Z)
 0xm3trix/elden-native
 1nsec/naruto-the-broken-bond-android-port
 8bitninja64/tenchuz-pc
@@ -74,6 +74,7 @@ avanger10/minecraft-4j
 awkto/sonic-cd-timeflash
 awkto/sonic123-mobile
 awkto/sonicmania-mobile
+awkto/zeliard-decomp
 ayaanyx7/old-spa-android
 ayaanyx7/sonic-pocket-adventure-redux-android
 ayanokoji-io/manhunt
@@ -129,6 +130,7 @@ btfighter/super-mario-world-remastered-plus
 buku313/skate3-mobile
 burnermanx/emotionalsense-p3
 bvschaik/julius
+caderbyshire/virtua-racing-vita
 cailet0422/afe-port
 callumjenkins/pc-saturnbomberman
 camillerobin/bo1-recomp-android
@@ -215,6 +217,7 @@ cyberlifeyt/mw2-crossplay
 cybric7/mousedroid
 cyxx/igor
 dabdavis/eqoa-rust-client-vanilla
+dabdavis/umk3-rust
 daid/emptyepsilon
 dain98/crossdroid
 dakaufeeboii/galar-native-android
@@ -332,8 +335,10 @@ edeegg/legends-recomp
 edeegg/origins-recomp
 edgx73/kon-houkago-live-recompiled
 edremix/bustem-hd-remake
+edremix/donkey-kong-arcade-pc-port
 edremix/dr-mario-miracle-cure-3ds-hd-pc-port-by-edremix
 edremix/moon-patrol-hd-remake
+edremix/super-mario-land-dx-hd-pc-port
 edwin2929/sma3-recomp-android.
 eendor/battle-realms-recomp
 eightiesjapan/droidua
@@ -442,6 +447,7 @@ gupron98/greenfarm-android
 gurrhack/nethack-android
 gurrhack/unnethack-android
 gustavocaruzogoncalves/sonic-4-episode-1-definitive-edition-recompiled
+hachi23/unicorn_overlord_pc
 hakobi0/fsnr-native
 hapqe/ssbu-recomp
 harbourmasters/ghostship
@@ -451,6 +457,7 @@ harmssi/thor-d2
 harmssi/thor-halflife
 harmssi/thor-ra2
 haveniiii/pes6androidport
+hcc35980-ai/fastfusion-recomp
 heathercherymason-beep/sh3androidevolved
 highdrexler/racit
 highdrexler/rerac-android-apk-and-ayn-thor-dual-screen-mod-beta-
@@ -673,6 +680,7 @@ mamesj/fulldex
 maniscat2/sm64coopdx
 manuk-bulan/manuk-mksm-xbox-android
 manya3084/sf33rdsxbrecompo
+mario910/buzz-quizworld-recomp
 mariopartyrd/partyboard
 martin2844/juiced
 martin2844/openbonk
@@ -703,6 +711,7 @@ mechakotik/tails-adventure
 megastrimp/kirby-soft-and-wet
 mgrz18/sdlpop-android
 mgzeroes/robotron64recompiled
+michelplima/severedchains-androidport
 mikesemicolond/roguesquadron64recomp
 mildrain479/pokepark-2-wiicompiled
 mildrain479/pokepark-wiicompiled
@@ -724,7 +733,9 @@ mogeldev/scda-xberecomp-android
 moistman42069/haloce-decompremix-vr-pc-android
 mojolauncher/mojolauncher
 mokomis/open-amalur-android
+mokomis/open-grimdawn-android
 mokomis/open-rune
+monizb/locomotion-android
 mooncellar-team/glassline
 moonfire2560/rsdkv2-decompilation-android
 moralesrenzo31-dot/dantesinferno-android
@@ -744,6 +755,7 @@ mstan/emeraldrecomp
 mstan/supermarioland2recomp
 mstan/wariowaretwistedrecomp
 mszula/wacki
+musouslime/severed-chains-android-lavitz-edition
 mydemonguy/south-park-n64-
 mymes1/marathon-recomp-android
 mysorez/generalszh-android-port
@@ -844,6 +856,8 @@ piecarlos/circle-of-moon-recomp
 pipeknight/drig-race-driver
 pixdel/ssarecomp-android
 plastiquewind/batmanarkhamcityrecomp
+plastiquewind/batmanarkhamoriginsrecomp
+plastiquewind/risenrecomp
 player124413/looking-glass-android-edition
 player124413/madagascar-android-port
 player124413/segasonic-port
@@ -1034,6 +1048,7 @@ ssunnking/open-nectar---pikmin-native-pc-mobile-port
 ssunnking/zeldawwhdrecompandroid---enhanced
 st4rwhx/resident-evil-4-native-port
 starling-client/starling
+stedmana/lanternborne
 stellargames/bakagain
 steprant/lostodysseyrecomp-android
 stonecoldos/pt-pc
@@ -1090,6 +1105,7 @@ ttom795/oblivion_android
 ttom795/skyrim_android
 twilitrealm/dusklight
 tywill1027-bot/shadowrecompds
+udarmolota/kenshidroid
 udarmolota/oxydroid
 udarmolota/pridroid
 udarmolota/rimdroid
