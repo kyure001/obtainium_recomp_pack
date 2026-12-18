@@ -451,21 +451,6 @@
       "allowIdChange": true
     },
     {
-      "id": "thorpack.base64e.disney.pixar.up.android.port.recomp",
-      "url": "https://github.com/base64E/Disney-Pixar-Up-Android-Port-Recomp-",
-      "author": "base64E",
-      "name": "Là-haut (Disney Pixar Up) Recomp",
-      "otherAssetUrls": null,
-      "apkUrls": null,
-      "preferredApkIndex": 0,
-      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"sortMethodChoice\": \"date\", \"useLatestAssetDateAsReleaseDate\": false, \"releaseTitleAsVersion\": false, \"github-creds\": \"\", \"GHReqPrefix\": \"\", \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"Là-haut (Disney Pixar Up) Recomp\", \"appAuthor\": \"\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"[Recomp] Là-haut (PS2) recompilé pour Android (Vulkan). ISO à fournir. Expérimental : le jeu se lance, glitches graphiques possibles. Données de jeu à fournir.\", \"refreshBeforeDownload\": false, \"includeZips\": false, \"zippedApkFilterRegEx\": \"\"}",
-      "categories": [
-        "PlayStation 2"
-      ],
-      "overrideSource": "GitHub",
-      "allowIdChange": true
-    },
-    {
       "id": "thorpack.kyure001.obtainium.recomp.pack",
       "url": "https://github.com/kyure001/obtainium_recomp_pack",
       "author": "kyure001",
