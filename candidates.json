@@ -795,7 +795,7 @@
       "cat": "Réimplémentation",
       "console": "PC",
       "keep": true,
-      "about": "Fallout 2 Community Edition pour la Thor : monde en haut, carte, inventaire, Pip-Boy et commandes tactiles en bas. Fichiers de votre copie GOG/Steam/Epic à fournir. S'installe à part de Fallout 2 CE."
+      "about": "Fallout 2 Community Edition pour la Thor : monde en haut, carte, inventaire, Pip-Boy et commandes tactiles en bas. Fichiers de votre copie GOG/Steam/Epic à fournir."
     },
     {
       "name": "WiiDS",
@@ -851,7 +851,7 @@
       "cat": "Émulateur",
       "console": "PSP",
       "family": "Emulator",
-      "about": "Fork de PPSSPP : jeu sur l'écran principal, mods par jeu (GTA LCS, WipEout Pure, Persona…), actions rapides ou manette tactile sur le second écran. Jeux à fournir."
+      "about": "Fork de PPSSPP : jeu sur l'écran principal, mods par jeu (GTA LCS, WipEout Pure, Persona…), actions rapides ou manette tactile sur le second écran. S'installe à côté de PPSSPP. Jeux à fournir."
     },
     {
       "name": "Flycast Dual Screen",
