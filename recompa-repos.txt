@@ -1,4 +1,4 @@
-# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-18T06:25:24Z)
+# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-19T06:18:01Z)
 0xm3trix/elden-native
 1nsec/naruto-the-broken-bond-android-port
 8bitninja64/tenchuz-pc
@@ -355,7 +355,6 @@ edremix/moon-patrol-hd-remake
 edremix/super-mario-land-2-dx-hd-pc-port
 edremix/super-mario-land-dx-hd-pc-port
 edwin2929/sma3-recomp-android.
-eendor/battle-realms-recomp
 eendor/purble-place-android-recomp
 eightiesjapan/droidua
 ekosaputro14/genma-recomp-android
@@ -385,6 +384,7 @@ ewing002/tristan-port
 exl/gish
 exl/kenlab3d
 exult/exult
+fable2recomp/fable-return-to-albion
 facundoaguinaga/batmanarkhamcityrecomp
 facundosterzerforino/legoland-port
 fancypantalons/amphitere
@@ -407,6 +407,7 @@ fran-cap/openba
 freedsny/bloodyroar2-mobile
 freedsny/halo-ce-android-trucos-mods-opence
 freefrank/lostodysseyrecomp
+fridinator1/fswlauncher
 fridinator1/safehouse
 frogacuda/gridrunner-enhanced-edition
 frogacuda/openminotaur
@@ -560,6 +561,7 @@ jayhud7/pocket-hollow
 jbcgames/sms-android
 jeddhor/ec7wolf
 jeffory/goldeneye-recomp
+jenchenua/twilight-princess-hd-recomp
 jeodc/superstartrek25thgms
 jesaias1/iw4lj
 jhaizhou-ops/d2r-mobile
@@ -581,6 +583,7 @@ joseflores-dev/dot-hack-versus-port
 josh-daniels/openmw-ds
 josiahg2502-glitch/mother3recomp
 jreese702/ds-forever
+jrsegrist/blast-decorps
 jsp244/dw4-recomp
 jsp244/startropics-recomp
 jsp244/vs-smb-recomp
@@ -744,6 +747,8 @@ missingthepixel/mtr-gwre2
 mistermat2/ewj3d-recomp
 mithrandirthebrave/re6-recomp
 mjkoo/isle-portable
+moattic/dutyfree2000
+moattic/monkeywars
 mobileuo/mobileuo
 moddedrounds/rb2-android
 moddedrounds/thp8-android
@@ -798,6 +803,7 @@ nevertheaxolot/bloodyroar2mobilerecomp
 nezara/opencrown-pc
 ngagesdk/phantomkingdom
 nicekaleido/thor-raider-1-3
+nicekaleido/thor_raider_2
 nicolasspaiva/dmc3-android
 nightmoon-kill/rbo-android-ports
 nikoltu/w3androidengine
@@ -881,12 +887,12 @@ phys-winner/pc_decomp_void
 piecarlos/circle-of-moon-recomp
 pipeknight/drig-race-driver
 pixdel/ssarecomp-android
+plastiquewind/batmanarkhamasylumrecomp
 plastiquewind/batmanarkhamcityrecomp
 plastiquewind/batmanarkhamoriginsrecomp
 plastiquewind/risenrecomp
 player124413/looking-glass-android-edition
 player124413/madagascar-android-port
-player124413/segasonic-port
 player124413/shadowrecomp_android
 player124413/shrek2-android_edition
 player124413/spider-man-2-pc-edition-recomp
@@ -1077,6 +1083,7 @@ ssunnking/zeldawwhdrecompandroid---enhanced
 st4rwhx/resident-evil-4-native-port
 starling-client/starling
 stedmana/lanternborne
+steinpdh/ocarina-native
 stellargames/bakagain
 steprant/lostodysseyrecomp-android
 stonecoldos/pt-pc
@@ -1122,6 +1129,7 @@ tmcleroy/fighters-megamix-recomp
 tmcleroy/fighting-vipers-recomp
 tmcleroy/muscle-march-recomp
 tmcleroy/soulcalibur2-recomp
+tokeneffortports/pacificrecompiled
 tokeneffortports/recompiledsteel
 tralalerotralala-png/castlevania-gos-android
 troyedwardsjr/z2rs
@@ -1234,6 +1242,7 @@ yassinsolim/waw-recomp
 yeager/firestaff
 yestermester/thesimpsonsgamerecomp
 yeticarus/smw-android
+yeticarus/zelda3-android
 yorudev-ryland/wowforeverywhere
 youkaicountry/yknytt
 yuridrak/mikuflick-recomp
