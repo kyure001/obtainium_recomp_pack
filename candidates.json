@@ -759,6 +759,342 @@
       "cat": "Recomp",
       "console": "PlayStation 2",
       "about": "Là-haut (PS2) recompilé pour Android (Vulkan). ISO à fournir. Expérimental : le jeu se lance, glitches graphiques possibles."
+    },
+    {
+      "name": "Paint Splash (Paper Mario Color Splash)",
+      "repo": "SomeComputerGuy/paintsplash",
+      "cat": "Recomp",
+      "console": "Wii U",
+      "about": "Paper Mario: Color Splash (Wii U) recompilé pour Android (Vulkan), écran du GamePad sur l'écran du bas de la Thor. Votre dump décrypté au format Cemu (.wua) à fournir, compilé sur l'appareil. Bêta, testé sur Thor uniquement."
+    },
+    {
+      "name": "OmoriDS",
+      "repo": "Plus-Cloud/OmoriDS",
+      "cat": "Port",
+      "console": "PC",
+      "about": "OMORI en natif sur Android pour les deux écrans de la Thor : jeu en haut, menu vivant en bas (équipe, carte, sac, combats). Version Steam du jeu requise (dossier PC ou téléchargement Steam dans l'appli), environ 2,5 Go."
+    },
+    {
+      "name": "FFX Dual (Final Fantasy X)",
+      "repo": "CHADALAK1/FFX-Dual",
+      "cat": "Recomp",
+      "console": "PlayStation 2",
+      "about": "Final Fantasy X (PS2) recompilé pour Android avec second écran : équipe, objets, Sphérier, carte, combats et blitzball en bas. Image disque US à fournir. Très expérimental."
+    },
+    {
+      "name": "Caesar III Thor (Augustus double écran)",
+      "repo": "simonbrtrnd/augustus-thor",
+      "cat": "Réimplémentation",
+      "console": "PC",
+      "keep": true,
+      "about": "Fork d'Augustus (Caesar III) pour les deux écrans de la Thor : date, finances, notes, mini-carte et boutons de construction en bas. Fichiers de votre copie du jeu à fournir."
+    },
+    {
+      "name": "Fallout 2 Dual Screen",
+      "repo": "sirbilliams/Fallout2Ce-Dualscreen-Android",
+      "cat": "Réimplémentation",
+      "console": "PC",
+      "keep": true,
+      "about": "Fallout 2 Community Edition pour la Thor : monde en haut, carte, inventaire, Pip-Boy et commandes tactiles en bas. Fichiers de votre copie GOG/Steam/Epic à fournir. S'installe à part de Fallout 2 CE."
+    },
+    {
+      "name": "WiiDS",
+      "repo": "Maddex712/WiiDS",
+      "cat": "Recomp",
+      "console": "Wii",
+      "keep": true,
+      "about": "Jeux Wii et GameCube pris en charge (Mario Kart Wii, NSMB Wii, Mario Sunshine, Mario Galaxy, Pokémon XD/Colosseum, Animal Crossing…) sur la Thor, avec compagnon sur l'écran du bas. Vos propres images disque (région et révision précises) à fournir."
+    },
+    {
+      "name": "AYN Thor WoW Launcher",
+      "repo": "wyattabuntjer/AYN-Thor-WoW-Launcher",
+      "cat": "Port",
+      "console": "PC",
+      "keep": true,
+      "about": "Fork de WoW Forever pour la Thor : clients World of Warcraft ARM64 officiels (Forever, Retail, Classic) avec second écran (pavé tactile, clavier, barres d'action). Compte Blizzard requis, téléchargement du client dans l'appli."
+    },
+    {
+      "name": "SMZ3 Universe",
+      "repo": "doctor-utsugi/smz3-universe",
+      "cat": "Mod",
+      "console": "Super Nintendo",
+      "about": "Randomizers Super Metroid, A Link to the Past et SMZ3 pour la Thor, avec tracker en direct sur l'écran du bas (carte, objets, indices). Seeds générées hors ligne à partir de vos deux ROM."
+    },
+    {
+      "name": "Boxxy",
+      "repo": "boxxy-emu/boxxy",
+      "cat": "Émulateur",
+      "console": "Xbox",
+      "family": "Emulator",
+      "about": "Émulateur Xbox d'origine (portage de xemu) pour Android ARM64, développé sur la Thor, avec bibliothèque et prise en charge du double écran. MCPX, BIOS et image disque dur Xbox à fournir."
+    },
+    {
+      "name": "GBA DS",
+      "repo": "kyannon/gba-ds",
+      "cat": "Émulateur",
+      "console": "Game Boy Advance",
+      "family": "Emulator",
+      "about": "Émulateur GBA (libmgba) pour consoles double écran : jeu sur un écran, cartes, HUD et menus du jeu sur l'autre (135 jeux pris en charge). ROM à fournir."
+    },
+    {
+      "name": "RetroDS",
+      "repo": "iosue-iulianus/retro-ds",
+      "cat": "Émulateur",
+      "console": "Super Nintendo",
+      "family": "Emulator",
+      "filter": "android\\.apk$",
+      "about": "Jeux Super Nintendo et PlayStation (bsnes, SwanStation) avec cartes, menus et objets du jeu sur le second écran de la Thor. ROM/disques à fournir."
+    },
+    {
+      "name": "PPSSPP Duo",
+      "repo": "mkaflowski/PPSSPP-Duo",
+      "cat": "Émulateur",
+      "console": "PSP",
+      "family": "Emulator",
+      "about": "Fork de PPSSPP : jeu sur l'écran principal, mods par jeu (GTA LCS, WipEout Pure, Persona…), actions rapides ou manette tactile sur le second écran. Jeux à fournir."
+    },
+    {
+      "name": "Flycast Dual Screen",
+      "repo": "ItsRetroPup/flycast",
+      "cat": "Émulateur",
+      "console": "Dreamcast",
+      "family": "Emulator",
+      "about": "Fork de Flycast qui affiche l'écran du VMU Dreamcast sur l'écran du bas de la Thor. BIOS et jeux à fournir. Conflit possible avec Flycast du pack RJNY."
+    },
+    {
+      "name": "hakuX DS (RetroDX)",
+      "repo": "iosue-iulianus/hakux-ds",
+      "cat": "Émulateur",
+      "console": "Xbox",
+      "family": "Emulator",
+      "about": "Fork double écran non officiel de l'émulateur Xbox hakuX : playbook en direct d'ESPN NFL 2K5 sur l'écran du bas. Builds de développement, expérimental. Fichiers système et jeux à fournir."
+    },
+    {
+      "name": "Zedex",
+      "repo": "dimitriuz/zedex",
+      "cat": "Émulateur",
+      "console": "ZX Spectrum",
+      "family": "Emulator",
+      "about": "Émulateur ZX Spectrum moderne avec prise en charge complète du double écran : commandes, menus et indicateurs sur le second écran."
+    },
+    {
+      "name": "PadPort",
+      "repo": "mkaflowski/PadPort",
+      "cat": "Lecteur",
+      "console": "PC",
+      "family": "Emulator",
+      "about": "Lecteur de jeux RPG Maker MV/MZ à la manette, à partir du dossier PC d'origine, avec panneau dédié au jeu sur le second écran de la Thor. Jeux à fournir."
+    },
+    {
+      "name": "ChronoDuo",
+      "repo": "kalenjohnson/chrono-duo",
+      "cat": "Compagnon",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Hôte double écran pour Chrono Trigger (version Google Play) : jeu en plein écran en haut, carte du monde, équipe et menu de combat en bas, gestionnaire de mods. Achat Google Play requis, ROM DS facultative pour les cartes intérieures."
+    },
+    {
+      "name": "Thor XIV Companion",
+      "repo": "PhyroPhyro/thor-xiv-companion",
+      "cat": "Compagnon",
+      "console": "PC",
+      "about": "Compagnon Final Fantasy XIV pour la Thor (réseau local) : barre d'action tactile avec temps de recharge, carte en direct et chat. Plugin Dalamud sur PC requis. Bêta. Autre approche que DS-XIV, déjà dans le pack."
+    },
+    {
+      "name": "Grand Theft Companion",
+      "repo": "BrianJr03/GrandTheftCompanion",
+      "cat": "Compagnon",
+      "console": "PC",
+      "about": "HUD en direct de GTA IV et GTA V (versions PC via GameHub Lite, Winlator, GameNative ou DroidDeck) sur l'écran du bas de la Thor : argent, armes, véhicule, radio, roue des armes. Plugins ASI à installer, jeu à fournir."
+    },
+    {
+      "name": "Minecraft Second Screen",
+      "repo": "exojosh/AynThorSecondScreen",
+      "cat": "Compagnon",
+      "console": "PC",
+      "about": "Déplace le HUD de Minecraft Java (vie, faim, barre d'objets, carte, inventaire, chat) sur l'écran du bas de la Thor. Mod Fabric à installer côté client Minecraft."
+    },
+    {
+      "name": "ZomboidDS",
+      "repo": "Space001000/ZomboidDS",
+      "cat": "Compagnon",
+      "console": "PC",
+      "about": "Project Zomboid (Build 42, via Zomdroid) à la façon DS : inventaire, état et blessures, fabrication et véhicules sur l'écran du bas. Votre copie du jeu requise."
+    },
+    {
+      "name": "Sephiria Companion",
+      "repo": "SibiryakovSA/SephiriaCompanion",
+      "cat": "Compagnon",
+      "console": "PC",
+      "about": "Compagnon second écran pour Sephiria (version PC lancée en local) : HUD, carte de l'étage, sac à dos, objets et paliers de combo. Add-on du jeu à installer."
+    },
+    {
+      "name": "Terraduo Companion (Terraria)",
+      "repo": "Skifchara/terraria-dualscreen-companion",
+      "cat": "Compagnon",
+      "console": "PC",
+      "about": "Compagnon tactile pour Terraria Android sur la Thor : inventaire, coffres, fabrication, carte en direct, barre d'objets. Nécessite TL Pro (chargeur payant) ; les sprites sont extraits de votre copie. Préversion."
+    },
+    {
+      "name": "DualDex",
+      "repo": "Darkaxt/DualScreenDex",
+      "cat": "Compagnon",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "group": "dualscreendex",
+      "about": "Pokédex passif sur le second écran pour les Pokémon GB/GBC/GBA lancés dans RetroArch : Pokédex, carte, combats, rencontres, équipe, construits à partir de votre ROM."
+    },
+    {
+      "name": "Fanmake Pokémon Maps",
+      "repo": "ChimeraGaming/FanmakePokemonMaps_Android",
+      "cat": "Compagnon",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Carte en direct avec marqueurs sur le second écran pour plusieurs jeux Pokémon de fans. Gratuit, code source pas encore publié."
+    },
+    {
+      "name": "Thor FF IX",
+      "repo": "harmssi/thor-ffix",
+      "cat": "Compagnon",
+      "console": "PC",
+      "about": "Final Fantasy IX (Steam, via DroidDeck et Memoria) avec un tableau de bord en direct sur l'écran du bas : équipe, compétences, faiblesses et vols, carte du monde, boosters tactiles. Visuels extraits de votre copie."
+    },
+    {
+      "name": "Thor Pip-Boy (Fallout 4)",
+      "repo": "harmssi/thor-pipboy",
+      "cat": "Compagnon",
+      "console": "PC",
+      "about": "Pip-Boy en direct pour Fallout 4 (Steam via DroidDeck) sur l'écran du bas de la Thor ; toucher un objet pour l'équiper. F4SE et dépendances à installer vous-même."
+    },
+    {
+      "name": "FFXII Thor Companion",
+      "repo": "Cybranfox/ffxii-thor-companion",
+      "cat": "Compagnon",
+      "console": "PC",
+      "about": "Compagnon en direct pour Final Fantasy XII The Zodiac Age (Steam via GameNative) : carte, PV/PM, gambits, équipement, tableau des permis. Bêta publique."
+    },
+    {
+      "name": "Delphis",
+      "repo": "HiramRG/Delphis",
+      "cat": "Compagnon",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Configure automatiquement les commandes de Dolphin selon le jeu, le lance sur l'écran du haut et affiche un guide des boutons en direct sur celui du bas."
+    },
+    {
+      "name": "Thor Speedrun Splits",
+      "repo": "JonJon2005/Thor-SpeedrunSplits",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Chronomètre de speedrun avec splits pour consoles double écran (Thor, Retroid Pocket Duo)."
+    },
+    {
+      "name": "Voimathor",
+      "repo": "azijnwater/Voimathor",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "filter": "^Voimathor-[0-9.]+\\.apk$",
+      "about": "Remplace le panneau du bas d'origine de la Thor : performances auto selon un objectif d'i/s, courbes de ventilateur, vrai compteur d'i/s, veille propre, LED, relecture instantanée. Préversions."
+    },
+    {
+      "name": "Thor Wayfinder",
+      "repo": "Thor-Wayfinder/thor-wayfinder",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Utilitaire Thor : raccourcis manette (captures, luminosité, échange des écrans, applis récentes), déplacement des applis entre écrans, souris et clavier, menu du bouton AYN personnalisable."
+    },
+    {
+      "name": "Megingiard",
+      "repo": "stormpanda/megingiard",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Personnalise l'écran du bas : raccourcis, infos de l'écran du haut, thèmes avec image de fond, éléments placés librement, onglets clavier et pavé tactile."
+    },
+    {
+      "name": "Heimdall",
+      "repo": "mastercook777/Heimdall-AYN-Thor-Assistant",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Assistant pour l'écran du bas de la Thor : raccourcis et profils en grille, onglets carte et guide. Shizuku pour les fonctions avancées. Alpha."
+    },
+    {
+      "name": "Better Dual Screen Assistant",
+      "repo": "stormpanda/better-dual-screen-assistant",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Remplaçant de l'assistant double écran d'origine de la Thor et de la Retroid Pocket Duo, avec davantage de réglages."
+    },
+    {
+      "name": "Thor Command Panel",
+      "repo": "BrianJr03/command-panel",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "filter": "^command-panel-",
+      "about": "Remplaçant de l'assistant double écran d'origine de la Thor : 16 thèmes, studio de thèmes, tuiles réorganisables, couleurs suivant la LED des sticks, piloté à la manette."
+    },
+    {
+      "name": "Thor Back Button Hero",
+      "repo": "denissteinhorst/thor-back-button-hero",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Utilitaire pour personnaliser le bouton retour de la Thor."
+    },
+    {
+      "name": "MultiShot",
+      "repo": "mkaflowski/MultiShot",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Captures d'écran par bouton flottant sur les consoles double écran : capture les deux écrans de la Thor d'un coup."
+    },
+    {
+      "name": "Jesty Thor Fix",
+      "repo": "JestyLabs/Jesty-Thor-Fix",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Éteint réellement l'écran du bas de la Thor et empêche AYN Dashboard de s'y épingler."
+    },
+    {
+      "name": "TrackPadDS",
+      "repo": "minhf1/trackpadDS",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Surcouche qui transforme l'écran du bas de la Thor en pavés tactiles et commandes flottantes (curseur, défilement)."
+    },
+    {
+      "name": "Foldcade",
+      "repo": "predmore/foldcade",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Frontend de jeux open source conçu pour la Thor."
+    },
+    {
+      "name": "Magni (navigateur double écran)",
+      "repo": "KuriGohan-Kamehameha/magni",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "filter": "release\\.apk$",
+      "about": "Navigateur web double écran pour la Thor. Alpha."
+    },
+    {
+      "name": "AnkiDroid Dualscreen",
+      "repo": "asa07-salihg/Anki-Android-Dualscreen",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Fork non officiel d'AnkiDroid pour consoles double écran : carte en haut, boutons de révision, clavier et tableau blanc en bas, navigation à la croix. S'installe à côté d'AnkiDroid (collection séparée, synchro AnkiWeb)."
     }
   ]
 }
