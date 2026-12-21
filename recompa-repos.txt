@@ -1,4 +1,4 @@
-# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-20T06:23:45Z)
+# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-21T10:25:38Z)
 0xm3trix/elden-native
 1nsec/naruto-the-broken-bond-android-port
 2jet2set/jet2
@@ -25,6 +25,7 @@ aks796/pvzdlc_nx
 al4xdev/re_digitize_recomp
 alanwoolley/corsixth-android
 alaxend0l/hwvx-sdl
+ald3b4r4n/nephalem
 ald3b4r4n/thunderman
 alexbatalov/fallout1-ce
 alexbatalov/fallout2-ce
@@ -123,6 +124,7 @@ blairisme/warcraft
 blashtedpc/uno-2006-xbox-360-recompilation
 blitzrecomp/newblitz
 blivii/reckless-racing-2-revived
+boothollyup/hhport-rngd
 bountyhunterkanden/secondhunt
 bownz/donkey-kong-64-recompiled-android-ds
 boyclinton/cha-cha
@@ -140,6 +142,7 @@ bruno737373o/sop-native
 bryanthaboi/gen1recomp
 btfighter/super-mario-world-remastered-plus
 buku313/skate3-mobile
+burnermanx/emotionalsense-metro
 burnermanx/emotionalsense-p3
 bvschaik/julius
 bwasilewski/superb-hunch-out
@@ -382,6 +385,7 @@ erickmendes22/tlou-remastered-android
 erickmendes22/uncharted-android
 erikgaspar/pulseman-recomp
 erpiopio/legacytrilogy-thor
+espi0207/mewdroid-duo
 etheraura/xenogears-pc
 etonedemid/renut-android
 etonedemid/zomdroid-
@@ -426,6 +430,7 @@ fthomys/resettlered2
 fthomys/resettlered4
 fulgernet/halo-ce-android
 fulgernet/repop
+fungalspores/silent-hill-downpour-android
 fuuzetsu/tenchu-native
 fwgs/cs16-client
 g0ump45/opents-a
@@ -433,6 +438,7 @@ gabew100/gr2port-android
 gabrick75/fh2-recompiled
 gabrielbskk/mcla-recomp-rv
 gabrielnnk/bigodao
+gabrielofavero/ilomilo-mobile-recompilation
 gabrielofavero/z0mb1es-rec0mp1led
 gamboozino/ngbrecomp
 geigeetech/atmarecomp
@@ -872,6 +878,7 @@ patt92/recvx-native
 pauloubirajara/asuras-wrath-recomp
 pavelgajdo/tlou-remastered-android-universal
 pedrocavalcanti-coder/re5-steamversion-recompandroid
+peepums-de/dqm-dwm-recomp
 peiikai/lasrecomp
 peiikai/retri
 pelya/openttd-android
@@ -934,6 +941,7 @@ project-holon/eidos
 projectsawgod/sawgod
 pyrdacor/ambermoon.net
 pyrdacor/freeserf.net
+qilin1066/barbiewildhorserescue--qilinrecomp
 qret/zeldawwhd-android
 r0mn-creator/halo-ce-universal-fork
 rad1914/mario63-android
@@ -955,6 +963,7 @@ rashevskyv/conker-lr-recomp
 rayishere0/igi-2-covert-strike-android
 rayishere0/project-igi-android-port
 raykafpp/bmx-xxx-recomp-android
+re4leonmeow/divamixplus
 re4leonmeow/residentevil1996android
 realm667/reticulating-splines
 realtommygreen/ja2-reborn
@@ -974,6 +983,7 @@ redvortex-tv/uncharted-arm
 redzerogotcha/bluedroid
 redzerogotcha/opennevada-android
 reflectionhle/reflectionhle
+reg2-project/reg2
 reinishari/pinball-ns
 remixer-dec/mnbtool
 renaetheraven/brawlrecompiled-android
@@ -1134,6 +1144,8 @@ thesoim/cave-crawler
 thesoim/ecstatica-1994---port-android-
 thewierdnut/endless-mobile
 thewwworm/abyssal
+thewwworm/cursedlands
+thewwworm/demiurges
 theyellowbee/silent-hill-dualscreen
 thiago86/the-wheelman
 thibautbus/top
@@ -1156,6 +1168,8 @@ ttom795/lms_android
 ttom795/oblivion_android
 ttom795/skyrim_android
 twilitrealm/dusklight
+twinportgames/twinport-sisyphus
+twinportgames/twinport-voidstranger
 typingturtle/red_three
 tywill1027-bot/shadowrecompds
 udarmolota/kenshidroid
@@ -1171,6 +1185,7 @@ udarmolota/zomdroid
 ufodriverr/jade-cocoon-bevy-public-v1
 ufoex/ctr-native-fusion
 underdecoded/gen2recomped
+unknuwprojects/battlerealms-zen-port-android
 unknuwprojects/black-continue
 unknuwprojects/thps4-android-releases
 unknuwprojects/thps4-port-android
@@ -1240,6 +1255,7 @@ xhyn-ph/project-biohazard
 xhyn-ph/project-peninsula
 xhyn-ph/project-raccoon
 xhyn-ph/pt4droid
+xhyn-ph/tlou-ae
 xhyn-ph/xhyn-iv-recomp
 xhyn-ph/xhyn-v-reborn
 xmoezzz/softpal-rs
@@ -1286,35 +1302,3 @@ zmbkilla/psp2i_recomp
 zoddrun/port-sotc-mobile
 zorcerer/fncreborn-android
 zorkats/g-diffuser
-zwaetschge/acgc-android-port
-zwaetschge/assassins-creed-2-android
-zwaetschge/assassins-creed-android
-zwaetschge/assassins-creed-brotherhood-android
-zwaetschge/assassins-creed-revelations-android
-zwaetschge/baldurs-gate-3-android
-zwaetschge/battlefield-bc2-android
-zwaetschge/bioshock-2-android-recomp
-zwaetschge/bioshock-infinite-android-recomp
-zwaetschge/burnout-paradise-android
-zwaetschge/dead-estate-android
-zwaetschge/dead-island-android
-zwaetschge/dishonored-android
-zwaetschge/far-cry-2-android
-zwaetschge/far-cry-3-android
-zwaetschge/fields-of-mistria-android
-zwaetschge/kingdom-come-deliverance-2-android
-zwaetschge/mewgenics-android
-zwaetschge/no-im-not-a-human-android
-zwaetschge/outlast-android
-zwaetschge/pizza-tower-android
-zwaetschge/resident-evil-2-android
-zwaetschge/rustler-android
-zwaetschge/schedule-1-android
-zwaetschge/sims-legacy-android
-zwaetschge/skyrim-se64-android
-zwaetschge/superhot-android
-zwaetschge/the-cabin-factory-android
-zwaetschge/the-oregon-trail-android
-zwaetschge/theforest-android
-zwaetschge/trackmania-turbo-android
-zwaetschge/watch-dogs-android
