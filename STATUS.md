@@ -1,6 +1,6 @@
 # État des candidats
 
-Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car disponible dans [Recompa](https://recompa.app) (liste : recompa.app (1303 dépôts)). ♻️ = déjà dans le pack RJNY. ↪️ = autre port du même jeu retenu. ⛔ = pas d'APK publié. ⚠️ = dépôt inaccessible.
+Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car disponible dans [Recompa](https://recompa.app) (liste : recompa.app (1318 dépôts)). ♻️ = déjà dans le pack RJNY. ↪️ = autre port du même jeu retenu. ⛔ = pas d'APK publié. ⚠️ = dépôt inaccessible.
 
 | | Port | Console | Type | Dépôt | Détail |
 |---|---|---|---|---|---|
@@ -87,7 +87,7 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | Might and Magic 7 Duo | PC | Réimplémentation | [yakalmighty/Might-and-Magic-7-Duo](https://github.com/yakalmighty/Might-and-Magic-7-Duo) | v0.2.6 (2026-12-06) — Might-and-Magic-7D-0.2.6-arm64.apk |
 | ✅ | Leisure Suit Larry 2 Duo | PC | Mod | [yakalmighty/leisure-suit-larry-2-duo](https://github.com/yakalmighty/leisure-suit-larry-2-duo) | retroid-preview-1 (2026-12-09) — Leisure.suit.Larry.2.Duo.beta.0.1.0.apk |
 | ✅ | DS-XIV (Final Fantasy XIV) | PC | Compagnon | [NoName4U/DS-XIV](https://github.com/NoName4U/DS-XIV) | v0.9.5.1 (2026-12-18) — DS-XIV-0.9.5.1.apk |
-| ✅ | DSnes | Super Nintendo | Émulateur | [zhelon/DSnes](https://github.com/zhelon/DSnes) | v0.13.0 (2026-12-20) — DSnes-v0.13.0.apk |
+| ✅ | DSnes | Super Nintendo | Émulateur | [zhelon/DSnes](https://github.com/zhelon/DSnes) | v0.15.1 (2026-12-21) — DSnes-v0.15.1.apk |
 | ✅ | INTVDS | Intellivision | Émulateur | [revmojo/INTVDS](https://github.com/revmojo/INTVDS) | v0.3 (2026-12-08) — INTVDS-v0.3.apk |
 | ✅ | DualCheevos | Outil Thor | Compagnon | [zhelon/DualCheevos](https://github.com/zhelon/DualCheevos) | v0.4.0 (2026-12-10) — DualCheevos-v0.4.0-arm64-v8a.apk |
 | ✅ | Twin Launcher | Outil Thor | Outil | [K1M5AN/Twin-Launcher](https://github.com/K1M5AN/Twin-Launcher) | v1.2.5 (2026-12-18) — TwinLauncher-1.2.5.apk |
@@ -125,7 +125,7 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | Thor XIV Companion | PC | Compagnon | [PhyroPhyro/thor-xiv-companion](https://github.com/PhyroPhyro/thor-xiv-companion) | v0.5.35 (2026-12-01) — thorxiv-companion-0.4.41.apk |
 | ✅ | Grand Theft Companion | PC | Compagnon | [BrianJr03/GrandTheftCompanion](https://github.com/BrianJr03/GrandTheftCompanion) | v1.1.0 (2026-11-04) — GTC-release.apk |
 | ✅ | Minecraft Second Screen | PC | Compagnon | [exojosh/AynThorSecondScreen](https://github.com/exojosh/AynThorSecondScreen) | v1.0.1 (2026-08-09) — Minecraft.Second.Screen.v1.0.1.apk |
-| ✅ | ZomboidDS | PC | Compagnon | [Space001000/ZomboidDS](https://github.com/Space001000/ZomboidDS) | v1.7.0 (2026-11-27) — ZomboidDS-1.7.0.apk |
+| ✅ | ZomboidDS | PC | Compagnon | [Space001000/ZomboidDS](https://github.com/Space001000/ZomboidDS) | v1.8.0 (2026-12-21) — ZomboidDS-1.8.0.apk |
 | ✅ | Sephiria Companion | PC | Compagnon | [SibiryakovSA/SephiriaCompanion](https://github.com/SibiryakovSA/SephiriaCompanion) | v0.4.2 (2026-10-17) — SephiriaCompanion-0.4.2.apk |
 | ✅ | Terraduo Companion (Terraria) | PC | Compagnon | [Skifchara/terraria-dualscreen-companion](https://github.com/Skifchara/terraria-dualscreen-companion) | v1.0.9 (2026-11-21) — Terraduo-Companion-1.0.9.apk |
 | ✅ | DualDex | Outil Thor | Compagnon | [Darkaxt/DualScreenDex](https://github.com/Darkaxt/DualScreenDex) | v1.2.6 (2026-12-07) — DualDex-v1.2.6.apk |

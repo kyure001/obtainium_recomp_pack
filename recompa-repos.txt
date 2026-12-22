@@ -1,4 +1,5 @@
-# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-21T10:25:38Z)
+# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-22T06:28:55Z)
+081944/hardcorpsurport
 0xm3trix/elden-native
 1nsec/naruto-the-broken-bond-android-port
 2jet2set/jet2
@@ -69,6 +70,7 @@ argoxdevs/alttp-recomp
 argoxdevs/minishcap-recomp
 arieco57/bo3-recomp
 armac911/carmageddon-android-port
+armac911/gta-classic-android
 arnaldolima1/gow-chains-of-olympus-pc
 arnaldolima1/gow-ghost-of-sparta-pc
 artemsupa/sims-bustin-out-recomp
@@ -243,6 +245,7 @@ dabdavis/umk3-rust
 daid/emptyepsilon
 dain98/crossdroid
 dakaufeeboii/galar-native-android
+dalves408/halo2-recomp
 daniele-rapagnani/alephone-android
 danielgomesvieira2000/burnout3-pc
 danillogical/gzselaco-android
@@ -361,6 +364,7 @@ edgx73/kon-houkago-live-recompiled
 edremix/bustem-hd-remake
 edremix/donkey-kong-arcade-pc-port
 edremix/dr-mario-miracle-cure-3ds-hd-pc-port-by-edremix
+edremix/goal-amiga-pc-port-by-edremix
 edremix/moon-patrol-hd-remake
 edremix/super-mario-land-2-dx-hd-pc-port
 edremix/super-mario-land-dx-hd-pc-port
@@ -406,6 +410,7 @@ fataldecomp/roller
 fatuhsa/ct3-recomp
 fexed/pinball-on-android
 fiksr/yuno-android
+finalfade1/battles-of-prince-of-persia-android
 firestarter1996/droidosaur
 fireworksky/tml-pocket-launcher
 fizl0/openmx
@@ -451,6 +456,7 @@ genissonemilio/zeldaminishcapandroid
 genrythefox0/project-2099
 ghostscitsmt/shadow-of-the-colossus-android-port
 ginestr0/deadspacereanimated
+git.eden-emu.dev/wick3dphant0m/banananative
 gititdoneboi/enhanced-cosmo
 gl1ch5555/f1-2012-android
 glenn332/empire-at-war-browser-edition
@@ -502,6 +508,7 @@ honoz/teeter
 hung-eggie-do-covergo/wildermyth-android
 hyperboyfx/sadx-gx-android
 hyrulechosenone/pokebonk-unbound
+ialshareef/ctr-nf-android-port
 iam567/rich4-renew-app
 iamwilmar/castlevania-recomp
 iamwilmar/catherine-recomp
@@ -620,6 +627,7 @@ judooochp/passage_android
 julioferrero/pocket-foundry
 jumatt/jetsetradiofuture-unleashed
 junminlee2004/gr2port
+jurena/fh2-recompiled
 k11mch1/badman_recompiled
 k11mch1/endless-keeper
 k11mch1/keeper-recomped
@@ -738,6 +746,7 @@ masuexe/rmexe-mobile-recomp
 matt-pulsipher/gt3-revisited
 matt-pulsipher/gt4-revisited
 matteo842/crashbandicoot-launcher
+matthewpc12/rpf2mwk
 matymeatboy/dynabrocollection
 matymeatboy/rekhcom
 matymeatboy/shiningsource
@@ -758,6 +767,7 @@ minic00pers/twicebaked
 mininxd/mc3d-remix-android
 mininxd/nfsu2-revived-android
 mircowuffwuff/super-mario-bros.-remastered-android
+missingno7/icytower_rerecon
 missingno7/pre2_port
 missingthepixel/mtr-gwre2
 mistermat2/ewj3d-recomp
@@ -840,6 +850,7 @@ nycolazs/eowrecomp
 nycolazs/lasrecomp-android-plus
 nycolazs/projectdodo
 nycolazs/windwakerhd-android-plus
+nydal91/graveyardkeeper2recomp
 nydal91/ninesolsrecomp
 obaidr1/hercules-recompiled
 officialmelon/buckshot-roulette-mobile
@@ -868,6 +879,7 @@ owaissseeee/godhand-android-port
 oxide-shift/emergencenative
 oxide-shift/fightnight3ogx
 p1r4n351/hwaoc-android
+p1r4n351/hwaoi-android
 p1r4n351/oot-android
 pablocpas/opencmr2
 pakompom/spacerangershd_fpc
@@ -1125,11 +1137,13 @@ tanookistudios/supermarioallstarsrecomp
 teamgdb/yakumo
 templarservant/belthasarproject
 tepmnthar/mechcommanderreduxandroid
+teradyte12/opendash
 teton-dev/cerulean
 teton-dev/emblemds
 teton-dev/somniel
 thatguymcd/dkr-r
 thatguymcd/rocket-r
+thebabyhippo303/beyblade-vforce-gamecube-recomp
 thebardockgames/precursor
 thecris28/card-wars-arm64-android
 thedwz/st-neo
@@ -1160,6 +1174,7 @@ tmcleroy/soulcalibur2-recomp
 tokeneffortports/pacificrecompiled
 tokeneffortports/recompiledsteel
 tralalerotralala-png/castlevania-gos-android
+treegecko/mxt
 troyedwardsjr/z2rs
 trythesauceboss/pokewilds-godot
 ttom795/fallout_android
