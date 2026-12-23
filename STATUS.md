@@ -1,6 +1,6 @@
 # État des candidats
 
-Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car disponible dans [Recompa](https://recompa.app) (liste : recompa.app (1318 dépôts)). ♻️ = déjà dans le pack RJNY. ↪️ = autre port du même jeu retenu. ⛔ = pas d'APK publié. ⚠️ = dépôt inaccessible.
+Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car disponible dans [Recompa](https://recompa.app) (liste : recompa.app (1339 dépôts)). ♻️ = déjà dans le pack RJNY. ↪️ = autre port du même jeu retenu. ⛔ = pas d'APK publié. ⚠️ = dépôt inaccessible.
 
 | | Port | Console | Type | Dépôt | Détail |
 |---|---|---|---|---|---|
@@ -87,7 +87,7 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | Might and Magic 7 Duo | PC | Réimplémentation | [yakalmighty/Might-and-Magic-7-Duo](https://github.com/yakalmighty/Might-and-Magic-7-Duo) | v0.2.6 (2026-12-06) — Might-and-Magic-7D-0.2.6-arm64.apk |
 | ✅ | Leisure Suit Larry 2 Duo | PC | Mod | [yakalmighty/leisure-suit-larry-2-duo](https://github.com/yakalmighty/leisure-suit-larry-2-duo) | retroid-preview-1 (2026-12-09) — Leisure.suit.Larry.2.Duo.beta.0.1.0.apk |
 | ✅ | DS-XIV (Final Fantasy XIV) | PC | Compagnon | [NoName4U/DS-XIV](https://github.com/NoName4U/DS-XIV) | v0.9.5.1 (2026-12-18) — DS-XIV-0.9.5.1.apk |
-| ✅ | DSnes | Super Nintendo | Émulateur | [zhelon/DSnes](https://github.com/zhelon/DSnes) | v0.15.1 (2026-12-21) — DSnes-v0.15.1.apk |
+| ✅ | DSnes | Super Nintendo | Émulateur | [zhelon/DSnes](https://github.com/zhelon/DSnes) | v0.15.2 (2026-12-22) — DSnes-v0.15.2.apk |
 | ✅ | INTVDS | Intellivision | Émulateur | [revmojo/INTVDS](https://github.com/revmojo/INTVDS) | v0.3 (2026-12-08) — INTVDS-v0.3.apk |
 | ✅ | DualCheevos | Outil Thor | Compagnon | [zhelon/DualCheevos](https://github.com/zhelon/DualCheevos) | v0.4.0 (2026-12-10) — DualCheevos-v0.4.0-arm64-v8a.apk |
 | ✅ | Twin Launcher | Outil Thor | Outil | [K1M5AN/Twin-Launcher](https://github.com/K1M5AN/Twin-Launcher) | v1.2.5 (2026-12-18) — TwinLauncher-1.2.5.apk |
@@ -95,7 +95,7 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | Lite Launcher | Outil Thor | Outil | [zero-cean/lite-launcher](https://github.com/zero-cean/lite-launcher) | v2026.12.1 (2026-12-10) — lite-launcher.2026.12.1.apk |
 | ✅ | Thor Script Manager | Outil Thor | Outil | [BrianJr03/thor-script-manager](https://github.com/BrianJr03/thor-script-manager) | v1.15.0 (2026-12-21) — thor-script-manager-1.15.0.apk |
 | ✅ | Thor Tuner | Outil Thor | Outil | [CamdenDk/thor-tuner](https://github.com/CamdenDk/thor-tuner) | v5.8.0 (2026-12-19) — ThorTuner-5.8.0-No-Magisk.apk |
-| ✅ | Thor Guard | Outil Thor | Outil | [iReported504/ayn-thor-guard](https://github.com/iReported504/ayn-thor-guard) | v1.0 (2026-12-09) — ThorGuard-1.0.apk |
+| ✅ | Thor Guard | Outil Thor | Outil | [iReported504/ayn-thor-guard](https://github.com/iReported504/ayn-thor-guard) | v1.1 (2026-12-23) — ThorGuard-1.1.apk |
 | ✅ | Thor Rescreen | Outil Thor | Outil | [DarkLucario/Thor-Rescreen](https://github.com/DarkLucario/Thor-Rescreen) | v0.6 (2026-12-16) — ThorRescreen.apk |
 | ✅ | kirin | Outil Thor | Outil | [Hiero/kirin](https://github.com/Hiero/kirin) | v0.1.0 (2026-12-07) — kirin-v0.1.0.apk |
 | ✅ | Dynasty Warriors 8 Recomp | PC | Recomp | [haha2345/dw8-recomp](https://github.com/haha2345/dw8-recomp) | v1.0.0 (2026-12-12) — dw8-recomp-rp6.apk |
@@ -110,7 +110,7 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | FFX Dual (Final Fantasy X) | PlayStation 2 | Recomp | [CHADALAK1/FFX-Dual](https://github.com/CHADALAK1/FFX-Dual) | v0.2 (2026-12-06) — FFX-Dual-0.2-disc-only.apk |
 | ✅ | Caesar III Thor (Augustus double écran) | PC | Réimplémentation | [simonbrtrnd/augustus-thor](https://github.com/simonbrtrnd/augustus-thor) | caesar3-thor-1.2 (2026-11-10) — caesar3-thor-1.2.apk |
 | ✅ | Fallout 2 Dual Screen | PC | Réimplémentation | [sirbilliams/Fallout2Ce-Dualscreen-Android](https://github.com/sirbilliams/Fallout2Ce-Dualscreen-Android) | v2.1.1 (2026-12-01) — Fallout2-Dualscreen.apk |
-| ✅ | WiiDS | Wii | Recomp | [Maddex712/WiiDS](https://github.com/Maddex712/WiiDS) | v2.0-engineering.95-auto-ra (2026-12-21) — engine-adventure.apk |
+| ✅ | WiiDS | Wii | Recomp | [Maddex712/WiiDS](https://github.com/Maddex712/WiiDS) | v2.1.0 (2026-12-22) — engine-adventure.apk |
 | ✅ | AYN Thor WoW Launcher | PC | Port | [wyattabuntjer/AYN-Thor-WoW-Launcher](https://github.com/wyattabuntjer/AYN-Thor-WoW-Launcher) | v2.7.0 (2026-10-24) — WoWLauncher.apk |
 | ✅ | SMZ3 Universe | Super Nintendo | Mod | [doctor-utsugi/smz3-universe](https://github.com/doctor-utsugi/smz3-universe) | v0.19.1 (2026-12-12) — SMZ3-android-arm64.apk |
 | ✅ | Boxxy | Xbox | Émulateur | [boxxy-emu/boxxy](https://github.com/boxxy-emu/boxxy) | boxxy-v1.0.5 (2026-12-20) — boxxy-1.0.5.apk |
@@ -119,7 +119,7 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | PPSSPP Duo | PSP | Émulateur | [mkaflowski/PPSSPP-Duo](https://github.com/mkaflowski/PPSSPP-Duo) | duo-v0.14.0 (2026-12-15) — PPSSPP-Duo-v0.14.0-arm64.apk |
 | ✅ | Flycast Dual Screen | Dreamcast | Émulateur | [ItsRetroPup/flycast](https://github.com/ItsRetroPup/flycast) | v2.7-dualscreen.1 (2026-11-11) — flycast-dualscreen-v2.7-dualscreen.1.apk |
 | ✅ | hakuX DS (RetroDX) | Xbox | Émulateur | [iosue-iulianus/hakux-ds](https://github.com/iosue-iulianus/hakux-ds) | dev-10 (2026-12-20) — retrodx-dev-10.apk |
-| ✅ | Zedex | ZX Spectrum | Émulateur | [dimitriuz/zedex](https://github.com/dimitriuz/zedex) | v1.12.0 (2026-12-16) — Zedex-1.12.0.apk |
+| ✅ | Zedex | ZX Spectrum | Émulateur | [dimitriuz/zedex](https://github.com/dimitriuz/zedex) | v1.13.0 (2026-12-22) — Zedex-1.13.0.apk |
 | ✅ | PadPort | PC | Lecteur | [mkaflowski/PadPort](https://github.com/mkaflowski/PadPort) | v1.0 (2026-12-02) — PadPort-1.0-debug.apk |
 | ✅ | ChronoDuo | Outil Thor | Compagnon | [kalenjohnson/chrono-duo](https://github.com/kalenjohnson/chrono-duo) | v0.8 (2026-12-03) — ChronoDuo-0.8.apk |
 | ✅ | Thor XIV Companion | PC | Compagnon | [PhyroPhyro/thor-xiv-companion](https://github.com/PhyroPhyro/thor-xiv-companion) | v0.5.35 (2026-12-01) — thorxiv-companion-0.4.41.apk |
@@ -135,7 +135,7 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | FFXII Thor Companion | PC | Compagnon | [Cybranfox/ffxii-thor-companion](https://github.com/Cybranfox/ffxii-thor-companion) | v0.17.0-beta (2026-10-25) — FFXII-Thor-Companion-0.17.0-beta.apk |
 | ✅ | Delphis | Outil Thor | Compagnon | [HiramRG/Delphis](https://github.com/HiramRG/Delphis) | beta (2026-11-18) — Delphis.apk |
 | ✅ | Thor Speedrun Splits | Outil Thor | Outil | [JonJon2005/Thor-SpeedrunSplits](https://github.com/JonJon2005/Thor-SpeedrunSplits) | v0.7 (2026-10-24) — Thor-SpeedrunSplits_v0.7.apk |
-| ✅ | Voimathor | Outil Thor | Outil | [azijnwater/Voimathor](https://github.com/azijnwater/Voimathor) | v1.3.4 (2026-12-21) — Voimathor-1.3.4.apk |
+| ✅ | Voimathor | Outil Thor | Outil | [azijnwater/Voimathor](https://github.com/azijnwater/Voimathor) | v1.3.5 (2026-12-22) — Voimathor-1.3.5.apk |
 | ✅ | Thor Wayfinder | Outil Thor | Outil | [Thor-Wayfinder/thor-wayfinder](https://github.com/Thor-Wayfinder/thor-wayfinder) | v1.5.1 (2026-12-18) — wayfinder-1.5.1.apk |
 | ✅ | Megingiard | Outil Thor | Outil | [stormpanda/megingiard](https://github.com/stormpanda/megingiard) | 0.11.0 (2026-11-26) — Megingiard-v0.11.0.apk |
 | ✅ | Heimdall | Outil Thor | Outil | [mastercook777/Heimdall-AYN-Thor-Assistant](https://github.com/mastercook777/Heimdall-AYN-Thor-Assistant) | v0.6.0-alpha.1 (2026-12-16) — heimdall-v0.6.0-alpha.1.apk |
