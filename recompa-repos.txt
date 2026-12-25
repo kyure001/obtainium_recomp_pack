@@ -1,4 +1,4 @@
-# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-24T08:58:03Z)
+# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-25T10:25:55Z)
 081944/hardcorpsurport
 0xm3trix/elden-native
 10yukine/meridian
@@ -18,6 +18,7 @@ adamkulik/pocket-wormhole
 adamlovattdevops/elfbowling-recomp
 admiral-billy/pokerogue-app
 adrianpol-projects/notblood-chosen
+ai-decomps-or-ports/java-unleashed-port
 aidp2/tssm-ports
 aidrum/bejeweled-2-enhanced
 aidrum/bookworm-enhanced
@@ -200,6 +201,7 @@ codepdbh/army-men-rts-android-evolved
 codepdbh/cbfd-recompiled-android-evolved
 codepdbh/conker-android-evolved
 codepdbh/hotd2re-android-evolved
+codepdbh/mh-androidevolved
 codepdbh/mp2-androidevolved
 codepdbh/nfs-carbon-360-android-recomp
 codepdbh/nfs-carbon-pc
@@ -251,6 +253,7 @@ daid/emptyepsilon
 dain98/crossdroid
 dakaufeeboii/galar-native-android
 dalves408/halo2-recomp
+danandxxy-ship-it/mtxmototrax-android
 daniele-rapagnani/alephone-android
 danielgomesvieira2000/burnout3-pc
 danillogical/gzselaco-android
@@ -418,6 +421,7 @@ fancypantalons/amphitere
 fantsypants/paper-boi
 fataldecomp/roller
 fatuhsa/ct3-recomp
+fernanfez00/oni3-native
 fexed/pinball-on-android
 fiksr/yuno-android
 finalfade1/battles-of-prince-of-persia-android
@@ -647,6 +651,7 @@ k11mch1/endless-keeper
 k11mch1/keeper-recomped
 k1raqu/cyport-android
 kaikoclanworth1/buffy-chaos-bleeds-pc
+kaikoclanworth1/mua3-native
 kaikoclanworth1/wwe-svr2011-pc
 kalasyan/fire-emblem-ss-recomp
 kalasyan/metroid-fs-recomp
@@ -810,6 +815,7 @@ monizb/locomotion-android
 mooncellar-team/glassline
 moonfire2560/rsdkv2-decompilation-android
 moonshadow898/feeding-frenzy-2-android-edition
+moonskulleu/underdroid
 moralesrenzo31-dot/dantesinferno-android
 moralesrenzo31-dot/warofthemonsters-android
 morerokk/mhgurecomp
@@ -961,6 +967,7 @@ popzol/heavenfall-ports-recomp
 portemon-nitro/portemon
 potatorecomp/b2hwii-android
 potatorecomp/b4s-android
+potatorecomp/burnout-3-takedown-android
 potatorecomp/cgt-xberecomp
 potatorecomp/defjam-ffny
 potatorecomp/defjam-ffny-android
@@ -1221,9 +1228,11 @@ ttom795/lbm_android
 ttom795/lms_android
 ttom795/oblivion_android
 ttom795/skyrim_android
+ttom795/spiderman_android
 twilitrealm/dusklight
 twinportgames/twinport-sisyphus
 twinportgames/twinport-voidstranger
+twinportgames/twinport-zeroranger
 typingturtle/red_three
 tywill1027-bot/shadowrecompds
 udarmolota/kenshidroid
