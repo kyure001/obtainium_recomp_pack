@@ -161,7 +161,7 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | Commander Thor (Magic: The Gathering) | PC | Jeu | [ehulle117/commander-thor](https://github.com/ehulle117/commander-thor) | v0.2.0 (2026-12-21) — commander-thor-v0.2.0.apk |
 | ✅ | TNRP GameCube Vault | GameCube | Recomp | [thebabyhippo303/TNRP-GameCube-Vault](https://github.com/thebabyhippo303/TNRP-GameCube-Vault) | v0.1.0 (2026-12-24) — tnrp-gamecube-vault-android-arm64.apk |
 | ✅ | LittleBigPlanet Recomp (PS3) | PlayStation 3 | Recomp | [MPDERPER/lbp-recomp](https://github.com/MPDERPER/lbp-recomp) | v0.1.0 (2026-12-25) — LBP-Recomp-0.1.0.apk |
-| ✅ | Silent Hill Collection | Xbox | Recomp | [luhaouyu/SilentHillCollection](https://github.com/luhaouyu/SilentHillCollection) | v1.2.2-early (2026-12-26) — SilentHillCollection-1.2.2-early.apk |
+| ✅ | Silent Hill Collection | Xbox | Recomp | [luhaouyu/SilentHillCollection](https://github.com/luhaouyu/SilentHillCollection) | v1.2.6-early (2026-12-26) — SilentHillCollection-1.2.6-early.apk |
 | ✅ | Tekken 6 Recomp | Xbox 360 | Recomp | [netherfiles/tekken6-android-recomp](https://github.com/netherfiles/tekken6-android-recomp) | beta-1.0 (2026-12-26) — tekken6-beta1.0.apk |
 | ✅ | NFS ProStreet (version russe) | Xbox 360 | Recomp | [ASH2142/NFSProStreetRecompileAndroid](https://github.com/ASH2142/NFSProStreetRecompileAndroid) | v0.5.0 (2026-12-22) — ProStreet-RU-TU2-0.5.0-arm64.apk |
 | ✅ | FIFA Street (Xbox) | Xbox | Recomp | [PrdnID/Street-Android](https://github.com/PrdnID/Street-Android) | v0.1.1 (2026-12-23) — FifaStreet.apk |
