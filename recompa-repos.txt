@@ -1,4 +1,4 @@
-# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-25T10:25:55Z)
+# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-26T06:29:32Z)
 081944/hardcorpsurport
 0xm3trix/elden-native
 10yukine/meridian
@@ -86,6 +86,7 @@ aureliob/banjorecomp-android
 aureliob/totk-android
 ausnick2001/openff3-enhanced
 avanger10/minecraft-4j
+awakening-of-mono/awakening-of-mono
 awkto/sonic-cd-timeflash
 awkto/sonic123-mobile
 awkto/sonicmania-mobile
@@ -253,6 +254,7 @@ daid/emptyepsilon
 dain98/crossdroid
 dakaufeeboii/galar-native-android
 dalves408/halo2-recomp
+danandxxy-ship-it/bloodyroar4-android
 danandxxy-ship-it/mtxmototrax-android
 daniele-rapagnani/alephone-android
 danielgomesvieira2000/burnout3-pc
@@ -411,9 +413,11 @@ eukaryot/sonic3air
 evilhazzard/rehomm4
 ewing002/fury-of-the-furries-native
 ewing002/tristan-port
+exindium/project-dual-zero
 exl/gish
 exl/kenlab3d
 exult/exult
+exusxt/pokemonstadiumrecomp
 fable2recomp/fable-return-to-albion
 facundoaguinaga/batmanarkhamcityrecomp
 facundosterzerforino/legoland-port
@@ -634,6 +638,7 @@ juanmote/demons-with-shotguns-android-port
 juanmote/fightnrage-android
 juanmote/gish-android
 juanmote/intravenous
+juanmote/leap-of-fate
 juanmote/master-of-darkness-recomp
 juanmote/metal-unit-android
 juanmote/notahero-android
@@ -710,7 +715,9 @@ lazaer-yzy/ff13-lr-recomp
 lbalab/lba2-classic-community
 leftisthominid/lr-ffxiii-port
 leithsilver/mgsm
+lejiww/triforge
 lemooz/mkvdcu-android
+lesondes/pockethedron
 liamelui/zomdroid
 liinkpk/dissidia012-pc
 link4electronics/carpocalypse2
@@ -741,6 +748,9 @@ mabencs/dragon-age-origins-recomp-android-duo
 maddex712/fnaf-redone-again
 maddex712/fnaf2-redone
 maddex712/fnaf3-redone
+maddex712/frickbears3ds
+maddex712/open-ops-3
+maddex712/openbonkds
 malvino11-28/angrecompandroid
 mamcjr/botwrecompandroid
 mamcjr/lasrecompandroid
@@ -833,6 +843,7 @@ mstan/emeraldrecomp
 mstan/supermarioland2recomp
 mstan/wariowaretwistedrecomp
 mszula/wacki
+mtv2223/dishonored-android
 musouslime/severed-chains-android-lavitz-edition
 mydemonguy/south-park-n64-
 mymes1/marathon-recomp-android
@@ -952,6 +963,7 @@ plastiquewind/batmanarkhamasylumrecomp
 plastiquewind/batmanarkhamcityrecomp
 plastiquewind/batmanarkhamoriginsrecomp
 plastiquewind/risenrecomp
+plastiquewind/xmenoriginswolverinerecomp
 player124413/looking-glass-android-edition
 player124413/madagascar-android-port
 player124413/shadowrecomp_android
@@ -992,6 +1004,7 @@ rad1914/mario63-android
 radiatortwo/future_rust_cop
 raekwon1603/super_metroid-android
 rages4calm/breathoffire2snesrecomp
+rages4calm/breathoffire3psxrecomp
 rages4calm/breathoffiresnesrecomp
 rages4calm/earthbound-companion
 rages4calm/secret-of-the-stars-companion
@@ -1006,6 +1019,8 @@ raposomiguel50/system-shock-android
 rappudoggu/dark-reign-2-reigncarnated
 rashevskyv/atomic-bomberman
 rashevskyv/conker-lr-recomp
+rashevskyv/cvhd-recomp
+rashevskyv/guardian-heroes-recomp-public
 rayishere0/igi-2-covert-strike-android
 rayishere0/project-igi-android-port
 raykafpp/bmx-xxx-recomp-android
@@ -1199,6 +1214,8 @@ theomega-hash/golden-axe_recomp_hd
 theomega-hash/x-men-2-remastered
 thesoim/cave-crawler
 thesoim/ecstatica-1994---port-android-
+thesoim/zelda-navi-s-quest
+thesoim/zelda-oni-link-begins
 theurbanninja1993-sketch/army-men-sarges-heroes-recomp
 thewierdnut/endless-mobile
 thewwworm/abyssal
@@ -1231,6 +1248,7 @@ ttom795/skyrim_android
 ttom795/spiderman_android
 twilitrealm/dusklight
 twinportgames/twinport-sisyphus
+twinportgames/twinport-ufo50
 twinportgames/twinport-voidstranger
 twinportgames/twinport-zeroranger
 typingturtle/red_three
@@ -1265,6 +1283,7 @@ vinterus/mafia2-re
 vinterus/outlast-re
 vinterus/proto-re
 vinterus/spore-re
+vinterus/witcher-re
 vita-recomps/re-nova
 vita-recomps/ss-delta
 vita-recomps/utakata
