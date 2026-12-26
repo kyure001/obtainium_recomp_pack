@@ -1095,6 +1095,524 @@
       "console": "Outil Thor",
       "family": "Utilities",
       "about": "Fork non officiel d'AnkiDroid pour consoles double écran : carte en haut, boutons de révision, clavier et tableau blanc en bas, navigation à la croix. S'installe à côté d'AnkiDroid (collection séparée, synchro AnkiWeb)."
+    },
+    {
+      "name": "VCMI Thor (Heroes III double écran)",
+      "repo": "CapnChaosDK/vcmi_thor",
+      "cat": "Réimplémentation",
+      "console": "PC",
+      "keep": true,
+      "about": "Fork double écran de VCMI (Heroes of Might and Magic III) pour la Thor. Fichiers de votre copie de Heroes III à fournir."
+    },
+    {
+      "name": "Severed Chains Thor (Legend of Dragoon)",
+      "repo": "jadzfernandez-ops/Severed-Chains-Thor",
+      "cat": "Réimplémentation",
+      "console": "PlayStation",
+      "keep": true,
+      "about": "Severed Chains (moteur de The Legend of Dragoon) pour la Thor, avec second écran et images plus fluides. Images disque de votre copie à fournir."
+    },
+    {
+      "name": "OpenBonkDS (Megabonk double écran)",
+      "repo": "Maddex712/OpenBonkDS",
+      "cat": "Port",
+      "console": "PC",
+      "keep": true,
+      "about": "Version double écran d'OpenBonk pour la Thor : personnage en haut, améliorations, équipement et carte de la partie sur l'écran du bas. Copie Steam de Megabonk requise."
+    },
+    {
+      "name": "XD: DS (Pokémon XD double écran)",
+      "repo": "TorchicIsla/XD-DS",
+      "cat": "Port",
+      "console": "GameCube",
+      "keep": true,
+      "about": "Pokémon XD : Le Souffle des Ténèbres en natif sur Android, avec compagnon intégré sur le second écran (cartes en direct, voyage rapide, échanges avec vos sauvegardes GBA) et contenu ajouté (mode défi, postgame). Image disque de votre copie à fournir."
+    },
+    {
+      "name": "KH Chain of Memories HD Recomp (double écran)",
+      "repo": "laretrocueva/KHCoM-Recomp-Android-BYOR",
+      "cat": "Recomp",
+      "console": "Game Boy Advance",
+      "keep": true,
+      "about": "Kingdom Hearts: Chain of Memories (GBA) recompilé en natif avec remaster HD et prise en charge native du double écran (carte des étages en bas). ROM .gba de votre copie à fournir. Autre port du même jeu que ReKHCoM (Recompa)."
+    },
+    {
+      "name": "Twinport UFO 50",
+      "repo": "twinportgames/twinport-ufo50",
+      "cat": "Port",
+      "console": "PC",
+      "about": "UFO 50 sur Android à partir de votre copie Steam, avec écran compagnon sur les consoles double écran. Première version."
+    },
+    {
+      "name": "TycoonRunner (Game Dev Tycoon)",
+      "repo": "NoName4U/TycoonRunner",
+      "cat": "Port",
+      "console": "PC",
+      "about": "Game Dev Tycoon sur Android à partir de votre copie Steam : connexion à Steam dans l'appli pour télécharger le jeu."
+    },
+    {
+      "name": "FNaFWorldDS",
+      "repo": "Maddex712/FNaFWorldDS",
+      "cat": "Lecteur",
+      "console": "PC",
+      "about": "Lanceur double écran pour le fangame FNaF World Refreshed sur la Thor : jeu en haut, menus et équipe en bas. Le port Android 1.6.1 de Refreshed (Game Jolt) doit être installé ; l'APK ne contient aucun fichier du jeu."
+    },
+    {
+      "name": "Frickbear's 3 DS",
+      "repo": "Maddex712/Frickbears3DS",
+      "cat": "Lecteur",
+      "console": "PC",
+      "about": "Lecteur double écran pour le fangame gratuit Five Nights at Frickbear's 3 sur la Thor (carte des caméras tactile en bas). ZIP Windows 2.2.4 du jeu à télécharger sur Game Jolt puis importer. Version de test."
+    },
+    {
+      "name": "El Tesoro de los Rudras (Rudra no Hihou)",
+      "repo": "EstebanTet/El-tesoro-de-los-Rudras",
+      "cat": "Port",
+      "console": "Super Nintendo",
+      "about": "Rudra no Hihou (SNES) en natif sur Android, en espagnol, anglais et japonais (traductions de fans), entièrement tactile, pour une ou deux écrans. ROM japonaise non modifiée à fournir."
+    },
+    {
+      "name": "Commander Thor (Magic: The Gathering)",
+      "repo": "ehulle117/commander-thor",
+      "cat": "Jeu",
+      "console": "PC",
+      "about": "Magic: The Gathering en format Commander à 4 joueurs (vous contre 3 IA), hors ligne, sur le moteur de règles Forge, pour la Thor et les consoles double écran. En développement."
+    },
+    {
+      "name": "TNRP GameCube Vault",
+      "repo": "thebabyhippo303/TNRP-GameCube-Vault",
+      "cat": "Recomp",
+      "console": "GameCube",
+      "about": "16 recompilations GameCube de nimbusrecomp.org dans un seul lanceur (Battalion Wars, Bionicle Heroes, Cars, Harvest Moon : A Wonderful Life, TMNT…). Image disque USA de chaque jeu à fournir. Première version."
+    },
+    {
+      "name": "LittleBigPlanet Recomp (PS3)",
+      "repo": "MPDERPER/lbp-recomp",
+      "cat": "Recomp",
+      "console": "PlayStation 3",
+      "about": "LittleBigPlanet édition Jeu de l'année (PS3) recompilé en natif (Vulkan). Copie disque US décryptée BCUS98208 à fournir, connexion internet une fois pour la mise à jour officielle. Première version."
+    },
+    {
+      "name": "Silent Hill Collection",
+      "repo": "luhaouyu/SilentHillCollection",
+      "cat": "Recomp",
+      "console": "Xbox",
+      "about": "Silent Hill 2, 3 et 4 recompilés en natif (Vulkan) dans un lanceur commun. Images disque Xbox / PS2 de vos copies à fournir. Version préliminaire."
+    },
+    {
+      "name": "Tekken 6 Recomp",
+      "repo": "netherfiles/tekken6-android-recomp",
+      "cat": "Recomp",
+      "console": "Xbox 360",
+      "about": "Tekken 6 (Xbox 360) recompilé en natif pour Android. Fichiers de votre copie (dossier, .xex ou ISO) à fournir. Bêta."
+    },
+    {
+      "name": "NFS ProStreet (version russe)",
+      "repo": "ASH2142/NFSProStreetRecompileAndroid",
+      "cat": "Recomp",
+      "console": "Xbox 360",
+      "about": "Need for Speed: ProStreet (Xbox 360) recompilé pour Android, manette et tactile. Copie russe décompressée du jeu (Media ID 711A72AA) à fournir, la TU2 est appliquée par l'appli. Environ 8 Go. Interface en russe."
+    },
+    {
+      "name": "FIFA Street (Xbox)",
+      "repo": "PrdnID/Street-Android",
+      "cat": "Recomp",
+      "console": "Xbox",
+      "about": "FIFA Street (Xbox, 2005) recompilé pour Android (Vulkan). Dump de votre disque à fournir. Première version, page en indonésien."
+    },
+    {
+      "name": "MotoGP 08 Recomp",
+      "repo": "PotatoRecomp/MotoGP08-PS2Recomp",
+      "cat": "Recomp",
+      "console": "PlayStation 2",
+      "about": "MotoGP 08 (PS2) recompilé pour Android : écran large, résolution interne plus haute, commandes tactiles. Image disque NTSC-U (SLUS_218.11) à fournir. En développement."
+    },
+    {
+      "name": "Speed Kings",
+      "repo": "UnknuwProjects/SpeedKings-Port-Android",
+      "cat": "Recomp",
+      "console": "Xbox",
+      "about": "Speed Kings (Xbox, 2003) recompilé en ARM64 pour Android. ISO USA de votre copie à fournir."
+    },
+    {
+      "name": "hell2k (WTF: Work Time Fun)",
+      "repo": "VFansss/hell2k",
+      "cat": "Recomp",
+      "console": "PSP",
+      "about": "WTF: Work Time Fun (PSP) recompilé pour Android. ISO de votre copie à fournir (ULUS-10172)."
+    },
+    {
+      "name": "BioShock 2 (pc_decomp_bs2)",
+      "repo": "phys-winner/pc_decomp_bs2",
+      "cat": "Recomp",
+      "console": "PC",
+      "about": "BioShock 2 (PC, version classique) recompilé statiquement pour Android ARM64. Fichiers du jeu d'origine à fournir. Build de développement, très expérimental."
+    },
+    {
+      "name": "Odell Down Under",
+      "repo": "wootbeer/odelldecomp",
+      "cat": "Decomp",
+      "console": "PC",
+      "about": "Décompilation d'Odell Down Under (MECC, 1994) portée sur Android : jeu complet, écran large. Fichiers de votre copie à fournir."
+    },
+    {
+      "name": "SH Touch Recomp (Space Harrier)",
+      "repo": "KlaPeWin/SH-Touch-Recomp",
+      "cat": "Recomp",
+      "console": "Arcade",
+      "filter": "arm64-v8a\\.apk$",
+      "about": "Space Harrier (arcade, Rev A) recompilé pour Android : commandes tactiles, 4 emplacements de sauvegarde, effets CRT. ROM sharrier.zip de votre copie à fournir."
+    },
+    {
+      "name": "Reel603 (Sega Bass Fishing)",
+      "repo": "robotdevl1/Reel603",
+      "cat": "Recomp",
+      "console": "Arcade",
+      "about": "Sega Bass Fishing (Model 3, 1997) recompilé sur votre appareil, rendu Vulkan, écran large. Jeu de ROM MAME à fournir. Préversion."
+    },
+    {
+      "name": "Siren603 (Emergency Call Ambulance)",
+      "repo": "robotdevl1/Siren603",
+      "cat": "Recomp",
+      "console": "Arcade",
+      "about": "Emergency Call Ambulance (Model 3, 1999) recompilé sur votre appareil, même principe que Reel603. ROM à fournir. Préversion."
+    },
+    {
+      "name": "SorbetDS",
+      "repo": "artemnovichkov/SorbetDS",
+      "cat": "Émulateur",
+      "console": "Nintendo DS",
+      "family": "Emulator",
+      "about": "Émulateur DS expérimental pour la Thor (fork de WatermelonDS) qui « remasterise » les jeux DS à la volée. S'installe à côté de WatermelonDS ; utilisez des copies de vos sauvegardes. ROM à fournir."
+    },
+    {
+      "name": "Dolphin Duo",
+      "repo": "Krystovirus/Dolphin-Duo",
+      "cat": "Émulateur",
+      "console": "GameCube",
+      "family": "Emulator",
+      "about": "Builds non officiels de Dolphin pour consoles double écran : GameCube sur l'écran principal, éléments intégrés sur le second. Jeux à fournir. Conflit possible avec Dolphin."
+    },
+    {
+      "name": "PortalDuo (Skylanders)",
+      "repo": "Spymanser/PortalDuo",
+      "cat": "Émulateur",
+      "console": "Wii",
+      "family": "Emulator",
+      "about": "Build modifiée de Dolphin : le portail Skylanders sur l'écran du bas (toucher une figurine pour la poser ou la retirer), jeu en haut. Jeux et dumps de vos figurines à fournir. Conflit possible avec Dolphin."
+    },
+    {
+      "name": "Flycast Duo",
+      "repo": "Krystovirus/Flycast-Duo",
+      "cat": "Émulateur",
+      "console": "Dreamcast",
+      "family": "Emulator",
+      "about": "Flycast non officiel pour Android ARM64 avec écrans VMU Dreamcast en direct sur le second écran. BIOS et jeux à fournir. Même idée que Flycast Dual Screen (déjà dans le pack) : conflit possible avec lui et avec Flycast."
+    },
+    {
+      "name": "Evenwake (Ocarina of Time Switch 2)",
+      "repo": "Royal-Leiru/evenwake",
+      "cat": "Émulateur",
+      "console": "Nintendo Switch 2",
+      "family": "Emulator",
+      "about": "Fork d'Asterwake réglé pour un seul jeu sur la Thor : The Legend of Zelda: Ocarina of Time (Switch 2), 30 i/s stables. Dump de votre jeu, clés et firmware non inclus, à fournir. Expérimental."
+    },
+    {
+      "name": "NP2 Kai Re (PC-98)",
+      "repo": "Retro-reing/NP2-KAI-Re",
+      "cat": "Émulateur",
+      "console": "PC-98",
+      "family": "Emulator",
+      "about": "Émulateur PC-9801 / PC-9821 pour Android optimisé pour les appareils double écran. Fichiers système et jeux à fournir."
+    },
+    {
+      "name": "X68K Re (X68000)",
+      "repo": "Retro-reing/X68K-Re",
+      "cat": "Émulateur",
+      "console": "X68000",
+      "family": "Emulator",
+      "about": "Émulateur Sharp X68000 pour Android optimisé pour les appareils double écran. Fichiers système et jeux à fournir."
+    },
+    {
+      "name": "DualPane",
+      "repo": "JiangJiang567/DualPane",
+      "cat": "Émulateur",
+      "console": "Nintendo DS",
+      "family": "Emulator",
+      "about": "Frontend rétro façon console double écran (cœurs NDS, 3DS, PS1…) : jeu en haut, télécommande et affichage multi-écran en bas, hors ligne. Jeux à fournir. Projet chinois."
+    },
+    {
+      "name": "Essentials Companion",
+      "repo": "magicbanana666/essentials-companion",
+      "cat": "Compagnon",
+      "console": "PC",
+      "about": "Compagnon second écran pour les fangames Pokémon Essentials (Fire Ash, Infinite Fusion, Uranium) lancés dans JoiPlay."
+    },
+    {
+      "name": "Mistria Journal (Thor)",
+      "repo": "Mr-Lucid-01/mistria-journal-thor",
+      "cat": "Compagnon",
+      "console": "PC",
+      "about": "Journal compagnon de Fields of Mistria pour l'écran du bas de la Thor."
+    },
+    {
+      "name": "Thor Bluetooth Lag Fix",
+      "repo": "aashay/thor-bluetooth-lag-fix",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Corrige le son en retard des jeux avec les écouteurs et casques aptX Adaptive sur la Thor, en un bouton."
+    },
+    {
+      "name": "Thor Android Home",
+      "repo": "Airwhale/thor-android-home",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Ouvre l'interface Google (accueil Android) sur les deux écrans de la Thor, avec un correctif de lancement de RetroArch depuis ES-DE."
+    },
+    {
+      "name": "Thor ES-DE Shortcut",
+      "repo": "Airwhale/thor-esde-shortcut",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Retour en un geste de l'accueil Google vers ES-DE sur les deux écrans de la Thor."
+    },
+    {
+      "name": "Thor Focus Guard",
+      "repo": "Airwhale/thor-focus-guard",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Garde la manette sur l'écran du haut pendant le jeu : les touches accidentelles sur l'écran du bas ne lui volent plus le focus."
+    },
+    {
+      "name": "Thor Touch (bureau à distance)",
+      "repo": "hicclyoth/thor-touch",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Bureau à distance (RDP) pensé pour le tactile : Windows en haut, pavé tactile et clavier personnalisés en bas.",
+      "filter": "arm64-v8a\\.apk$"
+    },
+    {
+      "name": "Thor Display Enhance",
+      "repo": "shunnketu/ThorDisplayEnhance",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Outil d'amélioration de l'affichage et de la lecture pour les deux écrans de la Thor."
+    },
+    {
+      "name": "Pixel Control Center",
+      "repo": "rexmont/pixel-cc",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Centre de contrôle pour la Thor, édition gratuite (code fermé, dépôt de téléchargement)."
+    },
+    {
+      "name": "SnailUI",
+      "repo": "sailorettie/SnailUI",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Remplace le panneau de réglages rapides, les notifications, la barre de volume et le panneau du bouton AYN de la Thor, dans le style de CocoonFE. Aperçu, code fermé."
+    },
+    {
+      "name": "Muninn",
+      "repo": "ThePrismSystem/muninn",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Choisit un pilote GPU pour chaque émulateur et port natif sur la Thor. Alpha."
+    },
+    {
+      "name": "Savehalla",
+      "repo": "ThePrismSystem/savehalla",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Sauvegarde les saves et save states des émulateurs Android vers RomM, avec synchronisation dans les deux sens. Root requis. Alpha."
+    },
+    {
+      "name": "Thor Capture",
+      "repo": "yizerah/thor-capture",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Captures d'écran et enregistrement vidéo des deux écrans de la Thor et des autres consoles double écran."
+    },
+    {
+      "name": "Thor Gallery",
+      "repo": "yizerah/thor-gallery",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Galerie photo et vidéo en paysage, la plus simple possible, pour la Thor."
+    },
+    {
+      "name": "RomMSync",
+      "repo": "linkcable/RomMSync",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Miroir des ROM dans les deux sens et synchronisation des sauvegardes sans conflit entre consoles Android (Thor) et votre serveur RomM. Préversion."
+    },
+    {
+      "name": "SaveCube",
+      "repo": "Exynos671/SaveCube",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Synchronisation des sauvegardes dans le cloud pour consoles Android, interface façon 3DS, simple ou double écran. Projet chinois."
+    },
+    {
+      "name": "Recomp Save Sync",
+      "repo": "harleybong/recomp-save-sync",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Synchronise les sauvegardes des jeux recompilés entre le PC (Windows) et Android, en réseau local uniquement. Appli PC requise, interface en portugais."
+    },
+    {
+      "name": "PokeHop",
+      "repo": "kevindupas/pokehop",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Transfère vos anciens Pokémon vers les jeux plus récents en une étape, à partir de vos sauvegardes, sur les deux écrans de la Thor."
+    },
+    {
+      "name": "VN Patch Radar",
+      "repo": "martin-t-t/vn-patch-radar",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Trouve les patchs disponibles pour les visual novels installés sur Steam Deck, Thor et PC."
+    },
+    {
+      "name": "PatternCast",
+      "repo": "Mareg74/PatternCast",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Mires vidéo pour la Thor et Android : grille, barres, géométrie, mur LED…"
+    },
+    {
+      "name": "BananaKeyboard",
+      "repo": "marlupatrocinio/BananaKeyboard",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Clavier pour consoles double écran : on tape sur l'écran du bas pendant que l'appli reste en haut. Première version."
+    },
+    {
+      "name": "DualFile",
+      "repo": "Bugfreebutlie/dualfile",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Gestionnaire de fichiers double écran à deux colonnes (affichage en haut, commandes en bas) : ZIP, partage web, renommage en lot, annulation sur 20 étapes. Projet chinois."
+    },
+    {
+      "name": "DualScreenPlayer",
+      "repo": "Bugfreebutlie/dualscreenplayer",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Lecteur vidéo local double écran : vidéo en haut, choix et commandes en bas. Projet chinois."
+    },
+    {
+      "name": "DuoCycle",
+      "repo": "davidomke/duocycle",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Fonds d'écran animés appariés pour consoles double écran (Retroid Pocket Duo, Thor), qui changent ensemble sur les deux écrans."
+    },
+    {
+      "name": "Wallpaper Duo",
+      "repo": "mcyu-run/Wallpaper-Duo-Android",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Fonds d'écran animés synchronisés pour appareils simple et double écran, avec cadrage indépendant par écran."
+    },
+    {
+      "name": "Douze (groovebox)",
+      "repo": "ZarteHM/douze",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Groovebox à 12 pistes pour consoles Android à deux écrans (Thor). Préversion."
+    },
+    {
+      "name": "s3g slab (sampler)",
+      "repo": "s3g/s3g-slab",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Échantillonneur et instrument de scène double écran pour la Thor."
+    },
+    {
+      "name": "3DS Home Menu",
+      "repo": "feb-sh/3DS",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Menu d'accueil façon Nintendo 3DS pour appareils double écran. La release contient aussi CherryAzahar, non retenu ici.",
+      "filter": "^3DS\\.apk$"
+    },
+    {
+      "name": "Clean Dual Screen",
+      "repo": "iBied/clean-dual-screen",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Accueil épuré pour consoles Android à deux écrans (en espagnol). La release contient aussi CleanSecondScreen, non retenu ici.",
+      "filter": "^CleanDualScreen\\.apk$"
+    },
+    {
+      "name": "KoreDS",
+      "repo": "KVN-92/KoreDS",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Frontend de jeux double écran pour la Thor (style « verre obsidienne ») avec bibliothèque de ROM locale. Préversion."
+    },
+    {
+      "name": "Hive Launcher",
+      "repo": "ScoutxDev/hive-launcher",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Launcher Android spécialisé pour la Thor."
+    },
+    {
+      "name": "Yggdrasil",
+      "repo": "tamaster92/Yggdrasil-release",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Launcher d'accueil pour la Thor."
+    },
+    {
+      "name": "Solid Launcher",
+      "repo": "izzancaanoo/solid-launcher",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Launcher ultraléger, noir pur, pour la Thor (en espagnol)."
+    },
+    {
+      "name": "Bisel",
+      "repo": "aguado2323-rgb/bisel",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Launcher pour AYN Thor et Odin 3 Portal (en espagnol). Versions de test."
     }
   ]
 }
