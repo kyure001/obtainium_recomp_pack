@@ -1,4 +1,4 @@
-# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-26T06:29:32Z)
+# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-27T06:25:03Z)
 081944/hardcorpsurport
 0xm3trix/elden-native
 10yukine/meridian
@@ -18,6 +18,7 @@ adamkulik/pocket-wormhole
 adamlovattdevops/elfbowling-recomp
 admiral-billy/pokerogue-app
 adrianpol-projects/notblood-chosen
+aerozouw/haunting-ground-native
 ai-decomps-or-ports/java-unleashed-port
 aidp2/tssm-ports
 aidrum/bejeweled-2-enhanced
@@ -92,6 +93,7 @@ awkto/sonic123-mobile
 awkto/sonicmania-mobile
 awkto/zeliard-decomp
 ayaanyx7/old-spa-android
+ayaanyx7/recompheroesandroid
 ayaanyx7/sonic-pocket-adventure-redux-android
 ayanokoji-io/manhunt
 aziib/annomutationem-androidport
@@ -117,6 +119,7 @@ bhuiyah/ff7-recomp-android
 bhuiyah/ff8-recomp-android
 bhuiyah/ff9-recomp-android
 bigredreport/bigredreport
+bigslayerrr/stars-deluxe
 biigdrong/borderlands2-mobile
 bilgincoskun/brogue-android-port
 birabittoh/dq9recompiled
@@ -179,7 +182,6 @@ chasem-dev/sms
 chasem-dev/sms-android
 cheffcorleone/wolf2009-sp
 cherepavel/nfsu1-android
-chestahh/gulchce
 chizuui/carbon-android
 chokage/fear-and-hunger-2-termina-mobile
 chokage/fear-and-hunger-android-application
@@ -304,6 +306,7 @@ deivid22srk/twistedmetal4recomp-android
 deivid22srk/ultimate_spider_man_android
 dekamaru/openjade
 demonixis/openblood2
+denzi-gh/crashwoc-nuworld
 denzonl/open-freestyle-bmx
 derrickgold/ar-recomp
 desm0nt/diablo3-port
@@ -525,6 +528,7 @@ highdrexler/rerac-android-apk-and-ayn-thor-dual-screen-mod-beta-
 hllartyparty/waverace64recompforandroid
 honoz/teeter
 hung-eggie-do-covergo/wildermyth-android
+huseyinzol07/pragmata-native
 hyperboyfx/sadx-gx-android
 hyrulechosenone/pokebonk-unbound
 ialshareef/ctr-nf-android-port
@@ -655,6 +659,7 @@ k11mch1/badman_recompiled
 k11mch1/endless-keeper
 k11mch1/keeper-recomped
 k1raqu/cyport-android
+kahdeg-15520487/quasimorphedroid
 kaikoclanworth1/buffy-chaos-bleeds-pc
 kaikoclanworth1/mua3-native
 kaikoclanworth1/wwe-svr2011-pc
@@ -690,6 +695,8 @@ khorne-hub/carbon-native
 khorne-hub/gu-native
 khorne-hub/xx-native
 kijenp/nier-gestalt-port
+killersheaven/hail-to-the-king-recomp
+killersheaven/the-grid-recomp
 kinopiowarrior/scorched3d-android-remix
 kinopiowarrior/stardroid
 kion-dgl/psz-decomp
@@ -985,6 +992,7 @@ potatorecomp/defjam-ffny
 potatorecomp/defjam-ffny-android
 potatorecomp/fatal-frame-collection-android
 potatorecomp/jstarsvictoryvsplus-psvita-android
+potatorecomp/motogp08-ps2recomp
 potatorecomp/re4wii-android
 potatorecomp/rumble-racing-android
 potatorecomp/underground-2-android
@@ -1193,6 +1201,7 @@ tanookistudios/supermarioallstarsrecomp
 teamgdb/yakumo
 tekrantgaming/earthworm-jim-hd-recompiled
 templarservant/belthasarproject
+tepmnthar/hopmonportandroid
 tepmnthar/mechcommanderreduxandroid
 teradyte12/opendash
 teton-dev/cerulean

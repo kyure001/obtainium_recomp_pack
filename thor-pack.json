@@ -1291,21 +1291,6 @@
       "allowIdChange": true
     },
     {
-      "id": "thorpack.potatorecomp.motogp08.ps2recomp",
-      "url": "https://github.com/PotatoRecomp/MotoGP08-PS2Recomp",
-      "author": "PotatoRecomp",
-      "name": "MotoGP 08 Recomp",
-      "otherAssetUrls": null,
-      "apkUrls": null,
-      "preferredApkIndex": 0,
-      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"sortMethodChoice\": \"date\", \"useLatestAssetDateAsReleaseDate\": false, \"releaseTitleAsVersion\": false, \"github-creds\": \"\", \"GHReqPrefix\": \"\", \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"MotoGP 08 Recomp\", \"appAuthor\": \"\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"[Recomp] MotoGP 08 (PS2) recompilé pour Android : écran large, résolution interne plus haute, commandes tactiles. Image disque NTSC-U (SLUS_218.11) à fournir. En développement. Données de jeu à fournir.\", \"refreshBeforeDownload\": false, \"includeZips\": false, \"zippedApkFilterRegEx\": \"\"}",
-      "categories": [
-        "PlayStation 2"
-      ],
-      "overrideSource": "GitHub",
-      "allowIdChange": true
-    },
-    {
       "id": "thorpack.unknuwprojects.speedkings.port.android",
       "url": "https://github.com/UnknuwProjects/SpeedKings-Port-Android",
       "author": "UnknuwProjects",
