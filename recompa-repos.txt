@@ -1,4 +1,4 @@
-# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-27T06:25:03Z)
+# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-28T10:25:32Z)
 081944/hardcorpsurport
 0xm3trix/elden-native
 10yukine/meridian
@@ -14,6 +14,7 @@ aal-tnrp-triba/kirba
 aal-tnrp-triba/saba
 aal-tnrp-triba/triba
 aarcangeli/serious-sam-android
+abdicobos/divaextendrecomp
 adamkulik/pocket-wormhole
 adamlovattdevops/elfbowling-recomp
 admiral-billy/pokerogue-app
@@ -240,6 +241,7 @@ cowkillers/i-am-setsuna-nx2android
 cowkillers/letsgo-recomp-android
 cowkillers/ninja-gaiden-sigma-2-nx2android
 cpinan/godot-skyroads
+crabsmack/xmen2-pc
 cricastrocoli/openmohaa-android
 cricastrocoli/tp4droid
 cris9870/rush2049-recomp
@@ -332,6 +334,7 @@ dimobox-official/dimobox-hr-recompilated
 dinohunter213/carnivores-modding-api
 dinzai/megaman_starforce_recomp
 dittobyte/recompia
+dmillerzx/banjorecomp-android
 dmillerzx/dkr-r
 dmillerzx/outrun2-decomp
 dmillerzx/symphonyrecomp-ultimate-android
@@ -502,6 +505,7 @@ greenswampdweller/torchlight-rekindled
 griches/jamespond2robocodrecomp
 grissyelda/dx-rust
 guandor/balatro-lite
+guillaumemonet/breathless-java
 guixs232/look-outside-recomp
 gumpolas/tootawersrecomp
 gupron98/greenfarm-android
@@ -555,6 +559,7 @@ igawa6/tomba2recompds
 igortiburcio/skyrim_androidborn
 ihhub/fheroes2
 ihor-ihorevych/flipendo-droid
+ihor-ihorevych/ss2rs
 iirg4x/mp6-native-port
 ikehkimci/lego-marvel-ps3-android-obb
 imbaner/fallout2-ce-mobile
@@ -653,6 +658,7 @@ julioferrero/pocket-foundry
 jumatt/jetsetradiofuture-unleashed
 junminlee2004/gr2port
 jurena/fh2-recompiled
+justmlc4real/transformed-mobile
 jvdwijk/isat-android
 jvdwijk/omori-dual-space
 k11mch1/badman_recompiled
@@ -704,7 +710,9 @@ kion-dgl/psz-godot
 kirby-letsgo/nightmare-creatures-decomp
 kirby-letsgo/oracles-decomp
 kiridor123/project-moga
+kirklandsig/halo2-decompiled
 kittycache9/opensa2
+klapewin/sh-touch-recomp
 klark231/ge3-recomp
 klark231/mhrise-recomp
 klark231/mhs2-recomp
@@ -784,6 +792,7 @@ masterllgod/naruto-x-boruto-connections-port-nativo
 masuexe/rmexe-mobile-recomp
 matt-pulsipher/gt3-revisited
 matt-pulsipher/gt4-revisited
+matt-pulsipher/tt-revisited
 matteo842/crashbandicoot-launcher
 matthewpc12/rpf2mwk
 matymeatboy/dynabrocollection
@@ -851,6 +860,7 @@ mstan/supermarioland2recomp
 mstan/wariowaretwistedrecomp
 mszula/wacki
 mtv2223/dishonored-android
+mtv2223/mgs3-hd-recomp-android
 musouslime/severed-chains-android-lavitz-edition
 mydemonguy/south-park-n64-
 mymes1/marathon-recomp-android
@@ -1033,7 +1043,9 @@ rayishere0/igi-2-covert-strike-android
 rayishere0/project-igi-android-port
 raykafpp/bmx-xxx-recomp-android
 re4leonmeow/divamixplus
+re4leonmeow/latsop-redux
 re4leonmeow/residentevil1996android
+re4leonmeow/signalles
 realm667/reticulating-splines
 realtommygreen/ja2-reborn
 recomp-code/dbz-bt4
@@ -1058,6 +1070,7 @@ remixer-dec/mnbtool
 renaetheraven/brawlrecompiled-android
 retrogamesramos-spec/turok-android-recomp
 retrogameworld/forgottensands
+retrowave64/final-fantasy-x-x-2-hd-remaster-recomp
 retrowave64/re2-recomp
 retrowave64/re3-recomp
 revers-br/0ad-android-releases
@@ -1155,6 +1168,7 @@ sirbilliams/spongebobeotm-android
 sirdankz/dino-block-stacker
 sirdankz/undead-neighbor-eaters-droid
 sirnubs/project-cuga
+sirtobygirl/chronicle2-dual-screen
 sisah2/openmw-android
 skibidiboiler/louie-decomp
 skuza-oss/downhill-revived
@@ -1207,6 +1221,7 @@ teradyte12/opendash
 teton-dev/cerulean
 teton-dev/emblemds
 teton-dev/somniel
+thanatosx23-alt/dai-port-android
 thatguymcd/dkr-r
 thatguymcd/rocket-r
 thconman/orredroid
@@ -1331,6 +1346,7 @@ wootbeer/gvrecomp
 wootbeer/jillandroid
 wootbeer/micromandecomp
 wootbeer/mmdos-duo
+wootbeer/odelldecomp
 wootbeer/opcarnagedecomp
 wootbeer/ortarecomp
 wootbeer/pbfandroid
