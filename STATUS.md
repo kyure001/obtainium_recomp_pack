@@ -1,6 +1,6 @@
 # État des candidats
 
-Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car disponible dans [Recompa](https://recompa.app) (liste : recompa.app (1443 dépôts)). ♻️ = déjà dans le pack RJNY. ↪️ = autre port du même jeu retenu. ⛔ = pas d'APK publié. ⚠️ = dépôt inaccessible.
+Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car disponible dans [Recompa](https://recompa.app) (liste : recompa.app (1485 dépôts)). ♻️ = déjà dans le pack RJNY. ↪️ = autre port du même jeu retenu. ⛔ = pas d'APK publié. ⚠️ = dépôt inaccessible.
 
 | | Port | Console | Type | Dépôt | Détail |
 |---|---|---|---|---|---|
@@ -135,7 +135,7 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | FFXII Thor Companion | PC | Compagnon | [Cybranfox/ffxii-thor-companion](https://github.com/Cybranfox/ffxii-thor-companion) | v0.17.0-beta (2026-10-25) — FFXII-Thor-Companion-0.17.0-beta.apk |
 | ✅ | Delphis | Outil Thor | Compagnon | [HiramRG/Delphis](https://github.com/HiramRG/Delphis) | beta (2026-11-18) — Delphis.apk |
 | ✅ | Thor Speedrun Splits | Outil Thor | Outil | [JonJon2005/Thor-SpeedrunSplits](https://github.com/JonJon2005/Thor-SpeedrunSplits) | v0.7 (2026-10-24) — Thor-SpeedrunSplits_v0.7.apk |
-| ✅ | Voimathor | Outil Thor | Outil | [azijnwater/Voimathor](https://github.com/azijnwater/Voimathor) | v1.5.2 (2026-12-27) — Voimathor-1.5.2.apk |
+| ✅ | Voimathor | Outil Thor | Outil | [azijnwater/Voimathor](https://github.com/azijnwater/Voimathor) | v1.5.4 (2026-12-30) — Voimathor-1.5.4.apk |
 | ✅ | Thor Wayfinder | Outil Thor | Outil | [Thor-Wayfinder/thor-wayfinder](https://github.com/Thor-Wayfinder/thor-wayfinder) | v1.5.1 (2026-12-18) — wayfinder-1.5.1.apk |
 | ✅ | Megingiard | Outil Thor | Outil | [stormpanda/megingiard](https://github.com/stormpanda/megingiard) | 0.11.0 (2026-11-26) — Megingiard-v0.11.0.apk |
 | ✅ | Heimdall | Outil Thor | Outil | [mastercook777/Heimdall-AYN-Thor-Assistant](https://github.com/mastercook777/Heimdall-AYN-Thor-Assistant) | v0.6.0-alpha.1 (2026-12-16) — heimdall-v0.6.0-alpha.1.apk |
@@ -157,18 +157,18 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | TycoonRunner (Game Dev Tycoon) | PC | Port | [NoName4U/TycoonRunner](https://github.com/NoName4U/TycoonRunner) | v1.0 (2026-12-24) — TycoonRunner-1.0.apk |
 | ✅ | FNaFWorldDS | PC | Lecteur | [Maddex712/FNaFWorldDS](https://github.com/Maddex712/FNaFWorldDS) | v0.7 (2026-12-21) — FNaFWorldDS.apk |
 | 🅡 | Frickbear's 3 DS | PC | Lecteur | [Maddex712/Frickbears3DS](https://github.com/Maddex712/Frickbears3DS) | dans Recompa |
-| ✅ | El Tesoro de los Rudras (Rudra no Hihou) | Super Nintendo | Port | [EstebanTet/El-tesoro-de-los-Rudras](https://github.com/EstebanTet/El-tesoro-de-los-Rudras) | v1.9.4 (2026-12-29) — El-Tesoro-de-los-Rudras-1.9.4.apk |
+| ✅ | El Tesoro de los Rudras (Rudra no Hihou) | Super Nintendo | Port | [EstebanTet/El-tesoro-de-los-Rudras](https://github.com/EstebanTet/El-tesoro-de-los-Rudras) | v1.9.5 (2026-12-29) — El-Tesoro-de-los-Rudras-1.9.5.apk |
 | ✅ | Commander Thor (Magic: The Gathering) | PC | Jeu | [ehulle117/commander-thor](https://github.com/ehulle117/commander-thor) | v0.2.0 (2026-12-21) — commander-thor-v0.2.0.apk |
-| ✅ | TNRP GameCube Vault | GameCube | Recomp | [thebabyhippo303/TNRP-GameCube-Vault](https://github.com/thebabyhippo303/TNRP-GameCube-Vault) | v0.1.0 (2026-12-24) — tnrp-gamecube-vault-android-arm64.apk |
+| 🅡 | TNRP GameCube Vault | GameCube | Recomp | [thebabyhippo303/TNRP-GameCube-Vault](https://github.com/thebabyhippo303/TNRP-GameCube-Vault) | dans Recompa |
 | 🅡 | LittleBigPlanet Recomp (PS3) | PlayStation 3 | Recomp | [MPDERPER/lbp-recomp](https://github.com/MPDERPER/lbp-recomp) | dans Recompa |
-| ✅ | Silent Hill Collection | Xbox | Recomp | [luhaouyu/SilentHillCollection](https://github.com/luhaouyu/SilentHillCollection) | v1.5.0 (2026-12-28) — SilentHillCollection-1.5.0.apk |
+| ✅ | Silent Hill Collection | Xbox | Recomp | [luhaouyu/SilentHillCollection](https://github.com/luhaouyu/SilentHillCollection) | v1.5.1 (2026-12-29) — SilentHillCollection-1.5.1.apk |
 | ✅ | Tekken 6 Recomp | Xbox 360 | Recomp | [netherfiles/tekken6-android-recomp](https://github.com/netherfiles/tekken6-android-recomp) | beta-1.0 (2026-12-26) — tekken6-beta1.0.apk |
-| ✅ | NFS ProStreet (version russe) | Xbox 360 | Recomp | [ASH2142/NFSProStreetRecompileAndroid](https://github.com/ASH2142/NFSProStreetRecompileAndroid) | v0.6.0 (2026-12-28) — ProStreet-RU-TU2-0.6.0-arm64.apk |
+| ✅ | NFS ProStreet (version russe) | Xbox 360 | Recomp | [ASH2142/NFSProStreetRecompileAndroid](https://github.com/ASH2142/NFSProStreetRecompileAndroid) | v0.8.1 (2026-12-29) — ProStreet-0.8.1-arm64.apk |
 | ✅ | FIFA Street (Xbox) | Xbox | Recomp | [PrdnID/Street-Android](https://github.com/PrdnID/Street-Android) | v0.1.1 (2026-12-23) — FifaStreet.apk |
 | 🅡 | MotoGP 08 Recomp | PlayStation 2 | Recomp | [PotatoRecomp/MotoGP08-PS2Recomp](https://github.com/PotatoRecomp/MotoGP08-PS2Recomp) | dans Recompa |
 | ✅ | Speed Kings | Xbox | Recomp | [UnknuwProjects/SpeedKings-Port-Android](https://github.com/UnknuwProjects/SpeedKings-Port-Android) | v1.0.4 (2026-12-23) — SpeedKings-1.0.4.apk |
 | ✅ | hell2k (WTF: Work Time Fun) | PSP | Recomp | [VFansss/hell2k](https://github.com/VFansss/hell2k) | v1.4.1 (2026-12-25) — hell2k-1.4.1-android-arm64.apk |
-| ✅ | BioShock 2 (pc_decomp_bs2) | PC | Recomp | [phys-winner/pc_decomp_bs2](https://github.com/phys-winner/pc_decomp_bs2) | v0.2-dev (2026-12-29) — bioshock-2-v-0.2-dev-ea85925b.apk |
+| 🅡 | BioShock 2 (pc_decomp_bs2) | PC | Recomp | [phys-winner/pc_decomp_bs2](https://github.com/phys-winner/pc_decomp_bs2) | dans Recompa |
 | 🅡 | Odell Down Under | PC | Decomp | [wootbeer/odelldecomp](https://github.com/wootbeer/odelldecomp) | dans Recompa |
 | 🅡 | SH Touch Recomp (Space Harrier) | Arcade | Recomp | [KlaPeWin/SH-Touch-Recomp](https://github.com/KlaPeWin/SH-Touch-Recomp) | dans Recompa |
 | ✅ | Reel603 (Sega Bass Fishing) | Arcade | Recomp | [robotdevl1/Reel603](https://github.com/robotdevl1/Reel603) | v0.0.3 (2026-12-23) — Reel603-android-arm64.apk |
@@ -190,7 +190,7 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | Thor Touch (bureau à distance) | Outil Thor | Outil | [hicclyoth/thor-touch](https://github.com/hicclyoth/thor-touch) | v0.2.2 (2026-12-19) — ThorTouch-0.2.2-arm64-v8a.apk |
 | ✅ | Thor Display Enhance | Outil Thor | Outil | [shunnketu/ThorDisplayEnhance](https://github.com/shunnketu/ThorDisplayEnhance) | v1.1 (2026-12-25) — ThorDisplayEnhance-v1.1.apk |
 | ✅ | Pixel Control Center | Outil Thor | Outil | [rexmont/pixel-cc](https://github.com/rexmont/pixel-cc) | v1.5.5 (2026-12-22) — PixelCC-1.5.5-free.apk |
-| ✅ | SnailUI | Outil Thor | Outil | [sailorettie/SnailUI](https://github.com/sailorettie/SnailUI) | v0.6.0 (2026-12-29) — SnailUI-v0.6.0.apk |
+| ✅ | SnailUI | Outil Thor | Outil | [sailorettie/SnailUI](https://github.com/sailorettie/SnailUI) | v0.7.0 (2026-12-29) — SnailUI-v0.7.0.apk |
 | ✅ | Muninn | Outil Thor | Outil | [ThePrismSystem/muninn](https://github.com/ThePrismSystem/muninn) | v0.1.0-alpha.2 (2026-12-23) — muninn-0.1.0-alpha.2.apk |
 | ✅ | Savehalla | Outil Thor | Outil | [ThePrismSystem/savehalla](https://github.com/ThePrismSystem/savehalla) | v0.1.0-alpha.3 (2026-12-26) — savehalla-0.1.0-alpha.3.apk |
 | ✅ | Thor Capture | Outil Thor | Outil | [yizerah/thor-capture](https://github.com/yizerah/thor-capture) | v1.2.0 (2026-12-24) — thor-capture-1.2.0.apk |
@@ -204,14 +204,14 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | BananaKeyboard | Outil Thor | Outil | [marlupatrocinio/BananaKeyboard](https://github.com/marlupatrocinio/BananaKeyboard) | v0.2 (2026-12-27) — BananaKeyboard-0.2.apk |
 | ✅ | DualFile | Outil Thor | Appli | [Bugfreebutlie/dualfile](https://github.com/Bugfreebutlie/dualfile) | v1.66 (2026-12-23) — DualFile-v1.66.apk |
 | ✅ | DualScreenPlayer | Outil Thor | Appli | [Bugfreebutlie/dualscreenplayer](https://github.com/Bugfreebutlie/dualscreenplayer) | v1.99 (2026-12-24) — DualScreenPlayer-v1.99.apk |
-| ✅ | DuoCycle | Outil Thor | Appli | [davidomke/duocycle](https://github.com/davidomke/duocycle) | v0.3.23-20261224-1155 (2026-12-24) — DuoCycle-20261224-1155.apk |
+| ✅ | DuoCycle | Outil Thor | Appli | [davidomke/duocycle](https://github.com/davidomke/duocycle) | v0.3.31-20261229-2228 (2026-12-30) — DuoCycle-20261229-2228.apk |
 | ✅ | Wallpaper Duo | Outil Thor | Appli | [mcyu-run/Wallpaper-Duo-Android](https://github.com/mcyu-run/Wallpaper-Duo-Android) | v1.5.2 (2026-12-21) — wallpaper-duo-1.5.2-standard.apk |
 | ✅ | Douze (groovebox) | Outil Thor | Appli | [ZarteHM/douze](https://github.com/ZarteHM/douze) | v1.1.1 (2026-12-24) — Douze-1.1.1.apk |
 | ✅ | s3g slab (sampler) | Outil Thor | Appli | [s3g/s3g-slab](https://github.com/s3g/s3g-slab) | v0.15.0 (2026-12-22) — s3g-slab-0.15.0.apk |
 | ✅ | 3DS Home Menu | Outil Thor | Outil | [feb-sh/3DS](https://github.com/feb-sh/3DS) | 3DS (2026-12-20) — 3DS.apk |
-| ✅ | Clean Dual Screen | Outil Thor | Outil | [iBied/clean-dual-screen](https://github.com/iBied/clean-dual-screen) | v2.3 (2026-12-22) — CleanDualScreen.apk |
+| ⛔ | Clean Dual Screen | Outil Thor | Outil | [iBied/clean-dual-screen](https://github.com/iBied/clean-dual-screen) | aucune release avec APK |
 | ✅ | KoreDS | Outil Thor | Outil | [KVN-92/KoreDS](https://github.com/KVN-92/KoreDS) | v1.0-pre.18 (2026-12-23) — KoreDS-v1.0-pre.18-release.apk |
-| ✅ | Hive Launcher | Outil Thor | Outil | [ScoutxDev/hive-launcher](https://github.com/ScoutxDev/hive-launcher) | v0.3.2 (2026-12-23) — app-release.apk |
+| ⚠️ | Hive Launcher | Outil Thor | Outil | [ScoutxDev/hive-launcher](https://github.com/ScoutxDev/hive-launcher) | dépôt inaccessible (HTTP Error 404: Not Found) |
 | ✅ | Yggdrasil | Outil Thor | Outil | [tamaster92/Yggdrasil-release](https://github.com/tamaster92/Yggdrasil-release) | v0.23.1 (2026-12-21) — yggdrasil-0.23.1.apk |
 | ✅ | Solid Launcher | Outil Thor | Outil | [izzancaanoo/solid-launcher](https://github.com/izzancaanoo/solid-launcher) | v1.11 (2026-12-25) — solid.apk |
-| ✅ | Bisel | Outil Thor | Outil | [aguado2323-rgb/bisel](https://github.com/aguado2323-rgb/bisel) | v0.3.65 (2026-12-29) — bisel-0.3.65.apk |
+| ✅ | Bisel | Outil Thor | Outil | [aguado2323-rgb/bisel](https://github.com/aguado2323-rgb/bisel) | v0.3.75 (2026-12-30) — bisel-0.3.75.apk |
