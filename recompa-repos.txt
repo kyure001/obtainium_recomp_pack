@@ -1,4 +1,4 @@
-# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-30T10:27:34Z)
+# Dépôts du catalogue Recompa (https://recompa.app/index.json, généré le 2026-12-31T10:31:45Z)
 081944/hardcorpsurport
 0xm3trix/elden-native
 10yukine/meridian
@@ -57,6 +57,8 @@ alondero/kirbysdreamcourse-recomp
 alox-dev/redbound
 alpinebuilds/alpine-releases
 andiweli/cubeevil4-android
+andiweli/halo-spartanassault-android
+andiweli/halo-spartanstrike-android
 andiweli/haloce-android-aaos
 andiweli/openmw-android
 andiweli/unreal-android
@@ -68,6 +70,7 @@ andrewnakas/skate3-android
 andreyvelsk/com.mobilerpgpack.phone
 andrlshk/bpr_nx2android
 andrlshk/nfshpr_nx2android
+andrlshk/nfsprostreet_android
 andyvand/opentyrian2000
 anhot11/mk3-mobile
 antarusch/killzone-shadow-fall-android
@@ -361,9 +364,11 @@ dracula-reborn/xmen-origins-wolverine-android
 dragonautmk/ffta-de-rebuild
 drakfix/mml_modernization-project
 dreamaker12313/openaok-hd
+driftywinds/rashroad
 drizztdourden08/relic-of-the-past
 ds17f/andropolis
 ducvd89/bloodborne-android
+ducvd89/metaphor-android
 ducvd89/p3r-android
 duduke/afterburner2-recomp
 duislingr/cr1-u
@@ -430,6 +435,7 @@ exl/gish
 exl/kenlab3d
 exult/exult
 exusxt/pokemonstadiumrecomp
+exusxt/stadion-ds
 fable2recomp/fable-return-to-albion
 facundoaguinaga/batmanarkhamcityrecomp
 facundosterzerforino/legoland-port
@@ -502,6 +508,7 @@ gminustwo/msr2ds
 gminustwo/otherm-recomp
 gminustwo/primerecomp
 gminustwo/red_two
+gminustwo/replumbed
 gmpranav/pop-time-run-relooped
 goiga/sf33rdsxbrecompo
 goldkatastrophe/balatro-royale
@@ -587,6 +594,8 @@ inferno3118/ember-red-portable
 inkmaker-droid/darkengine
 innersargento/renut-android
 iruma-chi/knife-android-
+itchyparrot53/shift-recomp
+itchyparrot53/shift2-recomp
 itchyparrot53/untamed-recomp
 itsendymion/skies-eternal
 itskenny0/titanic-godot
@@ -717,6 +726,7 @@ khorne-hub/carbon-native
 khorne-hub/gu-native
 khorne-hub/xx-native
 kijenp/nier-gestalt-port
+killersheaven/ehrgeiz-recomp
 killersheaven/hail-to-the-king-recomp
 killersheaven/soul-edge-recomp
 killersheaven/the-grid-recomp
@@ -753,7 +763,6 @@ lejiww/triforge
 lemooz/mkvdcu-android
 lesondes/pockethedron
 liamelui/zomdroid
-liinkpk/dissidia012-pc
 link4electronics/carpocalypse2
 linkfromhyrule/prime-recomp
 linkzenic/2ship2harkinian-ports
@@ -863,7 +872,6 @@ monizb/locomotion-android
 moodyy2blu/p5r
 mooncellar-team/glassline
 moonfire2560/rsdkv2-decompilation-android
-moonshadow898/feeding-frenzy-2-android-edition
 moonskulleu/underdroid
 moralesrenzo31-dot/dantesinferno-android
 moralesrenzo31-dot/warofthemonsters-android
@@ -893,6 +901,7 @@ mydemonguy/south-park-n64-
 mymes1/marathon-recomp-android
 mysorez/generalszh-android-port
 mysterion3201/sr388-recharted
+mysteriousaeon/rayman3-hd-recompiled
 n0madic/starcraft64-recomp
 n1v0k/d2android-releases
 n1v0k/d2r-rakanishu
@@ -1034,6 +1043,7 @@ potatorecomp/defjam-ffny-android
 potatorecomp/fatal-frame-collection-android
 potatorecomp/ffxiiipc-android
 potatorecomp/godhand-ps2recomp
+potatorecomp/hctp-ps2recomp
 potatorecomp/jstarsvictoryvsplus-psvita-android
 potatorecomp/motogp08-ps2recomp
 potatorecomp/re4wii-android
@@ -1194,6 +1204,7 @@ simipob/galar-native-android
 simipob/paldea-native-android
 simon358/ctr-native
 simon358/ctr-native-android
+sindufha/clos2-android
 sindufha/devil-may-cry-3-recomp
 sindufha/dmc-android
 sindufha/transformers-the-game-recomp
@@ -1220,6 +1231,7 @@ sohil876/cc-re
 soldadoghost/t6requiem-apk
 solessfir/gothiclauncher
 solomonnumb1/space-station-14-mobile
+soltros/uc2-android
 somecomputerguy/paintsplash
 someoneisworking/benefactor
 someoneisworking/lf2-port
@@ -1407,6 +1419,7 @@ wootbeer/endorfundecomp
 wootbeer/gotandroid
 wootbeer/gsrandroid
 wootbeer/gvrecomp
+wootbeer/gwgrecomp
 wootbeer/jillandroid
 wootbeer/micromandecomp
 wootbeer/mmdos-duo
@@ -1480,6 +1493,7 @@ zinexda/sonic-r-android
 zinexda/sonic-rush-pc-and-android-port
 zinexda/sonic-the-fighters-recomp
 zloikiller/nfs3recompiled-android
+zloikiller/nfshp2-port-android
 zmbkilla/psp2i_recomp
 zoddrun/port-sotc-mobile
 zorcerer/fncreborn-android
