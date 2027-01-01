@@ -1231,21 +1231,6 @@
       "allowIdChange": true
     },
     {
-      "id": "thorpack.ash2142.nfsprostreetrecompileandroid",
-      "url": "https://github.com/ASH2142/NFSProStreetRecompileAndroid",
-      "author": "ASH2142",
-      "name": "NFS ProStreet (version russe)",
-      "otherAssetUrls": null,
-      "apkUrls": null,
-      "preferredApkIndex": 0,
-      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"sortMethodChoice\": \"date\", \"useLatestAssetDateAsReleaseDate\": false, \"releaseTitleAsVersion\": false, \"github-creds\": \"\", \"GHReqPrefix\": \"\", \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"NFS ProStreet (version russe)\", \"appAuthor\": \"\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"[Recomp] Need for Speed: ProStreet (Xbox 360) recompilé pour Android, manette et tactile. Copie russe décompressée du jeu (Media ID 711A72AA) à fournir, la TU2 est appliquée par l'appli. Environ 8 Go. Interface en russe. Données de jeu à fournir.\", \"refreshBeforeDownload\": false, \"includeZips\": false, \"zippedApkFilterRegEx\": \"\"}",
-      "categories": [
-        "Xbox 360"
-      ],
-      "overrideSource": "GitHub",
-      "allowIdChange": true
-    },
-    {
       "id": "thorpack.prdnid.street.android",
       "url": "https://github.com/PrdnID/Street-Android",
       "author": "PrdnID",
@@ -1256,36 +1241,6 @@
       "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"sortMethodChoice\": \"date\", \"useLatestAssetDateAsReleaseDate\": false, \"releaseTitleAsVersion\": false, \"github-creds\": \"\", \"GHReqPrefix\": \"\", \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"FIFA Street (Xbox)\", \"appAuthor\": \"\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"[Recomp] FIFA Street (Xbox, 2005) recompilé pour Android (Vulkan). Dump de votre disque à fournir. Première version, page en indonésien. Données de jeu à fournir.\", \"refreshBeforeDownload\": false, \"includeZips\": false, \"zippedApkFilterRegEx\": \"\"}",
       "categories": [
         "Xbox"
-      ],
-      "overrideSource": "GitHub",
-      "allowIdChange": true
-    },
-    {
-      "id": "thorpack.unknuwprojects.speedkings.port.android",
-      "url": "https://github.com/UnknuwProjects/SpeedKings-Port-Android",
-      "author": "UnknuwProjects",
-      "name": "Speed Kings",
-      "otherAssetUrls": null,
-      "apkUrls": null,
-      "preferredApkIndex": 0,
-      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"sortMethodChoice\": \"date\", \"useLatestAssetDateAsReleaseDate\": false, \"releaseTitleAsVersion\": false, \"github-creds\": \"\", \"GHReqPrefix\": \"\", \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"Speed Kings\", \"appAuthor\": \"\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"[Recomp] Speed Kings (Xbox, 2003) recompilé en ARM64 pour Android. ISO USA de votre copie à fournir. Données de jeu à fournir.\", \"refreshBeforeDownload\": false, \"includeZips\": false, \"zippedApkFilterRegEx\": \"\"}",
-      "categories": [
-        "Xbox"
-      ],
-      "overrideSource": "GitHub",
-      "allowIdChange": true
-    },
-    {
-      "id": "thorpack.vfansss.hell2k",
-      "url": "https://github.com/VFansss/hell2k",
-      "author": "VFansss",
-      "name": "hell2k (WTF: Work Time Fun)",
-      "otherAssetUrls": null,
-      "apkUrls": null,
-      "preferredApkIndex": 0,
-      "additionalSettings": "{\"includePrereleases\": false, \"fallbackToOlderReleases\": true, \"filterReleaseTitlesByRegEx\": \"\", \"filterReleaseNotesByRegEx\": \"\", \"verifyLatestTag\": false, \"sortMethodChoice\": \"date\", \"useLatestAssetDateAsReleaseDate\": false, \"releaseTitleAsVersion\": false, \"github-creds\": \"\", \"GHReqPrefix\": \"\", \"trackOnly\": false, \"versionExtractionRegEx\": \"\", \"matchGroupToUse\": \"\", \"versionDetection\": true, \"releaseDateAsVersion\": false, \"useVersionCodeAsOSVersion\": false, \"apkFilterRegEx\": \"\", \"invertAPKFilter\": false, \"autoApkFilterByArch\": true, \"appName\": \"hell2k (WTF: Work Time Fun)\", \"appAuthor\": \"\", \"shizukuPretendToBeGooglePlay\": false, \"allowInsecure\": false, \"exemptFromBackgroundUpdates\": false, \"skipUpdateNotifications\": false, \"about\": \"[Recomp] WTF: Work Time Fun (PSP) recompilé pour Android. ISO de votre copie à fournir (ULUS-10172). Données de jeu à fournir.\", \"refreshBeforeDownload\": false, \"includeZips\": false, \"zippedApkFilterRegEx\": \"\"}",
-      "categories": [
-        "PSP"
       ],
       "overrideSource": "GitHub",
       "allowIdChange": true
@@ -1937,7 +1892,7 @@
     }
   ],
   "settings": {
-    "categories": "{\"Nintendo 64\": 4293467747, \"Emulator\": 4282153945, \"Utilities\": 4284513675, \"PlayStation Vita\": 4288585374, \"PlayStation 2\": 4281219502, \"Nintendo DS\": 4288585374, \"Nintendo 3DS\": 4288585374, \"PC\": 4288585374, \"Game Boy Advance\": 4291460961, \"GameCube\": 4286336511, \"Switch\": 4288585374, \"PlayStation\": 4283001054, \"Wii\": 4290822336, \"Super Nintendo\": 4288585374, \"Xbox\": 4280060446, \"Xbox 360\": 4283215696, \"PSP\": 4288585374, \"Arcade\": 4288585374, \"Pack\": 4284513675}",
+    "categories": "{\"Nintendo 64\": 4293467747, \"Emulator\": 4282153945, \"Utilities\": 4284513675, \"PlayStation Vita\": 4288585374, \"PlayStation 2\": 4281219502, \"Nintendo DS\": 4288585374, \"Nintendo 3DS\": 4288585374, \"PC\": 4288585374, \"Game Boy Advance\": 4291460961, \"GameCube\": 4286336511, \"Switch\": 4288585374, \"PlayStation\": 4283001054, \"Wii\": 4290822336, \"Super Nintendo\": 4288585374, \"Xbox\": 4280060446, \"Xbox 360\": 4283215696, \"Arcade\": 4288585374, \"Pack\": 4284513675}",
     "groupByCategory": true
   }
 }
