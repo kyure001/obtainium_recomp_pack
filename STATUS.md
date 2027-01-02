@@ -192,7 +192,7 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | Pixel Control Center | Outil Thor | Outil | [rexmont/pixel-cc](https://github.com/rexmont/pixel-cc) | v1.5.5 (2026-12-22) — PixelCC-1.5.5-free.apk |
 | ✅ | SnailUI | Outil Thor | Outil | [sailorettie/SnailUI](https://github.com/sailorettie/SnailUI) | v1.0.0 (2027-01-01) — SnailUI-v1.0.0.apk |
 | ✅ | Muninn | Outil Thor | Outil | [ThePrismSystem/muninn](https://github.com/ThePrismSystem/muninn) | v0.1.0-alpha.2 (2026-12-23) — muninn-0.1.0-alpha.2.apk |
-| ✅ | Savehalla | Outil Thor | Outil | [ThePrismSystem/savehalla](https://github.com/ThePrismSystem/savehalla) | v0.1.0-beta.1 (2027-01-02) — savehalla-0.1.0-beta.1.apk |
+| ✅ | Savehalla | Outil Thor | Outil | [ThePrismSystem/savehalla](https://github.com/ThePrismSystem/savehalla) | v0.1.0-beta.2 (2027-01-02) — savehalla-0.1.0-beta.2.apk |
 | ✅ | Thor Capture | Outil Thor | Outil | [yizerah/thor-capture](https://github.com/yizerah/thor-capture) | v1.2.0 (2026-12-24) — thor-capture-1.2.0.apk |
 | ✅ | Thor Gallery | Outil Thor | Appli | [yizerah/thor-gallery](https://github.com/yizerah/thor-gallery) | v1.2.1 (2026-12-24) — thor-gallery-1.2.1.apk |
 | ✅ | RomMSync | Outil Thor | Outil | [linkcable/RomMSync](https://github.com/linkcable/RomMSync) | v0.0.8 (2026-12-27) — RomMSync-0.0.8.apk |
@@ -215,7 +215,7 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | Yggdrasil | Outil Thor | Outil | [tamaster92/Yggdrasil-release](https://github.com/tamaster92/Yggdrasil-release) | v0.23.1 (2026-12-21) — yggdrasil-0.23.1.apk |
 | ✅ | Solid Launcher | Outil Thor | Outil | [izzancaanoo/solid-launcher](https://github.com/izzancaanoo/solid-launcher) | v1.11 (2026-12-25) — solid.apk |
 | ✅ | Bisel | Outil Thor | Outil | [aguado2323-rgb/bisel](https://github.com/aguado2323-rgb/bisel) | v0.3.81 (2026-12-31) — bisel-0.3.81.apk |
-| ✅ | Xenogears DS | PlayStation | Port | [coreyschulz/xenogears-ds](https://github.com/coreyschulz/xenogears-ds) | v0.2.1 (2027-01-02) — XenogearsDS-0.2.1.apk |
+| ✅ | Xenogears DS | PlayStation | Port | [coreyschulz/xenogears-ds](https://github.com/coreyschulz/xenogears-ds) | v0.3.0 (2027-01-02) — XenogearsDS-0.3.0.apk |
 | ✅ | Viva Pinathor (Viva Piñata) | Xbox 360 | Decomp | [BocchiTheTrapper/viva-pinathor](https://github.com/BocchiTheTrapper/viva-pinathor) | v1.0 (2027-01-02) — VivaPinathor-1.0.apk |
 | ✅ | Dragon's Crown (PS3, double écran) | PlayStation 3 | Recomp | [nick-monto/dragons-crown-android](https://github.com/nick-monto/dragons-crown-android) | v0.1.1 (2027-01-01) — dragons-crown-ps3-release.apk |
 | ✅ | Link to the Past 2D-HD (double écran) | Super Nintendo | Port | [ocarina-of-code/link-to-the-past-2d-hd-for-android](https://github.com/ocarina-of-code/link-to-the-past-2d-hd-for-android) | v2.0.2 (2026-12-30) — Link-to-the-Past-2D-HD-Android-v2.0.2-arm64.apk |
