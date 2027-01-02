@@ -1613,6 +1613,585 @@
       "console": "Outil Thor",
       "family": "Utilities",
       "about": "Launcher pour AYN Thor et Odin 3 Portal (en espagnol). Versions de test."
+    },
+    {
+      "name": "Xenogears DS",
+      "repo": "coreyschulz/xenogears-ds",
+      "cat": "Port",
+      "console": "PlayStation",
+      "group": "xenogears",
+      "keep": true,
+      "about": "Xenogears (PS1) sur les deux écrans de la Thor : jeu en haut, écran tactile dans le style du jeu en bas. Images disque de votre copie (USA ou JP) à fournir. Autre port du même jeu que ceux de Recompa."
+    },
+    {
+      "name": "Viva Pinathor (Viva Piñata)",
+      "repo": "BocchiTheTrapper/viva-pinathor",
+      "cat": "Decomp",
+      "console": "Xbox 360",
+      "about": "Viva Piñata : Trouble in Paradise en appli Android native (décompilation DeTiP) sur les deux écrans de la Thor : jardin en haut, carte en bas. ISO de votre copie à fournir."
+    },
+    {
+      "name": "Dragon's Crown (PS3, double écran)",
+      "repo": "nick-monto/dragons-crown-android",
+      "cat": "Recomp",
+      "console": "PlayStation 3",
+      "group": "dragonscrown",
+      "keep": true,
+      "about": "Dragon's Crown (PS3, BLUS30767 1.00) en natif arm64 via ps3recomp, avec compagnon sur le second écran. Image disque et EBOOT.ELF déchiffré de votre copie à fournir. Expérimental. Autre port du même jeu que celui de Recompa."
+    },
+    {
+      "name": "Link to the Past 2D-HD (double écran)",
+      "repo": "ocarina-of-code/link-to-the-past-2d-hd-for-android",
+      "cat": "Port",
+      "console": "Super Nintendo",
+      "group": "alttp",
+      "keep": true,
+      "about": "Adaptation Android du remaster HD-2D de fans de Zelda: A Link to the Past pour la Thor : jeu en haut, carte, équipement, inventaire et commandes tactiles en bas. ROM SNES USA de votre copie à fournir. Préversion. Même jeu que ALttP Recomp / Triforge (Recompa)."
+    },
+    {
+      "name": "Runners Dual Screen (Night-Runners)",
+      "repo": "benm0ra/Runners-Dual-Screen",
+      "cat": "Lecteur",
+      "console": "PC",
+      "about": "Lanceur pour Night-Runners (Prologue et Private Alpha) sur la Thor, avec un téléphone à clapet sur le second écran. Votre copie du jeu à importer. Alpha."
+    },
+    {
+      "name": "Aria of Sorrow Dual",
+      "repo": "Nihilspire/Aria-of-Sorrow-Dual",
+      "cat": "Port",
+      "console": "Game Boy Advance",
+      "group": "aos",
+      "keep": true,
+      "about": "Castlevania: Aria of Sorrow (GBA, USA) sur deux écrans : jeu élargi en haut, carte complète du château, âmes, objets et stats en bas. ROM de votre copie à fournir. Même jeu que l'Aria of Sorrow Recomp de Recompa."
+    },
+    {
+      "name": "Circle of the Moon Dual",
+      "repo": "Nihilspire/Circle-of-the-Moon-Dual",
+      "cat": "Port",
+      "console": "Game Boy Advance",
+      "group": "cotm",
+      "keep": true,
+      "about": "Castlevania: Circle of the Moon (GBA) sur deux écrans : jeu élargi en haut, carte et infos en bas. ROM de votre copie à fournir. Même jeu que le Circle of the Moon Recomp de Recompa."
+    },
+    {
+      "name": "Lollipop Native (Lollipop Chainsaw)",
+      "repo": "mubemu/Lollipop-Native",
+      "cat": "Recomp",
+      "console": "Xbox 360",
+      "about": "Lollipop Chainsaw (Xbox 360) en natif sur la Thor, construit sur l'appareil à partir de votre ISO (USA/Europe). 6 Gio libres sur la carte requis."
+    },
+    {
+      "name": "Armored Core Gen 1 Trilogy",
+      "repo": "iDesTroY-v1/armored-core-ravens-nest",
+      "cat": "Réimplémentation",
+      "console": "PlayStation",
+      "about": "Armored Core, Project Phantasma et Master of Arena (PS1, versions US) en natif sur la Thor, d'après Re-Armored Core. Images .cue/.bin de vos disques à fournir."
+    },
+    {
+      "name": "ICO Dual Screen",
+      "repo": "SirTobyGirl/ICO-Dual-Screen",
+      "cat": "Decomp",
+      "console": "PlayStation 2",
+      "group": "ico",
+      "keep": true,
+      "about": "ICO (build Android d'ico-pc) pour la Thor : jeu en haut, plus du château en bas, sauvegardes d'état et options au toucher. Image disque de votre copie à fournir. Variante double écran d'ICO (Recompa)."
+    },
+    {
+      "name": "Elden DS (Elden Ring double écran)",
+      "repo": "hargels/elden-ds",
+      "cat": "Mod",
+      "console": "Nintendo Switch 2",
+      "group": "elden",
+      "keep": true,
+      "about": "Mod double écran d'Elden Native pour la Thor : carte des objets, boss et sites de grâce sur l'écran du bas. Elden Ring Tarnished Edition 1.0.1 (Switch 2, .nup) à fournir. APK dérivé d'Elden Native (Recompa) : conflit possible si celui-ci est installé."
+    },
+    {
+      "name": "NieR Duo (NieR:Automata double écran)",
+      "repo": "permanentperegrine/nier-automata-duo",
+      "cat": "Port",
+      "console": "Switch",
+      "group": "nier",
+      "keep": true,
+      "about": "Fork de nier-android (Recompa) : NieR:Automata en natif avec compagnon en direct sur le second écran. Dump de votre copie Switch (mise à jour 1.0.3) et clés à fournir. Conflit possible avec nier-android."
+    },
+    {
+      "name": "Persona 3 Reload (double écran)",
+      "repo": "highdrexler/persona-3-reload-for-android-w-dual-screen-mod",
+      "cat": "Port",
+      "console": "Nintendo Switch 2",
+      "about": "Portage Android non officiel de Persona 3 Reload (Switch 2) pour la Thor, avec compagnon tactile sur l'écran du bas. Dump .nup de votre copie (environ 23 Go, mise à jour v262144) à fournir. En développement."
+    },
+    {
+      "name": "Warp Star Native (Kirby Air Riders)",
+      "repo": "Jreese702/Warp-Star-Native",
+      "cat": "Port",
+      "console": "Nintendo Switch 2",
+      "filter": "dual-screen\\.apk$",
+      "about": "Kirby Air Riders en natif (Vulkan) ; version double écran : carte, menus et chrono tactiles en bas. Dump .nup de votre copie (Switch 2, version 1.3.3) à fournir."
+    },
+    {
+      "name": "Alpine CRT",
+      "repo": "gbppimentel-dev/alpine-crt",
+      "cat": "Mod",
+      "console": "Switch",
+      "group": "alpine",
+      "keep": true,
+      "about": "Édition non officielle d'Alpine (Recompa) pour la Thor : filtre CRT incurvé en haut, compagnons tactiles à plat en bas (dont Elden Ring). S'installe à côté d'Alpine. Préversion."
+    },
+    {
+      "name": "Fossil Fighters Recomp (double écran)",
+      "repo": "AinzOuolGown/Fossil-Fighters-Android-Recomp-and-decomp",
+      "cat": "Recomp",
+      "console": "Nintendo DS",
+      "about": "Fossil Fighters (DS) recompilé en natif avec prise en charge du double écran, options graphiques et audio. .nds de votre copie à fournir. Expérimental."
+    },
+    {
+      "name": "Hazama (Shin Megami Tensei if…)",
+      "repo": "devberry-m/Hazama",
+      "cat": "Recomp",
+      "console": "Super Nintendo",
+      "about": "Shin Megami Tensei if… (Super Famicom, 1994) recompilé statiquement en appli native, interface classique ou moderne. ROM de votre copie à fournir. Première version."
+    },
+    {
+      "name": "The Hollow City: What Lies Beneath (Thor)",
+      "repo": "corrupt999wrld/Hollow-city-what-lies-Beneath-AYN-thor-apk-",
+      "cat": "Jeu",
+      "console": "Nintendo 3DS",
+      "about": "RPG de dark fantasy de l'auteur (homebrew 3DS) adapté à la Thor : jeu en haut, menus tactiles en bas, 60 i/s. Jeu complet, rien à fournir."
+    },
+    {
+      "name": "Helios Fall",
+      "repo": "Strugglechen1337/Helios-Fall",
+      "cat": "Jeu",
+      "console": "PC",
+      "about": "Jeu de stratégie temps réel de science-fiction original (Windows, Linux, Android), avec double écran de la Thor et jeu croisé manette / clavier-souris. En développement."
+    },
+    {
+      "name": "Chrome Protocol",
+      "repo": "Strugglechen1337/Chrome-Protocol",
+      "cat": "Jeu",
+      "console": "PC",
+      "about": "Jeu de tir en arène cyberpunk original (Windows, Linux, Android, testé sur la Thor) : bots ou multijoueur en Wi-Fi et en ligne. En développement."
+    },
+    {
+      "name": "Street Fighter II DOS Decomp",
+      "repo": "wootbeer/sf2dosdecomp",
+      "cat": "Decomp",
+      "console": "PC",
+      "about": "Décompilation de Street Fighter II (version DOS) avec port Android. Fichiers de votre copie à fournir."
+    },
+    {
+      "name": "Sonic Battle Recompiled",
+      "repo": "XperienZ1264/Sonic-Battle-Recompiled",
+      "cat": "Recomp",
+      "console": "Game Boy Advance",
+      "about": "Sonic Battle (GBA) : l'installateur transforme votre ROM en programme natif, sur PC ou téléphone. Bêta."
+    },
+    {
+      "name": "Devil May Cry 4 SE Recomp",
+      "repo": "CM586x/DMC4-SE-Recomp-Android",
+      "cat": "Recomp",
+      "console": "PC",
+      "about": "Devil May Cry 4 Special Edition recompilé statiquement pour Android arm64 / Vulkan. Votre copie GOG à fournir. Préversion 0.1."
+    },
+    {
+      "name": "Pocket Plunger (Pinball FX)",
+      "repo": "mrdidit/pocket-plunger",
+      "cat": "Recomp",
+      "console": "PC",
+      "about": "Pinball FX (PC) recompilé en ARM64 natif sur les appareils Snapdragon, à partir de votre copie Steam."
+    },
+    {
+      "name": "Infernax Android Recomp",
+      "repo": "yRevooh/infernax-android-recomp",
+      "cat": "Recomp",
+      "console": "PC",
+      "about": "Infernax recompilé statiquement pour Android arm64 (Vulkan/GLES3, tactile et manette). Fichiers de votre copie à fournir. Alpha."
+    },
+    {
+      "name": "coded2k5 (Coded Arms)",
+      "repo": "VFansss/coded2k5",
+      "cat": "Recomp",
+      "console": "PSP",
+      "about": "Coded Arms et Coded Arms: Contagion (PSP) recompilés, avec visée analogique. ISO de votre copie à fournir."
+    },
+    {
+      "name": "Metal Storm Recomp",
+      "repo": "nerooo190/metal-storm-recomp",
+      "cat": "Recomp",
+      "console": "NES",
+      "filter": "android-arm64\\.apk$",
+      "about": "Metal Storm (NES) recompilé (6502 vers C), vrai 16:9 jusqu'en 4K/120 Hz. Votre copie du jeu à fournir."
+    },
+    {
+      "name": "L'Âge de glace 3 (PS3) Recomp",
+      "repo": "base64E/Ice-age-3-ps3-recomp-android-native-port",
+      "cat": "Recomp",
+      "console": "PlayStation 3",
+      "about": "L'Âge de glace 3 (PS3) en natif arm64 (recompilation PPU/SPU, Vulkan, commandes tactiles). Fichiers de votre copie à fournir."
+    },
+    {
+      "name": "Overcooked Recomp",
+      "repo": "PedroCavalcanti-coder/Overcooked_Recomp",
+      "cat": "Recomp",
+      "console": "Switch",
+      "about": "Overcooked: All You Can Eat (Switch) lancé en natif à partir de votre copie extraite. Préversion."
+    },
+    {
+      "name": "Red Dead Revolver Recomp",
+      "repo": "Noneawe/rdr-recomp",
+      "cat": "Recomp",
+      "console": "Xbox",
+      "about": "Red Dead Revolver (Xbox) recompilé statiquement (xboxrecomp). Image disque de votre copie à décompresser dans game_files."
+    },
+    {
+      "name": "Midtown Madness 3 Recomp",
+      "repo": "Noneawe/mm3-recomp",
+      "cat": "Recomp",
+      "console": "Xbox",
+      "about": "Midtown Madness 3 (Xbox) recompilé statiquement (xboxrecomp). Image disque de votre copie à décompresser dans game_files."
+    },
+    {
+      "name": "Call of Duty 3 Recomp",
+      "repo": "Noneawe/cod3-recomp",
+      "cat": "Recomp",
+      "console": "Xbox",
+      "about": "Call of Duty 3 (Xbox) recompilé statiquement (xboxrecomp). Image disque de votre copie à décompresser dans game_files."
+    },
+    {
+      "name": "Tony Hawk's Pro Skater 3 Recomp",
+      "repo": "Noneawe/thps3-recomp",
+      "cat": "Recomp",
+      "console": "Xbox",
+      "about": "Tony Hawk's Pro Skater 3 (Xbox) recompilé statiquement (xboxrecomp). Image disque de votre copie à décompresser dans game_files."
+    },
+    {
+      "name": "NFS Porsche Unleashed Recomp",
+      "repo": "Noneawe/nfspu-recomp",
+      "cat": "Recomp",
+      "console": "PC",
+      "about": "Need for Speed: Porsche Unleashed en port natif. Votre copie du jeu à fournir. Préversion."
+    },
+    {
+      "name": "Ultraman Nexus (PS2) Recomp",
+      "repo": "PotatoRecomp/UltramanNexus-PS2Recomp",
+      "cat": "Recomp",
+      "console": "PlayStation 2",
+      "about": "Ultraman Nexus (PS2) recompilé statiquement. Fichiers de votre copie japonaise (SLPS_204.20) à fournir."
+    },
+    {
+      "name": "Split/Second (pc_decomp_ssv)",
+      "repo": "phys-winner/pc_decomp_ssv",
+      "cat": "Recomp",
+      "console": "PC",
+      "about": "Split/Second: Velocity (PC) recompilé statiquement pour Android arm64, commandes tactiles. Votre copie du jeu à fournir. Builds de développement."
+    },
+    {
+      "name": "Harry Potter à l'école des sorciers (Xbox)",
+      "repo": "antoninoventicinque50-a11y/HPPS-Xbox-Android",
+      "cat": "Recomp",
+      "console": "Xbox",
+      "about": "Harry Potter à l'école des sorciers (Xbox PAL) recompilé statiquement pour Android arm64. Fichiers de votre copie PAL à fournir."
+    },
+    {
+      "name": "Capcom vs. SNK 2 EO Recomp",
+      "repo": "dalves408/CapVSnk2EO-XB",
+      "cat": "Recomp",
+      "console": "Xbox",
+      "about": "Capcom vs. SNK 2 EO (Xbox) recompilé statiquement, en natif. Disque USA de votre copie à fournir."
+    },
+    {
+      "name": "PlutoAndroid (Hades)",
+      "repo": "MatiasGBT/PlutoAndroid",
+      "cat": "Recomp",
+      "console": "Switch",
+      "about": "Hades (Switch) converti en jeu natif sur le téléphone par recompilation statique. Votre copie du jeu à fournir."
+    },
+    {
+      "name": "Guitar Hero II (PS2) Android",
+      "repo": "p4z8n1vr/gh2-android",
+      "cat": "Recomp",
+      "console": "PlayStation 2",
+      "about": "Guitar Hero II (PS2) en natif (recompilation statique, SDL3, Vulkan). Image disque US (SLUS-21447) de votre copie à fournir."
+    },
+    {
+      "name": "POSTAL 2 Recomp",
+      "repo": "Plastiquewind/Postal2Recomp",
+      "cat": "Recomp",
+      "console": "PC",
+      "about": "POSTAL 2 (version Steam) recompilé en natif arm64, avec DXVK sur Turnip. Fichiers de votre copie Steam à fournir."
+    },
+    {
+      "name": "Re;HoloCure",
+      "repo": "AlternativeOne/HoloCure-Recomp-Android",
+      "cat": "Recomp",
+      "console": "PC",
+      "about": "HoloCure (version Windows du 5/7/2025) recompilé pour Android arm64. Votre copie du jeu à fournir. Bêta."
+    },
+    {
+      "name": "DualWield",
+      "repo": "quantex-industries/dualwield",
+      "cat": "Émulateur",
+      "console": "Nintendo DS",
+      "family": "Emulator",
+      "about": "Émulateur double écran DS, GBA, N64 et PS2 pour la Thor (Vulkan, Turnip), lançable depuis iiSU. Jeux à fournir. Préversions."
+    },
+    {
+      "name": "Futagamen",
+      "repo": "sayonari/futagamen",
+      "cat": "Émulateur",
+      "console": "NES",
+      "family": "Emulator",
+      "about": "Émulateur Famicom (NES) à deux écrans, livré avec des jeux originaux conçus pour deux écrans. Vos ROM en option."
+    },
+    {
+      "name": "QUASI88 Re (PC-8801)",
+      "repo": "Retro-reing/QUASI88-Re",
+      "cat": "Émulateur",
+      "console": "PC-8801",
+      "family": "Emulator",
+      "about": "Émulateur PC-8801 pour Android optimisé pour les appareils double écran. ROM, BIOS et jeux à fournir."
+    },
+    {
+      "name": "BitPrism16",
+      "repo": "Krystovirus/BitPrism16",
+      "cat": "Émulateur",
+      "console": "Super Nintendo",
+      "family": "Emulator",
+      "about": "Lanceur et moteur de remaster HD-2D (Vulkan) pour jeux NES et SNES, avec cœurs d'émulation et prise en charge du double écran (Thor, RP Duo). ROM à fournir. Préversions, interface en russe."
+    },
+    {
+      "name": "Trinuki",
+      "repo": "natandiasm/trinuki",
+      "cat": "Recomp",
+      "console": "Nintendo 3DS",
+      "family": "Emulator",
+      "about": "Transforme vos jeux 3DS en applis Android natives (recompilation sur l'appareil). Dumps de votre console à fournir, clés aussi si le jeu est chiffré."
+    },
+    {
+      "name": "Recomp Boy",
+      "repo": "zmolabs/recomp-boy",
+      "cat": "Recomp",
+      "console": "Game Boy",
+      "family": "Emulator",
+      "about": "Recompilation sur l'appareil des jeux Game Boy et Game Boy Color en ARM64. Vos jeux à fournir."
+    },
+    {
+      "name": "DW1 Tool (Digimon World)",
+      "repo": "Ginoshie/DW1Tool-Android",
+      "cat": "Compagnon",
+      "console": "PlayStation",
+      "about": "Compagnon pour Digimon World 1 sur consoles à deux écrans. ROM US de votre copie requise."
+    },
+    {
+      "name": "Second Screen Companion (Pokémon)",
+      "repo": "OrionJordan/second-screen-companion",
+      "cat": "Compagnon",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Équipe, carte, sac et infos de combat Pokémon sur l'écran du bas de la Thor, pour les jeux lancés dans RetroArch non modifié. Images tirées de votre ROM."
+    },
+    {
+      "name": "Solar",
+      "repo": "sailorettie/Solar",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Outil de performances intelligent pour la Thor (auteur de SnailUI). Préversions."
+    },
+    {
+      "name": "Thor Recents Fix",
+      "repo": "yizerah/thor-launcher3-recents-fix",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "filter": "^thor-recents\\.apk$",
+      "about": "Correctif non officiel de l'écran Récents de la Thor (Launcher3 Quickstep, Android 13). La release propose aussi une variante sans manette, non retenue ici."
+    },
+    {
+      "name": "Thor LEDs",
+      "repo": "LSW6449/Thor-leds",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Contrôle des anneaux LED des sticks de la Thor : 115 effets, synchro avec l'écran, éditeur d'animations."
+    },
+    {
+      "name": "ThorHUD",
+      "repo": "etakarine/ThorHUD",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Surcouche HUD de performances minuscule (61 Ko) pour la Thor, sans Shizuku."
+    },
+    {
+      "name": "ThorBoot (Thjalfi)",
+      "repo": "ChimeraGaming/Thjalfi-ThorBoot",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Images ou vidéos de démarrage personnalisées sur les deux écrans de la Thor. Root requis, expérimental : faites une sauvegarde."
+    },
+    {
+      "name": "Yomi DS",
+      "repo": "TaylorJakab/yomi-ds",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Traduit les jeux japonais sur un écran pendant que vous jouez sur l'autre : traduction au toucher, furigana, traduction en direct."
+    },
+    {
+      "name": "Deus Book Reader",
+      "repo": "fostersky/deus-book-reader",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Liseuse EPUB et PDF pour la Thor."
+    },
+    {
+      "name": "Ratatosk",
+      "repo": "dapperdodger/ratatosk",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Lecteur de guides de jeu gratuit et léger pour l'écran du bas de la Thor. Préversions."
+    },
+    {
+      "name": "Svadilfari Wall Builder",
+      "repo": "Sean-Whale/Svadilfari-Wall-Builder",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Fonds d'écran vidéo double écran pour la Thor, léger et hors ligne."
+    },
+    {
+      "name": "Dual Volume",
+      "repo": "CKRetroTech/Dual-Volume",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Volume indépendant pour l'écran du haut et celui du bas, réglable à la manette, pour consoles Android double écran."
+    },
+    {
+      "name": "DualKit",
+      "repo": "DeathKhan/DualKit",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Commandes, clavier et pavé tactile sur le second écran des consoles Android double écran, avec protocole pour écrans compagnons. Préversions."
+    },
+    {
+      "name": "Aegis",
+      "repo": "YaV10/Aegis",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Surcouche rapide façon console et raccourcis manette pour consoles Android (simple et double écran), sans Shizuku."
+    },
+    {
+      "name": "AYAHome Launcher",
+      "repo": "Messy-Mess90/AYAHome",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Lanceur d'accueil inspiré de l'interface AYAHome d'AYANEO, pour consoles Android simple et double écran (testé sur Odin 2 et RP Duo)."
+    },
+    {
+      "name": "DuoShell",
+      "repo": "xxb/DuoShell",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Client SSH pensé pour les consoles et le double écran (Android et iOS)."
+    },
+    {
+      "name": "Joy-Con 2 Driver",
+      "repo": "jeannen/joycon2-driver",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Pilote Android pour les manettes Joy-Con 2 de Nintendo sur la Thor."
+    },
+    {
+      "name": "Klak",
+      "repo": "ruth-mrs/klak",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Lanceur de jeux rétro pour deux écrans : cartouches, disques et consoles en 3D, pour la Thor et les appareils Android."
+    },
+    {
+      "name": "Thor Watch and Play",
+      "repo": "Airwhale/thor-watch-and-play",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "filter": "^WatchAndPlay\\.apk$",
+      "about": "Jouer sur un écran de la Thor et regarder une vidéo sur l'autre. La release contient aussi ScreenVolume, non retenu ici."
+    },
+    {
+      "name": "Thor RustDesk Input",
+      "repo": "denissteinhorst/thor-rustdesk-input",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Pavé tactile et clavier pour RustDesk sur l'écran du bas de la Thor."
+    },
+    {
+      "name": "Thor Player",
+      "repo": "denissteinhorst/thor-player",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Lecteur de musique pour les deux écrans de la Thor : radios internet et fichiers locaux."
+    },
+    {
+      "name": "Inlay Thor",
+      "repo": "BlakeDoggo777/inlay-thor",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Build non officiel du clavier Inlay pour la Thor : B pour le masquer, A pour le rouvrir dans le même champ."
+    },
+    {
+      "name": "AutoKeyboard",
+      "repo": "limitlessadventures401-code/autokeyboardaynthor",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Tourne en arrière-plan et fait apparaître un clavier quand un jeu en demande un sur la Thor."
+    },
+    {
+      "name": "XFiles",
+      "repo": "TheXeffect/xfiles",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Explorateur de fichiers pour la Thor qui lit les dossiers directement sur le disque : les téléchargements apparaissent toujours."
+    },
+    {
+      "name": "MoteWave",
+      "repo": "Latsfort/MoteWave",
+      "cat": "Outil",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Connecte des Wiimotes à Dolphin sur Android via le Bluetooth intégré : MotionPlus, pointage infrarouge, calibration."
+    },
+    {
+      "name": "s3g fizr",
+      "repo": "s3g/s3g-fizr",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "Instrument à rétroaction stéréo à huit nœuds pour la Thor (aussi en VST3/CLAP)."
+    },
+    {
+      "name": "Thorcad",
+      "repo": "DalindaLimon/Thorcad",
+      "cat": "Appli",
+      "console": "Outil Thor",
+      "family": "Utilities",
+      "about": "CAO 3D paramétrique pour la Thor, pilotée aux sticks, boutons et tactile (d'après Mitcad). Bêta."
     }
   ]
 }
