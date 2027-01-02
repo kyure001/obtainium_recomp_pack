@@ -1,6 +1,6 @@
 # État des candidats
 
-Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car disponible dans [Recompa](https://recompa.app) (liste : recompa.app (1538 dépôts)). ♻️ = déjà dans le pack RJNY. ↪️ = autre port du même jeu retenu. ⛔ = pas d'APK publié. ⚠️ = dépôt inaccessible.
+Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car disponible dans [Recompa](https://recompa.app) (liste : recompa.app (1551 dépôts)). ♻️ = déjà dans le pack RJNY. ↪️ = autre port du même jeu retenu. ⛔ = pas d'APK publié. ⚠️ = dépôt inaccessible.
 
 | | Port | Console | Type | Dépôt | Détail |
 |---|---|---|---|---|---|
@@ -113,7 +113,7 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | WiiDS | Wii | Recomp | [Maddex712/WiiDS](https://github.com/Maddex712/WiiDS) | v2.1.7 (2027-01-01) — engine-adventure.apk |
 | ✅ | AYN Thor WoW Launcher | PC | Port | [wyattabuntjer/AYN-Thor-WoW-Launcher](https://github.com/wyattabuntjer/AYN-Thor-WoW-Launcher) | v2.7.0 (2026-10-24) — WoWLauncher.apk |
 | ✅ | SMZ3 Universe | Super Nintendo | Mod | [doctor-utsugi/smz3-universe](https://github.com/doctor-utsugi/smz3-universe) | v0.21.0 (2026-12-26) — SMZ3-android-arm64.apk |
-| ✅ | Boxxy | Xbox | Émulateur | [boxxy-emu/boxxy](https://github.com/boxxy-emu/boxxy) | boxxy-v1.0.5 (2026-12-20) — boxxy-1.0.5.apk |
+| ✅ | Boxxy | Xbox | Émulateur | [boxxy-emu/boxxy](https://github.com/boxxy-emu/boxxy) | boxxy-v1.1.0 (2027-01-01) — boxxy-1.1.0.apk |
 | ✅ | GBA DS | Game Boy Advance | Émulateur | [kyannon/gba-ds](https://github.com/kyannon/gba-ds) | v2.0 (2027-01-01) — gba-ds-v2.0-android.apk |
 | ✅ | RetroDS | Super Nintendo | Émulateur | [iosue-iulianus/retro-ds](https://github.com/iosue-iulianus/retro-ds) | v2.1.0 (2026-12-30) — retrods-v2.1.0-android.apk |
 | ✅ | PPSSPP Duo | PSP | Émulateur | [mkaflowski/PPSSPP-Duo](https://github.com/mkaflowski/PPSSPP-Duo) | duo-v0.14.0 (2026-12-15) — PPSSPP-Duo-v0.14.0-arm64.apk |
@@ -175,7 +175,7 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | Siren603 (Emergency Call Ambulance) | Arcade | Recomp | [robotdevl1/Siren603](https://github.com/robotdevl1/Siren603) | v0.1.0 (2026-12-23) — Siren603-android-arm64.apk |
 | ✅ | SorbetDS | Nintendo DS | Émulateur | [artemnovichkov/SorbetDS](https://github.com/artemnovichkov/SorbetDS) | v0.1.0 (2026-12-25) — SorbetDS-0.1.0.apk |
 | ✅ | Dolphin Duo | GameCube | Émulateur | [Krystovirus/Dolphin-Duo](https://github.com/Krystovirus/Dolphin-Duo) | v2609-398-duo.4 (2026-12-28) — Dolphin-Duo-2609-398-duo.4-arm64.apk |
-| ✅ | PortalDuo (Skylanders) | Wii | Émulateur | [Spymanser/PortalDuo](https://github.com/Spymanser/PortalDuo) | v1.0.1 (2026-12-20) — PortalDuo.apk |
+| ✅ | PortalDuo (Skylanders) | Wii | Émulateur | [Spymanser/PortalDuo](https://github.com/Spymanser/PortalDuo) | v1.0.4 (2027-01-01) — PortalDuo.apk |
 | ✅ | Flycast Duo | Dreamcast | Émulateur | [Krystovirus/Flycast-Duo](https://github.com/Krystovirus/Flycast-Duo) | v2.7-duo.4 (2026-12-22) — Flycast-Duo-2.7-duo.4-arm64.apk |
 | ✅ | Evenwake (Ocarina of Time Switch 2) | Nintendo Switch 2 | Émulateur | [Royal-Leiru/evenwake](https://github.com/Royal-Leiru/evenwake) | evenwake-v1.5 (2026-12-29) — evenwake-1.5.apk |
 | ✅ | NP2 Kai Re (PC-98) | PC-98 | Émulateur | [Retro-reing/NP2-KAI-Re](https://github.com/Retro-reing/NP2-KAI-Re) | v1.1.0 (2026-12-26) — NP2-KAI-Re-v1.1.0.apk |
@@ -190,9 +190,9 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | Thor Touch (bureau à distance) | Outil Thor | Outil | [hicclyoth/thor-touch](https://github.com/hicclyoth/thor-touch) | v0.2.2 (2026-12-19) — ThorTouch-0.2.2-arm64-v8a.apk |
 | ✅ | Thor Display Enhance | Outil Thor | Outil | [shunnketu/ThorDisplayEnhance](https://github.com/shunnketu/ThorDisplayEnhance) | v1.1 (2026-12-25) — ThorDisplayEnhance-v1.1.apk |
 | ✅ | Pixel Control Center | Outil Thor | Outil | [rexmont/pixel-cc](https://github.com/rexmont/pixel-cc) | v1.5.5 (2026-12-22) — PixelCC-1.5.5-free.apk |
-| ✅ | SnailUI | Outil Thor | Outil | [sailorettie/SnailUI](https://github.com/sailorettie/SnailUI) | v0.10.0 (2026-12-31) — SnailUI-v0.10.0.apk |
+| ✅ | SnailUI | Outil Thor | Outil | [sailorettie/SnailUI](https://github.com/sailorettie/SnailUI) | v1.0.0 (2027-01-01) — SnailUI-v1.0.0.apk |
 | ✅ | Muninn | Outil Thor | Outil | [ThePrismSystem/muninn](https://github.com/ThePrismSystem/muninn) | v0.1.0-alpha.2 (2026-12-23) — muninn-0.1.0-alpha.2.apk |
-| ✅ | Savehalla | Outil Thor | Outil | [ThePrismSystem/savehalla](https://github.com/ThePrismSystem/savehalla) | v0.1.0-alpha.13 (2027-01-01) — savehalla-0.1.0-alpha.13.apk |
+| ✅ | Savehalla | Outil Thor | Outil | [ThePrismSystem/savehalla](https://github.com/ThePrismSystem/savehalla) | v0.1.0-beta.1 (2027-01-02) — savehalla-0.1.0-beta.1.apk |
 | ✅ | Thor Capture | Outil Thor | Outil | [yizerah/thor-capture](https://github.com/yizerah/thor-capture) | v1.2.0 (2026-12-24) — thor-capture-1.2.0.apk |
 | ✅ | Thor Gallery | Outil Thor | Appli | [yizerah/thor-gallery](https://github.com/yizerah/thor-gallery) | v1.2.1 (2026-12-24) — thor-gallery-1.2.1.apk |
 | ✅ | RomMSync | Outil Thor | Outil | [linkcable/RomMSync](https://github.com/linkcable/RomMSync) | v0.0.8 (2026-12-27) — RomMSync-0.0.8.apk |
@@ -206,7 +206,7 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | DualScreenPlayer | Outil Thor | Appli | [Bugfreebutlie/dualscreenplayer](https://github.com/Bugfreebutlie/dualscreenplayer) | v1.99 (2026-12-24) — DualScreenPlayer-v1.99.apk |
 | ✅ | DuoCycle | Outil Thor | Appli | [davidomke/duocycle](https://github.com/davidomke/duocycle) | v0.3.31-20261229-2228 (2026-12-30) — DuoCycle-20261229-2228.apk |
 | ✅ | Wallpaper Duo | Outil Thor | Appli | [mcyu-run/Wallpaper-Duo-Android](https://github.com/mcyu-run/Wallpaper-Duo-Android) | v1.5.3 (2026-12-30) — wallpaper-duo-1.5.3-standard.apk |
-| ✅ | Douze (groovebox) | Outil Thor | Appli | [ZarteHM/douze](https://github.com/ZarteHM/douze) | v1.1.1 (2026-12-24) — Douze-1.1.1.apk |
+| ✅ | Douze (groovebox) | Outil Thor | Appli | [ZarteHM/douze](https://github.com/ZarteHM/douze) | v1.2.0 (2027-01-02) — Douze-1.2.0.apk |
 | ✅ | s3g slab (sampler) | Outil Thor | Appli | [s3g/s3g-slab](https://github.com/s3g/s3g-slab) | v0.15.0 (2026-12-22) — s3g-slab-0.15.0.apk |
 | ✅ | 3DS Home Menu | Outil Thor | Outil | [feb-sh/3DS](https://github.com/feb-sh/3DS) | 3DS (2026-12-20) — 3DS.apk |
 | ⛔ | Clean Dual Screen | Outil Thor | Outil | [iBied/clean-dual-screen](https://github.com/iBied/clean-dual-screen) | aucune release avec APK |
@@ -215,3 +215,78 @@ Généré automatiquement par le workflow. ✅ = dans le pack. 🅡 = exclu car 
 | ✅ | Yggdrasil | Outil Thor | Outil | [tamaster92/Yggdrasil-release](https://github.com/tamaster92/Yggdrasil-release) | v0.23.1 (2026-12-21) — yggdrasil-0.23.1.apk |
 | ✅ | Solid Launcher | Outil Thor | Outil | [izzancaanoo/solid-launcher](https://github.com/izzancaanoo/solid-launcher) | v1.11 (2026-12-25) — solid.apk |
 | ✅ | Bisel | Outil Thor | Outil | [aguado2323-rgb/bisel](https://github.com/aguado2323-rgb/bisel) | v0.3.81 (2026-12-31) — bisel-0.3.81.apk |
+| ✅ | Xenogears DS | PlayStation | Port | [coreyschulz/xenogears-ds](https://github.com/coreyschulz/xenogears-ds) | v0.2.1 (2027-01-02) — XenogearsDS-0.2.1.apk |
+| ✅ | Viva Pinathor (Viva Piñata) | Xbox 360 | Decomp | [BocchiTheTrapper/viva-pinathor](https://github.com/BocchiTheTrapper/viva-pinathor) | v1.0 (2027-01-02) — VivaPinathor-1.0.apk |
+| ✅ | Dragon's Crown (PS3, double écran) | PlayStation 3 | Recomp | [nick-monto/dragons-crown-android](https://github.com/nick-monto/dragons-crown-android) | v0.1.1 (2027-01-01) — dragons-crown-ps3-release.apk |
+| ✅ | Link to the Past 2D-HD (double écran) | Super Nintendo | Port | [ocarina-of-code/link-to-the-past-2d-hd-for-android](https://github.com/ocarina-of-code/link-to-the-past-2d-hd-for-android) | v2.0.2 (2026-12-30) — Link-to-the-Past-2D-HD-Android-v2.0.2-arm64.apk |
+| ✅ | Runners Dual Screen (Night-Runners) | PC | Lecteur | [benm0ra/Runners-Dual-Screen](https://github.com/benm0ra/Runners-Dual-Screen) | v1.14-alpha (2026-12-31) — Runners-Dual-Screen.apk |
+| ✅ | Aria of Sorrow Dual | Game Boy Advance | Port | [Nihilspire/Aria-of-Sorrow-Dual](https://github.com/Nihilspire/Aria-of-Sorrow-Dual) | v0.27 (2027-01-01) — Aria.of.Sorrow.Dual.0.27.apk |
+| ✅ | Circle of the Moon Dual | Game Boy Advance | Port | [Nihilspire/Circle-of-the-Moon-Dual](https://github.com/Nihilspire/Circle-of-the-Moon-Dual) | v0.24 (2027-01-01) — Circle.of.the.Moon.Dual.0.24.apk |
+| ✅ | Lollipop Native (Lollipop Chainsaw) | Xbox 360 | Recomp | [mubemu/Lollipop-Native](https://github.com/mubemu/Lollipop-Native) | v1.1.0 (2026-12-30) — Lollipop-Native-1.1.0-arm64.apk |
+| ✅ | Armored Core Gen 1 Trilogy | PlayStation | Réimplémentation | [iDesTroY-v1/armored-core-ravens-nest](https://github.com/iDesTroY-v1/armored-core-ravens-nest) | v1.0 (2026-12-29) — Armored.Core.Gen.1.Trilogy.apk |
+| ✅ | ICO Dual Screen | PlayStation 2 | Decomp | [SirTobyGirl/ICO-Dual-Screen](https://github.com/SirTobyGirl/ICO-Dual-Screen) | thor-build-13175 (2027-01-01) — ico-thor-report.apk |
+| ✅ | Elden DS (Elden Ring double écran) | Nintendo Switch 2 | Mod | [hargels/elden-ds](https://github.com/hargels/elden-ds) | v0.30.5 (2027-01-01) — Elden-DS.apk |
+| ✅ | NieR Duo (NieR:Automata double écran) | Switch | Port | [permanentperegrine/nier-automata-duo](https://github.com/permanentperegrine/nier-automata-duo) | v1.1.1 (2026-12-29) — nier-automata-duo-1.1.1.apk |
+| ✅ | Persona 3 Reload (double écran) | Nintendo Switch 2 | Port | [highdrexler/persona-3-reload-for-android-w-dual-screen-mod](https://github.com/highdrexler/persona-3-reload-for-android-w-dual-screen-mod) | v0.2.1 (2027-01-01) — P3R-Android-0.2.1.apk |
+| ✅ | Warp Star Native (Kirby Air Riders) | Nintendo Switch 2 | Port | [Jreese702/Warp-Star-Native](https://github.com/Jreese702/Warp-Star-Native) | v1.1.0 (2026-12-27) — WarpStarNative-1.1.0-dual-screen.apk |
+| ✅ | Alpine CRT | Switch | Mod | [gbppimentel-dev/alpine-crt](https://github.com/gbppimentel-dev/alpine-crt) | v2.0.1002 (2026-12-31) — AlpineCRT-v2.0.1002.apk |
+| ✅ | Fossil Fighters Recomp (double écran) | Nintendo DS | Recomp | [AinzOuolGown/Fossil-Fighters-Android-Recomp-and-decomp](https://github.com/AinzOuolGown/Fossil-Fighters-Android-Recomp-and-decomp) | Game_NDS (2026-12-31) — FossilFighters-YKHE-arm64.apk |
+| ✅ | Hazama (Shin Megami Tensei if…) | Super Nintendo | Recomp | [devberry-m/Hazama](https://github.com/devberry-m/Hazama) | v0.1.0 (2027-01-02) — hazama-0.1.0-android.apk |
+| ✅ | The Hollow City: What Lies Beneath (Thor) | Nintendo 3DS | Jeu | [corrupt999wrld/Hollow-city-what-lies-Beneath-AYN-thor-apk-](https://github.com/corrupt999wrld/Hollow-city-what-lies-Beneath-AYN-thor-apk-) | v1.5 (2027-01-01) — HollowCity-Thor.apk |
+| ✅ | Helios Fall | PC | Jeu | [Strugglechen1337/Helios-Fall](https://github.com/Strugglechen1337/Helios-Fall) | v0.8.0 (2027-01-02) — HeliosFall-0.8.0-android-arm64.apk |
+| ✅ | Chrome Protocol | PC | Jeu | [Strugglechen1337/Chrome-Protocol](https://github.com/Strugglechen1337/Chrome-Protocol) | v0.8.0 (2027-01-01) — ChromeProtocol-0.8.0-android.apk |
+| ✅ | Street Fighter II DOS Decomp | PC | Decomp | [wootbeer/sf2dosdecomp](https://github.com/wootbeer/sf2dosdecomp) | v0.1.0 (2026-12-26) — sf2dosdecomp-android.apk |
+| ✅ | Sonic Battle Recompiled | Game Boy Advance | Recomp | [XperienZ1264/Sonic-Battle-Recompiled](https://github.com/XperienZ1264/Sonic-Battle-Recompiled) | v1.1.0 (2027-01-01) — SonicBattleRecompiled-1.0.0-beta5-android.apk |
+| ✅ | Devil May Cry 4 SE Recomp | PC | Recomp | [CM586x/DMC4-SE-Recomp-Android](https://github.com/CM586x/DMC4-SE-Recomp-Android) | 0.1 (2027-01-01) — DMC4Recomp-arm64.apk |
+| ✅ | Pocket Plunger (Pinball FX) | PC | Recomp | [mrdidit/pocket-plunger](https://github.com/mrdidit/pocket-plunger) | v1.1.0 (2026-12-31) — Pocket-Plunger-1.1.0.apk |
+| ✅ | Infernax Android Recomp | PC | Recomp | [yRevooh/infernax-android-recomp](https://github.com/yRevooh/infernax-android-recomp) | v1.0.0-rc8-alpha (2027-01-01) — Infernax-Android-ARM64.apk |
+| ✅ | coded2k5 (Coded Arms) | PSP | Recomp | [VFansss/coded2k5](https://github.com/VFansss/coded2k5) | v1.0.0 (2026-12-27) — coded2k5-1.0.0-android-arm64.apk |
+| ✅ | Metal Storm Recomp | NES | Recomp | [nerooo190/metal-storm-recomp](https://github.com/nerooo190/metal-storm-recomp) | v0.3.0 (2027-01-01) — MetalStormRecomp-v0.3.0-android-arm64.apk |
+| ✅ | L'Âge de glace 3 (PS3) Recomp | PlayStation 3 | Recomp | [base64E/Ice-age-3-ps3-recomp-android-native-port](https://github.com/base64E/Ice-age-3-ps3-recomp-android-native-port) | v1.0.0 (2026-12-30) — Ice-age-3-v1.0.0.apk |
+| ✅ | Overcooked Recomp | Switch | Recomp | [PedroCavalcanti-coder/Overcooked_Recomp](https://github.com/PedroCavalcanti-coder/Overcooked_Recomp) | v1.2.0 (2026-12-29) — OvercookedPort-v1.2.0-android-arm64.apk |
+| ✅ | Red Dead Revolver Recomp | Xbox | Recomp | [Noneawe/rdr-recomp](https://github.com/Noneawe/rdr-recomp) | android-3 (2026-12-28) — rdr-android-3.apk |
+| ✅ | Midtown Madness 3 Recomp | Xbox | Recomp | [Noneawe/mm3-recomp](https://github.com/Noneawe/mm3-recomp) | android-5 (2026-12-27) — mm3-android-5.apk |
+| ✅ | Call of Duty 3 Recomp | Xbox | Recomp | [Noneawe/cod3-recomp](https://github.com/Noneawe/cod3-recomp) | android-9 (2026-12-27) — cod3-android-9.apk |
+| ✅ | Tony Hawk's Pro Skater 3 Recomp | Xbox | Recomp | [Noneawe/thps3-recomp](https://github.com/Noneawe/thps3-recomp) | android-5 (2026-12-27) — thps3-android-5.apk |
+| ✅ | NFS Porsche Unleashed Recomp | PC | Recomp | [Noneawe/nfspu-recomp](https://github.com/Noneawe/nfspu-recomp) | v0.1.1 (2026-12-25) — nfspu.apk |
+| ✅ | Ultraman Nexus (PS2) Recomp | PlayStation 2 | Recomp | [PotatoRecomp/UltramanNexus-PS2Recomp](https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp) | v0.1.0 (2026-12-28) — UltramanNexus-Android.apk |
+| ✅ | Split/Second (pc_decomp_ssv) | PC | Recomp | [phys-winner/pc_decomp_ssv](https://github.com/phys-winner/pc_decomp_ssv) | v0.3.1-dev (2026-12-31) — split-second-0.3.1-dev-a95df371.apk |
+| ✅ | Harry Potter à l'école des sorciers (Xbox) | Xbox | Recomp | [antoninoventicinque50-a11y/HPPS-Xbox-Android](https://github.com/antoninoventicinque50-a11y/HPPS-Xbox-Android) | v1.0 (2027-01-02) — HPPS-Android-v1.0.apk |
+| ✅ | Capcom vs. SNK 2 EO Recomp | Xbox | Recomp | [dalves408/CapVSnk2EO-XB](https://github.com/dalves408/CapVSnk2EO-XB) | v1.0.3 (2027-01-01) — CvS2-Recomp-1.0.3-Android.apk |
+| ✅ | PlutoAndroid (Hades) | Switch | Recomp | [MatiasGBT/PlutoAndroid](https://github.com/MatiasGBT/PlutoAndroid) | v0.1.1 (2027-01-01) — PlutoAndroid-v0.1.1-android-arm64.apk |
+| ✅ | Guitar Hero II (PS2) Android | PlayStation 2 | Recomp | [p4z8n1vr/gh2-android](https://github.com/p4z8n1vr/gh2-android) | v0.4.0 (2026-12-31) — GH2_v0.4.0_arm64-v8a_release.apk |
+| ✅ | POSTAL 2 Recomp | PC | Recomp | [Plastiquewind/Postal2Recomp](https://github.com/Plastiquewind/Postal2Recomp) | v0.1.3 (2026-12-31) — postal-2-0.1.3.apk |
+| ✅ | Re;HoloCure | PC | Recomp | [AlternativeOne/HoloCure-Recomp-Android](https://github.com/AlternativeOne/HoloCure-Recomp-Android) | 0.1 (2026-12-31) — HoloCure-recomp.apk |
+| ✅ | DualWield | Nintendo DS | Émulateur | [quantex-industries/dualwield](https://github.com/quantex-industries/dualwield) | v0.1.16 (2026-12-29) — DualWield-0.1.16-thor-arm64.apk |
+| ✅ | Futagamen | NES | Émulateur | [sayonari/futagamen](https://github.com/sayonari/futagamen) | v0.9.2 (2027-01-02) — futagamen-0.9.2.apk |
+| ✅ | QUASI88 Re (PC-8801) | PC-8801 | Émulateur | [Retro-reing/QUASI88-Re](https://github.com/Retro-reing/QUASI88-Re) | v1.0.0 (2026-12-30) — QUASI88-Re-v1.0.0.apk |
+| ✅ | BitPrism16 | Super Nintendo | Émulateur | [Krystovirus/BitPrism16](https://github.com/Krystovirus/BitPrism16) | v0.3.3-stage3c (2027-01-01) — BitPrism16-0.3.3-Stage3C-arm64.apk |
+| ✅ | Trinuki | Nintendo 3DS | Recomp | [natandiasm/trinuki](https://github.com/natandiasm/trinuki) | v0.1.210 (2027-01-02) — Trinuki-arm64.apk |
+| ✅ | Recomp Boy | Game Boy | Recomp | [zmolabs/recomp-boy](https://github.com/zmolabs/recomp-boy) | v0.1.1 (2026-12-30) — recomp-boy-0.1.1-arm64-v8a.apk |
+| ✅ | DW1 Tool (Digimon World) | PlayStation | Compagnon | [Ginoshie/DW1Tool-Android](https://github.com/Ginoshie/DW1Tool-Android) | 1.0.0 (2027-01-01) — DW1Tool-Android.apk |
+| ✅ | Second Screen Companion (Pokémon) | Outil Thor | Compagnon | [OrionJordan/second-screen-companion](https://github.com/OrionJordan/second-screen-companion) | v0.1.0 (2026-12-31) — second-screen-companion.apk |
+| ✅ | Solar | Outil Thor | Outil | [sailorettie/Solar](https://github.com/sailorettie/Solar) | v0.4.0 (2027-01-01) — SolarManager-v0.4.0.apk |
+| ✅ | Thor Recents Fix | Outil Thor | Outil | [yizerah/thor-launcher3-recents-fix](https://github.com/yizerah/thor-launcher3-recents-fix) | v1.2 (2027-01-01) — thor-recents.apk |
+| ✅ | Thor LEDs | Outil Thor | Outil | [LSW6449/Thor-leds](https://github.com/LSW6449/Thor-leds) | v1.0 (2027-01-01) — thor-leds-1.0.apk |
+| ✅ | ThorHUD | Outil Thor | Outil | [etakarine/ThorHUD](https://github.com/etakarine/ThorHUD) | v1.2.1 (2027-01-01) — ThorHUD-v1.2.1.apk |
+| ✅ | ThorBoot (Thjalfi) | Outil Thor | Outil | [ChimeraGaming/Thjalfi-ThorBoot](https://github.com/ChimeraGaming/Thjalfi-ThorBoot) | v1.0.0 (2027-01-01) — ThorBoot-v1.0.0.apk |
+| ✅ | Yomi DS | Outil Thor | Appli | [TaylorJakab/yomi-ds](https://github.com/TaylorJakab/yomi-ds) | v3.1 (2027-01-01) — Yomi-DS.apk |
+| ✅ | Deus Book Reader | Outil Thor | Appli | [fostersky/deus-book-reader](https://github.com/fostersky/deus-book-reader) | v1.4 (2026-12-30) — Deus.Book.Reader.apk |
+| ✅ | Ratatosk | Outil Thor | Appli | [dapperdodger/ratatosk](https://github.com/dapperdodger/ratatosk) | build-25 (2026-12-31) — Ratatosk.apk |
+| ✅ | Svadilfari Wall Builder | Outil Thor | Appli | [Sean-Whale/Svadilfari-Wall-Builder](https://github.com/Sean-Whale/Svadilfari-Wall-Builder) | v1.0.0 (2027-01-01) — Svadilfari-Wall-Builder-v1.0.0.apk |
+| ✅ | Dual Volume | Outil Thor | Outil | [CKRetroTech/Dual-Volume](https://github.com/CKRetroTech/Dual-Volume) | v1.2 (2027-01-02) — DualVolume-1.2.apk |
+| ✅ | DualKit | Outil Thor | Outil | [DeathKhan/DualKit](https://github.com/DeathKhan/DualKit) | v0.1.39 (2027-01-01) — DualKit_0.1.39.apk |
+| ✅ | Aegis | Outil Thor | Outil | [YaV10/Aegis](https://github.com/YaV10/Aegis) | v1.1.0 (2027-01-01) — Aegis-v1.1.0-release.apk |
+| ✅ | AYAHome Launcher | Outil Thor | Outil | [Messy-Mess90/AYAHome](https://github.com/Messy-Mess90/AYAHome) | v1.0.1 (2026-12-31) — AYAHome.apk |
+| ✅ | DuoShell | Outil Thor | Appli | [xxb/DuoShell](https://github.com/xxb/DuoShell) | v0.2.0 (2027-01-01) — DuoShell-v0.2.0-release.apk |
+| ✅ | Joy-Con 2 Driver | Outil Thor | Outil | [jeannen/joycon2-driver](https://github.com/jeannen/joycon2-driver) | v0.1.16 (2026-12-29) — joycon2-driver.apk |
+| ✅ | Klak | Outil Thor | Outil | [ruth-mrs/klak](https://github.com/ruth-mrs/klak) | v1.1.1 (2026-12-28) — Klak-1.1.1.apk |
+| ✅ | Thor Watch and Play | Outil Thor | Appli | [Airwhale/thor-watch-and-play](https://github.com/Airwhale/thor-watch-and-play) | v1.2 (2026-12-28) — WatchAndPlay.apk |
+| ✅ | Thor RustDesk Input | Outil Thor | Outil | [denissteinhorst/thor-rustdesk-input](https://github.com/denissteinhorst/thor-rustdesk-input) | v0.1.2 (2026-12-28) — thor-rustdesk-input.apk |
+| ✅ | Thor Player | Outil Thor | Appli | [denissteinhorst/thor-player](https://github.com/denissteinhorst/thor-player) | v1.0.2 (2026-12-28) — thor-player.apk |
+| ✅ | Inlay Thor | Outil Thor | Outil | [BlakeDoggo777/inlay-thor](https://github.com/BlakeDoggo777/inlay-thor) | v1.4.1 (2026-12-28) — Inlay-Thor-1.4.1.apk |
+| ✅ | AutoKeyboard | Outil Thor | Outil | [limitlessadventures401-code/autokeyboardaynthor](https://github.com/limitlessadventures401-code/autokeyboardaynthor) | build-9 (2026-12-27) — AutoKeyboard.apk |
+| ✅ | XFiles | Outil Thor | Appli | [TheXeffect/xfiles](https://github.com/TheXeffect/xfiles) | 1.3 (2026-12-27) — XFiles.apk |
+| ✅ | MoteWave | Outil Thor | Outil | [Latsfort/MoteWave](https://github.com/Latsfort/MoteWave) | v0.14.1 (2026-12-26) — MoteWave-0.14.1.apk |
+| ✅ | s3g fizr | Outil Thor | Appli | [s3g/s3g-fizr](https://github.com/s3g/s3g-fizr) | v0.6.0 (2026-12-29) — s3g-fizr-0.6.0.apk |
+| ✅ | Thorcad | Outil Thor | Appli | [DalindaLimon/Thorcad](https://github.com/DalindaLimon/Thorcad) | Thorcad (2026-12-31) — thorcad.apk |
